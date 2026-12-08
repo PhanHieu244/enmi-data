@@ -1,0 +1,382 @@
+{
+  "title": "Chiến lược giải TOEIC",
+  "sum": "Ôn cách xử lý dạng câu; đây là chiến lược, không phải kết luận về một cấu trúc ngữ pháp yếu.",
+  "use": [
+    {
+      "id": "cum-co-dinh",
+      "t": "Cụm từ đi kèm",
+      "text": "Đọc cả cụm và nghĩa trong ngữ cảnh. Một từ có thể đi với nhiều giới từ hoặc động từ nhưng đổi nghĩa; kiểm tra từ điển khi chưa chắc. Không suy đáp án chỉ từ một hậu tố.",
+      "ex": [
+        [
+          "Please take responsibility for the project.",
+          "Hãy nhận trách nhiệm về dự án."
+        ]
+      ]
+    },
+    {
+      "id": "tu-vung",
+      "t": "Chọn từ theo nghĩa",
+      "text": "Đọc chủ thể, hành động, đối tượng và ý toàn câu. So sánh sắc thái và khả năng kết hợp của từng lựa chọn; cùng từ loại không đồng nghĩa là thay thế được nhau. Nhãn từ vựng chưa chỉ ra một từ hay một cụm cụ thể cần ôn.",
+      "ex": [
+        [
+          "Our team will assist clients with their applications.",
+          "Nhóm chúng tôi sẽ hỗ trợ khách hàng làm hồ sơ."
+        ]
+      ]
+    },
+    {
+      "id": "purpose",
+      "t": "Mục đích chính",
+      "text": "Khi câu hỏi nêu purpose hoặc main topic, tìm lý do chung của lời nói/văn bản. Đối chiếu phần mở đầu, yêu cầu và hành động cuối. Không chọn một chi tiết nhỏ chỉ vì nó xuất hiện nguyên văn.",
+      "ex": [
+        [
+          "Why is the woman calling?",
+          "Vì sao người phụ nữ gọi điện?"
+        ]
+      ]
+    },
+    {
+      "id": "reason",
+      "t": "Lý do của hành động",
+      "text": "Câu hỏi Why yêu cầu lý do cho đúng hành động được hỏi. Tìm quan hệ nguyên nhân trong ngữ cảnh; câu trả lời có thể diễn đạt lại và không có because. Tránh chọn một sự kiện đúng nhưng không giải thích hành động đó.",
+      "ex": [
+        [
+          "Why was the meeting postponed?",
+          "Vì sao cuộc họp bị hoãn?"
+        ]
+      ]
+    },
+    {
+      "id": "inference",
+      "t": "Suy luận có bằng chứng",
+      "text": "Với imply, infer, suggest about hoặc most likely, nối các bằng chứng trong ngữ cảnh. Chỉ chọn điều được thông tin hỗ trợ; không dùng hiểu biết đời thường để thêm dữ kiện. Phân biệt gợi ý hành động (suggest doing) với suy luận (suggest about).",
+      "ex": [
+        [
+          "What is implied about the schedule?",
+          "Có thể suy ra điều gì về lịch trình?"
+        ]
+      ]
+    },
+    {
+      "id": "next-action",
+      "t": "Hành động tiếp theo / yêu cầu",
+      "text": "Tìm đúng người sẽ làm gì, thời điểm và điều kiện. Với request/ask/suggest do, phân biệt hành động được đề nghị với việc đã xảy ra; chú ý chủ thể và cách diễn đạt lại.",
+      "ex": [
+        [
+          "What does the woman ask the man to do?",
+          "Người phụ nữ yêu cầu người đàn ông làm gì?"
+        ]
+      ]
+    },
+    {
+      "id": "detail",
+      "t": "Thông tin được nêu",
+      "text": "Xác định đối tượng và chi tiết câu hỏi yêu cầu, tìm câu làm bằng chứng rồi đối chiếu nghĩa từng đáp án. Từ đồng nghĩa có thể đúng hơn lựa chọn lặp nguyên từ nhưng đổi thời gian, số lượng hoặc chủ thể.",
+      "ex": [
+        [
+          "What is indicated about the membership?",
+          "Thông tin nào được nêu về tư cách thành viên?"
+        ]
+      ]
+    },
+    {
+      "id": "context-word",
+      "t": "Nghĩa của từ trong ngữ cảnh",
+      "text": "Đọc câu chứa từ và các câu xung quanh. Chọn nghĩa phù hợp với vai trò và ý câu, rồi thay lại để kiểm. Không chọn nghĩa quen thuộc nhất trong từ điển nếu không khớp ngữ cảnh.",
+      "ex": [
+        [
+          "The word “charge” is closest in meaning to what?",
+          "Từ charge gần nghĩa với từ nào trong ngữ cảnh?"
+        ]
+      ]
+    },
+    {
+      "id": "location",
+      "t": "Địa điểm / nơi chốn",
+      "text": "Tìm thông tin địa điểm của đúng sự kiện hoặc đối tượng. Với hội thoại, kết hợp các chi tiết dịch vụ, vật dụng và vai trò; không suy từ một từ khóa đơn lẻ khi còn nhiều nơi phù hợp.",
+      "ex": [
+        [
+          "Where will the meeting take place?",
+          "Cuộc họp sẽ diễn ra ở đâu?"
+        ]
+      ]
+    },
+    {
+      "id": "time",
+      "t": "Thời điểm / thời hạn",
+      "text": "Tìm ngày giờ của đúng sự kiện. Phân biệt lúc đặt, lúc gửi, hạn chót và thời gian thực hiện; nếu có thay đổi lịch phải ưu tiên lịch sau cùng được xác nhận.",
+      "ex": [
+        [
+          "When is the application due?",
+          "Hạn nộp đơn là khi nào?"
+        ]
+      ]
+    },
+    {
+      "id": "not-detail",
+      "t": "Thông tin phủ định / ngoại trừ",
+      "text": "Khoanh dấu NOT hoặc EXCEPT trong câu hỏi. Đối chiếu đủ các lựa chọn với ngữ cảnh: ba lựa chọn có bằng chứng, lựa chọn cần chọn không được nêu hoặc không đúng theo câu hỏi. Không suy từ việc thiếu một từ khóa.",
+      "ex": [
+        [
+          "Which service is NOT included?",
+          "Dịch vụ nào không được bao gồm?"
+        ]
+      ]
+    },
+    {
+      "id": "photo-statement",
+      "t": "Đối chiếu trọn câu với ảnh",
+      "text": "Với ảnh và các câu mô tả được đọc, kiểm đủ chủ thể, hành động/trạng thái, đối tượng và vị trí. Một danh từ đúng chưa làm cả câu đúng. Being repaired nói quá trình sửa đang diễn ra; parked nói trạng thái đỗ. Không suy việc ngoài khung hình.",
+      "ex": [
+        [
+          "Read or listen to the complete context before choosing.",
+          "Đọc hoặc nghe đầy đủ ngữ cảnh trước khi chọn."
+        ]
+      ]
+    },
+    {
+      "id": "response-wh",
+      "t": "Nghe từ hỏi và chọn đúng loại thông tin",
+      "text": "Nghe trọn câu rồi xác định loại thông tin: who chỉ người, where chỉ nơi, when chỉ thời điểm, why chỉ lý do, how có nhiều kiểu hỏi. Hỏi how do you like là hỏi nhận xét, không hỏi phương tiện. Phản hồi có thể gián tiếp.",
+      "ex": [
+        [
+          "Read or listen to the complete context before choosing.",
+          "Đọc hoặc nghe đầy đủ ngữ cảnh trước khi chọn."
+        ]
+      ]
+    },
+    {
+      "id": "response-polar",
+      "t": "Câu hỏi có/không và câu trả lời gián tiếp",
+      "text": "Nghe trợ động từ và nội dung thực sự được xác nhận. Câu trả lời không bắt buộc có yes/no. Với lời mời hay đề nghị, xét ý giao tiếp; loại phương án chỉ lặp từ giống âm.",
+      "ex": [
+        [
+          "Read or listen to the complete context before choosing.",
+          "Đọc hoặc nghe đầy đủ ngữ cảnh trước khi chọn."
+        ]
+      ]
+    },
+    {
+      "id": "response-tag",
+      "t": "Câu hỏi đuôi: kiểm sự thật được xác nhận",
+      "text": "Nhận ra câu chính và phần đuôi. Chọn theo sự thật và ý người trả lời, không đảo yes/no máy móc theo từ phủ định trong câu hỏi. Nghe cả câu phản hồi để tránh nhầm.",
+      "ex": [
+        [
+          "Read or listen to the complete context before choosing.",
+          "Đọc hoặc nghe đầy đủ ngữ cảnh trước khi chọn."
+        ]
+      ]
+    },
+    {
+      "id": "response-request",
+      "t": "Lời mời, đề nghị và yêu cầu",
+      "text": "Could you, would you, why do not we hoặc please có thể là yêu cầu/đề nghị. Xác định hành động, người thực hiện và cách đồng ý/từ chối tự nhiên; không xem mọi could là hỏi khả năng.",
+      "ex": [
+        [
+          "Read or listen to the complete context before choosing.",
+          "Đọc hoặc nghe đầy đủ ngữ cảnh trước khi chọn."
+        ]
+      ]
+    },
+    {
+      "id": "response-context",
+      "t": "Chọn phản hồi phù hợp ý giao tiếp",
+      "text": "Với lời nói ngắn và các phản hồi, nghe trọn phát ngôn: có thể là câu hỏi hoặc thông báo. Chọn phản hồi giải quyết nhu cầu hay nối ý hợp lý. Khi chưa có bản chép, đây là chiến lược của dạng phản hồi, chưa xác định kiểu câu hay kiến thức yếu.",
+      "ex": [
+        [
+          "Read or listen to the complete context before choosing.",
+          "Đọc hoặc nghe đầy đủ ngữ cảnh trước khi chọn."
+        ]
+      ]
+    },
+    {
+      "id": "sentence-cohesion",
+      "t": "Chèn câu và nối mạch đoạn",
+      "text": "Đọc trước và sau vị trí chèn. Kiểm đại từ quy chiếu, trình tự thời gian, quan hệ khái quát–ví dụ và liên từ. Câu đứng riêng đúng ngữ pháp vẫn có thể không nối được mạch đoạn.",
+      "ex": [
+        [
+          "Read or listen to the complete context before choosing.",
+          "Đọc hoặc nghe đầy đủ ngữ cảnh trước khi chọn."
+        ]
+      ]
+    },
+    {
+      "id": "fill-context",
+      "t": "Điền chỗ trống trong đoạn",
+      "text": "Tìm đúng số chỗ trống trong bài gốc. Xét cấu trúc quanh chỗ trống, nghĩa câu và quan hệ với câu trước/sau; so đủ các lựa chọn. Đây là chiến lược điền đoạn, chưa kết luận câu hỏi kiểm từ loại, từ vựng hay thì.",
+      "ex": [
+        [
+          "Read or listen to the complete context before choosing.",
+          "Đọc hoặc nghe đầy đủ ngữ cảnh trước khi chọn."
+        ]
+      ]
+    },
+    {
+      "id": "context-intent",
+      "t": "Ý định của câu được trích",
+      "text": "Đọc câu trích trong lượt lời hoặc đoạn văn xung quanh. Phân biệt nghĩa đen và hành động giao tiếp như đề nghị, nhắc nhở, từ chối. Chọn ý định có bằng chứng, không chỉ bản dịch từng từ.",
+      "ex": [
+        [
+          "Read or listen to the complete context before choosing.",
+          "Đọc hoặc nghe đầy đủ ngữ cảnh trước khi chọn."
+        ]
+      ]
+    },
+    {
+      "id": "graphic-use",
+      "t": "Kết hợp lời nghe và bảng / sơ đồ",
+      "text": "Khi câu hỏi yêu cầu xem hình, lấy tiêu chí từ lời nói rồi dò đúng hàng, cột, mã hoặc vị trí trong hình gốc. Phân biệt lựa chọn cũ với thay đổi mới. Đọc tiêu đề, đơn vị và điều kiện; không chọn chỉ vì nghe trùng một con số.",
+      "ex": [
+        [
+          "The woman chooses the room for twelve people.",
+          "Người phụ nữ chọn phòng cho mười hai người."
+        ]
+      ]
+    },
+    {
+      "id": "cross-reference",
+      "t": "Đối chiếu điều kiện giữa các tài liệu",
+      "text": "Tách điều kiện hoặc yêu cầu trong một tài liệu, rồi đối chiếu thông tin tương ứng ở tài liệu kia. Kiểm tên người, ngày, mã sản phẩm và ngoại lệ. Chỉ ghép các dữ kiện cùng đối tượng, không suy thêm dữ liệu ngoài đề.",
+      "ex": [
+        [
+          "The customer needs a room after 2 P.M.; the schedule lists Room B at 3 P.M.",
+          "Khách cần phòng sau 2 giờ chiều; lịch ghi phòng B lúc 3 giờ chiều."
+        ]
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "cum-co-dinh",
+      "q": "Please _____ a decision by Friday. (make / do)",
+      "a": "make",
+      "e": "Cụm tự nhiên là make a decision."
+    },
+    {
+      "id": "tu-vung",
+      "q": "Please _____ the form before submitting it. (complete / compete)",
+      "a": "complete",
+      "e": "complete the form = điền đầy đủ mẫu; compete = cạnh tranh."
+    },
+    {
+      "id": "purpose",
+      "q": "“I am calling to confirm your reservation.” Mục đích cuộc gọi? (To confirm a reservation / To cancel a reservation)",
+      "a": "To confirm a reservation",
+      "e": "to confirm nêu trực tiếp mục đích xác nhận đặt chỗ."
+    },
+    {
+      "id": "reason",
+      "q": "“The meeting was postponed because the speaker was ill.” Vì sao hoãn họp? (The speaker was ill / The room was too small)",
+      "a": "The speaker was ill",
+      "e": "Mệnh đề sau because nêu lý do diễn giả bị ốm."
+    },
+    {
+      "id": "inference",
+      "q": "“All morning flights are fully booked. We can offer you a seat at 3 P.M.” Có thể suy ra điều gì? (A seat is available in the afternoon / A morning seat is available)",
+      "a": "A seat is available in the afternoon",
+      "e": "3 P.M. là buổi chiều; mọi chuyến sáng đã kín chỗ."
+    },
+    {
+      "id": "next-action",
+      "q": "“Please send me the revised schedule by Friday.” Người nói yêu cầu làm gì? (Send the revised schedule / Revise the budget)",
+      "a": "Send the revised schedule",
+      "e": "send me the revised schedule nêu đúng hành động và đối tượng."
+    },
+    {
+      "id": "detail",
+      "q": "“Signature members receive a 10 percent discount.” Mức giảm giá là bao nhiêu? (10 percent / 15 percent)",
+      "a": "10 percent",
+      "e": "10 percent là chi tiết được nêu; không thêm số ngoài văn bản."
+    },
+    {
+      "id": "context-word",
+      "q": "“There is no charge for delivery.” charge ở đây nghĩa là gì? (fee (phí) / accusation (cáo buộc))",
+      "a": "fee (phí)",
+      "e": "Ngữ cảnh giao hàng dùng charge với nghĩa phí."
+    },
+    {
+      "id": "location",
+      "q": "“The training session will be held in Room 204.” Buổi đào tạo ở đâu? (Room 204 / Room 240)",
+      "a": "Room 204",
+      "e": "Cụm in Room 204 xác định nơi tổ chức."
+    },
+    {
+      "id": "time",
+      "q": "Văn bản: “The meeting has been moved from Monday to Wednesday.” Ngày họp đã xác nhận là? (Wednesday / Monday)",
+      "a": "Wednesday",
+      "e": "has been moved from…to… xác nhận lịch mới là Wednesday (thứ Tư), không phải lịch cũ Monday (thứ Hai)."
+    },
+    {
+      "id": "not-detail",
+      "q": "“The price includes breakfast and parking. Wi-Fi costs extra.” Dịch vụ nào KHÔNG bao gồm trong giá? (Wi-Fi / Parking)",
+      "a": "Wi-Fi",
+      "e": "costs extra cho biết Wi-Fi phải trả thêm; parking đã nằm trong giá."
+    },
+    {
+      "id": "photo-statement",
+      "q": "Ảnh: một chiếc xe đỗ yên. Câu nào chỉ trạng thái đỗ? (The car is parked. / The car is being repaired.)",
+      "a": "The car is parked.",
+      "e": "is parked mô tả trạng thái; being repaired nói đang được sửa và cần bằng chứng khác."
+    },
+    {
+      "id": "response-wh",
+      "q": "“How do you like the soup?” Chọn phản hồi. (It is delicious. / By bus.)",
+      "a": "It is delicious.",
+      "e": "How do you like hỏi cảm nhận; delicious nêu nhận xét món súp."
+    },
+    {
+      "id": "response-polar",
+      "q": "“Have you sent the report?” Chọn phản hồi. (I sent it this morning. / The rent is high.)",
+      "a": "I sent it this morning.",
+      "e": "sent it this morning xác nhận việc đã gửi báo cáo, dù không nói yes."
+    },
+    {
+      "id": "response-tag",
+      "q": "“You did not call her, did you?” — “Yes, I did.” Người trả lời đã gọi chưa? (Đã gọi / Chưa gọi)",
+      "a": "Đã gọi",
+      "e": "Yes, I did xác nhận đã thực hiện hành động call."
+    },
+    {
+      "id": "response-request",
+      "q": "“Could you send the file?” Chọn phản hồi. (Sure, I will send it now. / The file is blue.)",
+      "a": "Sure, I will send it now.",
+      "e": "Câu đáp nhận thực hiện hành động gửi file."
+    },
+    {
+      "id": "response-context",
+      "q": "“The printer is out of paper.” Chọn phản hồi. (I will refill it. / It was printed yesterday.)",
+      "a": "I will refill it.",
+      "e": "Thông báo hết giấy gợi một hành động xử lý là thêm giấy."
+    },
+    {
+      "id": "sentence-cohesion",
+      "q": "“We have renovated the office. ____ The larger rooms can now hold more staff.” Chọn câu nối. (The changes created more space. / The old office had no parking.)",
+      "a": "The changes created more space.",
+      "e": "changes và more space nối việc cải tạo với ví dụ phòng lớn hơn."
+    },
+    {
+      "id": "fill-context",
+      "q": "“We cannot start the tour ____ the guide arrives.” Chọn từ phù hợp nghĩa chờ hướng dẫn viên đến. (until / despite)",
+      "a": "until",
+      "e": "until + mệnh đề nêu mốc kết thúc việc chưa thể bắt đầu; despite không đi trực tiếp với mệnh đề này."
+    },
+    {
+      "id": "context-intent",
+      "q": "Một người nói “It is cold in here” rồi chỉ vào cửa sổ đang mở. Ý định được ngữ cảnh hỗ trợ nhất? (Muốn đóng cửa sổ / Muốn mua máy in)",
+      "a": "Muốn đóng cửa sổ",
+      "e": "Lời nói về lạnh cùng cử chỉ vào cửa sổ hỗ trợ đề nghị đóng cửa."
+    },
+    {
+      "id": "graphic-use",
+      "q": "Bảng: Room A — 8 seats; Room B — 12 seats. Người phụ nữ cần phòng cho 12 người. Chọn phòng nào? (Room B / Room A)",
+      "a": "Room B",
+      "e": "Ghép tiêu chí 12 người với cột số ghế: Room B có 12 ghế."
+    },
+    {
+      "id": "cross-reference",
+      "q": "Email: “I need a room for 10 people.” Bảng: A — 6 seats; B — 12 seats. Phòng nào đáp ứng số chỗ? (B / A)",
+      "a": "B",
+      "e": "B có 12 chỗ, đủ cho 10 người; A chỉ có 6 chỗ."
+    }
+  ]
+}

@@ -1,0 +1,3994 @@
+{
+  "1": {
+    "cue": {
+      "en": "The woman is **reaching for a shelf**.",
+      "vi": "Người phụ nữ đang với tay lên kệ."
+    },
+    "why": "Người đàn ông đẩy xe và người phụ nữ giơ tay về phía kệ. Động tác với tay là chi tiết phân biệt hai người.",
+    "sentenceVi": "Câu nào mô tả đúng bức ảnh?",
+    "optVi": {
+      "A": "Người đàn ông đang mở một ngăn kéo.",
+      "B": "Người đàn ông đang leo thang.",
+      "C": "Người phụ nữ đang với tay lên kệ.",
+      "D": "Người phụ nữ đang quét sàn nhà."
+    },
+    "trap": {
+      "A": "Người đàn ông đang đẩy xe hàng.",
+      "B": "Thang dựa vào tường, không có người leo.",
+      "D": "Người phụ nữ không cầm chổi."
+    },
+    "memo": "So động từ chỉ hành động với người thực hiện."
+  },
+  "2": {
+    "cue": {
+      "en": "A vase **has been set** on a shelf.",
+      "vi": "Một chiếc bình đã được đặt trên kệ."
+    },
+    "why": "Bình hoa nằm trên kệ gắn tường. Has been set mô tả kết quả đã có trong ảnh, nên không cần thấy người đặt bình.",
+    "sentenceVi": "Câu nào mô tả đúng bức ảnh?",
+    "optVi": {
+      "A": "Một số tạp chí đã được xếp chồng lên bàn.",
+      "B": "Một chiếc bình đã được đặt trên kệ.",
+      "C": "Một số rèm cửa đang được kéo lại.",
+      "D": "Một chiếc đèn đang treo từ trần nhà."
+    },
+    "trap": {
+      "A": "Tạp chí nằm rải trên mặt bàn.",
+      "C": "Rèm đã buộc sang hai bên, không có ai kéo.",
+      "D": "Đây là đèn cây đặt trên sàn."
+    },
+    "memo": "are being + phân từ: hành động đang diễn ra."
+  },
+  "3": {
+    "cue": {
+      "en": "He's **pushing a wheelbarrow**.",
+      "vi": "Anh ấy đang đẩy một chiếc xe cút kít."
+    },
+    "why": "Hai tay người đàn ông đặt trên tay cầm, bánh xe ở phía trước. Tư thế đó cho thấy anh đang đẩy xe cút kít.",
+    "sentenceVi": "Câu nào mô tả đúng bức ảnh?",
+    "optVi": {
+      "A": "Anh ấy đang leo đồi.",
+      "B": "Anh ấy đang vác một cái bao.",
+      "C": "Anh ấy đang đẩy một chiếc xe cút kít.",
+      "D": "Anh ấy đang dựa vào hàng rào."
+    },
+    "trap": {
+      "A": "Người đàn ông đi trên lối đất tương đối bằng.",
+      "B": "Bao tải nằm trên xe, không ở trên vai.",
+      "D": "Người đàn ông đang đi, không tựa vào hàng rào."
+    },
+    "memo": ""
+  },
+  "4": {
+    "cue": {
+      "en": "An audience is **watching a presenter**.",
+      "vi": "Khán giả đang xem một người thuyết trình."
+    },
+    "why": "Những người ngồi hướng về người đang đứng trước bảng. Hướng nhìn và tư thế cho thấy họ đang theo dõi phần trình bày.",
+    "sentenceVi": "Câu nào mô tả đúng bức ảnh?",
+    "optVi": {
+      "A": "Khán giả đang xem một người thuyết trình.",
+      "B": "Một số người đang sắp xếp lại phòng.",
+      "C": "Một máy chiếu đang được điều chỉnh trên bàn.",
+      "D": "Một số tài liệu đang được trao cho một nhóm."
+    },
+    "trap": {
+      "B": "Bàn ghế vẫn ở nguyên vị trí; mọi người đang ngồi.",
+      "C": "Không ai đang chạm vào máy chiếu.",
+      "D": "Không thấy động tác đưa giấy cho người khác."
+    },
+    "memo": ""
+  },
+  "5": {
+    "cue": {
+      "en": "They're **rearranging some furniture**.",
+      "vi": "Họ đang sắp xếp lại đồ đạc."
+    },
+    "why": "Hai người cùng cầm chiếc bàn ở hai phía. Họ đang di chuyển đồ đạc trong phòng.",
+    "sentenceVi": "Câu nào mô tả đúng bức ảnh?",
+    "optVi": {
+      "A": "Họ đang mở cửa sổ.",
+      "B": "Họ đang sắp xếp lại đồ đạc.",
+      "C": "Họ đang treo tranh lên tường.",
+      "D": "Họ đang dọn bàn."
+    },
+    "trap": {
+      "A": "Hai người không thao tác ở cửa sổ.",
+      "C": "Tranh đã ở sẵn trên tường.",
+      "D": "Trên bàn không có dấu hiệu chuẩn bị bữa ăn."
+    },
+    "memo": ""
+  },
+  "6": {
+    "cue": {
+      "en": "Some people are **standing around a table**.",
+      "vi": "Một số người đang đứng xung quanh bàn."
+    },
+    "why": "Nhóm người đều đứng cạnh bàn, hướng vào phần mặt bàn có giấy tờ. Chú ý từ chỉ vị trí around.",
+    "sentenceVi": "Câu nào mô tả đúng bức ảnh?",
+    "optVi": {
+      "A": "Một số người đang đứng xung quanh bàn.",
+      "B": "Một số người đang mở cửa sổ.",
+      "C": "Một người đàn ông đang viết lên bảng.",
+      "D": "Một người phụ nữ đang rót đồ uống."
+    },
+    "trap": {
+      "B": "Không ai đưa tay mở cửa sổ.",
+      "C": "Bảng trắng không có người đứng viết.",
+      "D": "Cầm cốc chưa phải là đang rót nước."
+    },
+    "memo": ""
+  },
+  "7": {
+    "cue": {
+      "en": "I can install that new software … → **Oh, someone already took care of it.**",
+      "vi": "Tôi có thể cài phần mềm mới đó… → Ồ, có người đã lo việc đó rồi."
+    },
+    "why": "Người nói ngỏ ý giúp. Took care of it cùng already cho biết việc đã được người khác xử lý, nên lời đề nghị không còn cần thiết.",
+    "sentenceVi": "Tôi có thể cài đặt phần mềm mới đó trên máy tính xách tay của bạn vào chiều nay.",
+    "optVi": {
+      "A": "Ồ, có người đã lo việc đó rồi.",
+      "B": "Thang máy lại bị hỏng vào sáng nay.",
+      "C": "Máy tính xách tay mới của tôi rất nhanh."
+    },
+    "trap": {
+      "B": "Sự cố thang máy không liên quan đến việc cài phần mềm.",
+      "C": "Lặp laptop nhưng không đáp lại lời đề nghị."
+    },
+    "memo": "Lời đề nghị có thể được từ chối bằng cách báo việc đã xong."
+  },
+  "8": {
+    "cue": {
+      "en": "Why … costing more than the quote? → **It's probably the extra color pages.**",
+      "vi": "Vì sao lại tốn hơn báo giá? → Có lẽ là do các trang in màu phụ trội."
+    },
+    "why": "Why yêu cầu nguyên nhân. Việc thêm các trang in màu giải thích khoản chênh so với báo giá.",
+    "sentenceVi": "Tại sao đơn hàng này cuối cùng lại tốn nhiều tiền hơn báo giá?",
+    "optVi": {
+      "A": "Tôi đã sử dụng địa điểm này vài lần.",
+      "B": "Không, báo giá vẫn ở trên điện thoại của tôi.",
+      "C": "Có lẽ là do các trang in màu phụ trội."
+    },
+    "trap": {
+      "A": "Kể số lần từng dùng dịch vụ không giải thích chi phí lần này.",
+      "B": "No không cung cấp lý do cho câu hỏi Why."
+    },
+    "memo": "Why: tìm nguyên nhân, kể cả khi không có because."
+  },
+  "9": {
+    "cue": {
+      "en": "Who's taking over …? → **I believe Harold is.**",
+      "vi": "Ai sẽ tiếp nhận ca…? → Tôi tin là Harold."
+    },
+    "why": "Who hỏi người nhận ca. Harold is rút gọn của Harold is taking over the night shift, nên không cần lặp lại hành động.",
+    "sentenceVi": "Ai sẽ tiếp quản ca trực đêm?",
+    "optVi": {
+      "A": "Không phải cho đến nửa đêm.",
+      "B": "Ở khu vực phía đông.",
+      "C": "Tôi tin là Harold."
+    },
+    "trap": {
+      "A": "Mốc giờ trả lời When, không xác định người.",
+      "B": "Địa điểm trả lời Where, không xác định người."
+    },
+    "memo": ""
+  },
+  "10": {
+    "cue": {
+      "en": "What's the set-design crew putting together …? → **I only handle the sound in here.**",
+      "vi": "Đội thiết kế bối cảnh đang dựng gì…? → Tôi chỉ xử lý âm thanh ở đây thôi."
+    },
+    "why": "Người đáp phụ trách âm thanh, thuộc phần việc khác. Câu trả lời ngụ ý họ không biết đội dựng bối cảnh đang làm gì.",
+    "sentenceVi": "Đội thiết kế bối cảnh đang lắp ráp cái gì ngay bây giờ?",
+    "optVi": {
+      "A": "Lúc nào đó sau bữa trưa.",
+      "B": "Tôi chỉ xử lý âm thanh ở đây thôi.",
+      "C": "Bối cảnh trông rất tuyệt vào tối qua."
+    },
+    "trap": {
+      "A": "Mốc giờ không cho biết đội đang dựng thứ gì.",
+      "C": "Nhận xét tối qua không nói việc đội đang làm lúc này."
+    },
+    "memo": ""
+  },
+  "11": {
+    "cue": {
+      "en": "not sure how to start these washing machines → **I can help you with that.**",
+      "vi": "chưa rõ cách bật mấy chiếc máy giặt này → Tôi có thể giúp bạn việc đó."
+    },
+    "why": "Người nói gặp khó khăn khi bật máy giặt. With that trỏ đến thao tác vừa nêu, nên lời đề nghị trợ giúp đáp đúng tình huống.",
+    "sentenceVi": "Tôi không chắc làm thế nào để khởi động những máy giặt này.",
+    "optVi": {
+      "A": "Các tạp chí ở trên bàn.",
+      "B": "Chúng đã khô rồi.",
+      "C": "Tôi có thể giúp bạn việc đó."
+    },
+    "trap": {
+      "A": "Thông tin về đồ đọc trên bàn không giúp vận hành máy.",
+      "B": "Tình trạng quần áo không giải quyết thao tác bật máy."
+    },
+    "memo": ""
+  },
+  "12": {
+    "cue": {
+      "en": "Where is this year's retirement dinner …? → **They haven't settled on a place yet.**",
+      "vi": "Tiệc chia tay người nghỉ hưu sẽ tổ chức ở đâu? → Họ vẫn chưa chốt được địa điểm."
+    },
+    "why": "Where hỏi nơi tổ chức. Haven't settled on cho biết họ chưa thống nhất địa điểm, nên hiện chưa có nơi để báo.",
+    "sentenceVi": "Bữa tối chia tay nghỉ hưu năm nay sẽ được tổ chức ở đâu?",
+    "optVi": {
+      "A": "Khoảng bốn mươi khách đã phản hồi.",
+      "B": "Họ vẫn chưa chốt được địa điểm.",
+      "C": "Vui lòng đợi một lát."
+    },
+    "trap": {
+      "A": "Số người phản hồi không xác định nơi tổ chức.",
+      "C": "Đề nghị chờ không làm rõ địa điểm hoặc tình trạng chọn địa điểm."
+    },
+    "memo": ""
+  },
+  "13": {
+    "cue": {
+      "en": "Does the dock crew know about the extra ferry trip …? → **Yes, I told them first thing this morning.**",
+      "vi": "Đội ở bến đã biết về chuyến phà tăng cường chưa? → Có, tôi đã bảo họ đầu tiên vào sáng nay."
+    },
+    "why": "Told them giải thích vì sao câu trả lời là Yes. Them chỉ đội ở bến và nội dung đã báo là chuyến phà tăng cường.",
+    "sentenceVi": "Nhóm công nhân ở bến tàu có biết về chuyến phà bổ sung mà chúng ta đã thêm vào hôm nay không?",
+    "optVi": {
+      "A": "Nó ở ngay cạnh đoạn dốc lên xuống hàng.",
+      "B": "Cảm ơn, nhưng hiện tại tôi ổn.",
+      "C": "Có, tôi đã bảo họ đầu tiên vào sáng nay."
+    },
+    "trap": {
+      "A": "Nhắc chỗ lên xuống phà nhưng không xác nhận đội đã được báo.",
+      "B": "Lời cảm ơn không xác nhận đội có biết tin hay không."
+    },
+    "memo": ""
+  },
+  "14": {
+    "cue": {
+      "en": "When does the new exhibit open …? → **As soon as the renovations are finished.**",
+      "vi": "Khi nào triển lãm mới mở cửa? → Ngay sau khi việc cải tạo hoàn thành."
+    },
+    "why": "As soon as gắn thời điểm mở cửa với lúc việc cải tạo hoàn tất. When có thể được trả lời bằng mốc sự kiện.",
+    "sentenceVi": "Khi nào triển lãm mới mở cửa cho công chúng?",
+    "optVi": {
+      "A": "Cửa hàng lưu niệm mở cửa đến sáu giờ.",
+      "B": "Ngay sau khi việc cải tạo hoàn thành.",
+      "C": "Vâng, chúng tôi rất thích nó."
+    },
+    "trap": {
+      "A": "Giờ đóng cửa của cửa hàng không phải ngày mở triển lãm.",
+      "C": "Yes không nêu thời điểm."
+    },
+    "memo": ""
+  },
+  "15": {
+    "cue": {
+      "en": "Would you like me to carry these plants …? → **Yes, that'd save me a trip.**",
+      "vi": "Bạn có muốn tôi mang mấy chậu cây này giúp không? → Vâng, điều đó sẽ giúp tôi đỡ phải đi lại một chuyến."
+    },
+    "why": "Would you like me to là lời ngỏ ý giúp. Save me a trip cho biết người được hỏi đồng ý vì đỡ một chuyến đi.",
+    "sentenceVi": "Bạn có muốn tôi mang những chậu cây này ra xe của bạn không?",
+    "optVi": {
+      "A": "Vâng, điều đó sẽ giúp tôi đỡ phải đi lại một chuyến.",
+      "B": "Tôi tưới nước cho chúng mỗi sáng.",
+      "C": "Những cây đó cần nhiều ánh nắng hơn."
+    },
+    "trap": {
+      "B": "Việc chăm cây không trả lời lời đề nghị mang cây ra xe.",
+      "C": "Nhận xét ánh sáng không quyết định có nhận giúp hay không."
+    },
+    "memo": ""
+  },
+  "16": {
+    "cue": {
+      "en": "When is the band due to arrive …? → **It's on the front-desk schedule.**",
+      "vi": "Ban nhạc dự kiến đến lúc nào? → Giờ đó có ghi trên lịch ở quầy lễ tân."
+    },
+    "why": "Câu đáp chỉ nơi xem giờ ban nhạc đến. Lịch ở quầy lễ tân cung cấp được thông tin mà người hỏi cần.",
+    "sentenceVi": "Khi nào ban nhạc dự kiến đến để phỏng vấn?",
+    "optVi": {
+      "A": "Giờ đó có ghi trên lịch ở quầy lễ tân.",
+      "B": "Trên album bị cấm.",
+      "C": "Ngay bên ngoài lối vào chính."
+    },
+    "trap": {
+      "B": "Banned gần âm với band nhưng không liên quan lịch đến.",
+      "C": "Nơi ban nhạc tới không cho biết họ tới lúc nào."
+    },
+    "memo": ""
+  },
+  "17": {
+    "cue": {
+      "en": "Where … the restrooms? → **Just past the ticket counter, on your left.**",
+      "vi": "Nhà vệ sinh ở đâu? → Ngay qua quầy bán vé, ở bên trái bạn."
+    },
+    "why": "Past the ticket counter và on your left tạo thành chỉ đường theo hai bước. Cả hai đều trả lời đúng câu hỏi Where.",
+    "sentenceVi": "Tôi có thể tìm nhà vệ sinh ở đâu?",
+    "optVi": {
+      "A": "Vâng, cuối cùng tôi đã tìm thấy chỗ ngồi của mình.",
+      "B": "Ngay qua quầy bán vé, ở bên trái bạn.",
+      "C": "Trong khoảng mười phút nữa."
+    },
+    "trap": {
+      "A": "Yes không cho biết phải đi về đâu.",
+      "C": "Thông tin về thời gian không chỉ được vị trí."
+    },
+    "memo": ""
+  },
+  "18": {
+    "cue": {
+      "en": "Why aren't there any pastries … yet? → **Because the morning batch is still baking.**",
+      "vi": "Sao vẫn chưa có bánh ngọt? → Bởi vì mẻ bánh buổi sáng vẫn đang nướng."
+    },
+    "why": "Still baking cho thấy mẻ đầu ngày chưa sẵn sàng để đưa ra tủ. Đó là nguyên nhân phù hợp với yet trong câu hỏi.",
+    "sentenceVi": "Tại sao vẫn chưa có bánh ngọt nào được bày trong tủ kính vậy?",
+    "optVi": {
+      "A": "Một khay bánh tart trái cây.",
+      "B": "Bởi vì mẻ bánh buổi sáng vẫn đang nướng.",
+      "C": "Tôi sẽ lau sạch tủ kính sau."
+    },
+    "trap": {
+      "A": "Nhắc một loại bánh nhưng không giải thích vì sao tủ đang trống.",
+      "C": "Việc lau tủ không được nối với tình trạng bánh chưa sẵn sàng."
+    },
+    "memo": ""
+  },
+  "19": {
+    "cue": {
+      "en": "Are any of the tennis courts open …? → **No, they're all booked until four.**",
+      "vi": "Còn sân tennis nào trống không? → Không, tất cả đã được đặt trước cho đến bốn giờ."
+    },
+    "why": "Open trong câu hỏi nghĩa là còn sân trống để chơi. All booked until four giải thích vì sao hiện tại không còn sân.",
+    "sentenceVi": "Sân tennis nào có mở cửa lúc này không?",
+    "optVi": {
+      "A": "Quầy bán đồ ăn nhẹ mở cửa lúc mười một giờ.",
+      "B": "Vâng, đó là một trận đấu tennis tuyệt vời.",
+      "C": "Không, tất cả đã được đặt trước cho đến bốn giờ."
+    },
+    "trap": {
+      "A": "Tình trạng quầy ăn không cho biết sân có trống.",
+      "B": "Lặp tennis nhưng nói đến trận đấu, không nói tình trạng đặt sân."
+    },
+    "memo": ""
+  },
+  "20": {
+    "cue": {
+      "en": "The heater … isn't working. → **I'll ask the technician to come by this afternoon.**",
+      "vi": "Máy sưởi… không hoạt động. → Tôi sẽ nhờ kỹ thuật viên ghé qua vào chiều nay."
+    },
+    "why": "Câu trần thuật báo một sự cố. Người đáp nhận việc gọi kỹ thuật viên đến, tức đưa ra bước xử lý trực tiếp.",
+    "sentenceVi": "Máy sưởi ở khu vực chờ không hoạt động.",
+    "optVi": {
+      "A": "Tôi sẽ nhờ kỹ thuật viên ghé qua vào chiều nay.",
+      "B": "Vâng, mọi người đều làm việc muộn tối nay.",
+      "C": "Phòng chờ có rất nhiều chỗ ngồi trống."
+    },
+    "trap": {
+      "B": "Working ở đây nói máy vận hành, không nói nhân viên làm muộn.",
+      "C": "Lặp lại địa điểm nhưng không đề xuất xử lý sự cố."
+    },
+    "memo": ""
+  },
+  "21": {
+    "cue": {
+      "en": "Why is this sculpture … covered? → **The artist wants to reveal it herself.**",
+      "vi": "Vì sao tượng này được che? → Nghệ sĩ muốn tự mình hé lộ nó."
+    },
+    "why": "Herself nhấn mạnh tác giả muốn đích thân công bố tác phẩm. Vì vậy bức tượng vẫn được giữ kín cho tới lúc đó.",
+    "sentenceVi": "Tại sao bức tượng này vẫn được che lại vậy?",
+    "optVi": {
+      "A": "Nghệ sĩ muốn tự mình hé lộ nó.",
+      "B": "Một nhà điêu khắc nổi tiếng đã làm ra nó.",
+      "C": "Nó cao gần bảy feet."
+    },
+    "trap": {
+      "B": "Danh tính tác giả không cho biết vì sao tượng còn phủ.",
+      "C": "Kích thước không giải thích việc chưa mở khăn phủ."
+    },
+    "memo": ""
+  },
+  "22": {
+    "cue": {
+      "en": "about to count the cash in the register → **I can double-check it for you.**",
+      "vi": "sắp đếm tiền trong máy tính tiền → Tôi có thể kiểm tra lại giúp bạn."
+    },
+    "why": "About to báo việc sắp làm. Double-check it là ngỏ ý giúp đối chiếu số tiền sau khi người nói đếm.",
+    "sentenceVi": "Tôi chuẩn bị đếm tiền mặt trong máy tính tiền đây.",
+    "optVi": {
+      "A": "Bạn có thể đăng ký ở quầy lễ tân.",
+      "B": "Có, tổng số tiền đã khớp vào ngày hôm qua.",
+      "C": "Tôi có thể kiểm tra lại giúp bạn."
+    },
+    "trap": {
+      "A": "Register nghĩa khác trong câu đáp không liên quan đến máy tính tiền.",
+      "B": "Yes đáp như thể người nói vừa hỏi xác nhận."
+    },
+    "memo": ""
+  },
+  "23": {
+    "cue": {
+      "en": "Have you done the tire rotation …? → **I got it done before lunch.**",
+      "vi": "Bạn đã đảo lốp chưa? → Tôi đã làm xong trước giờ trưa."
+    },
+    "why": "Yet hỏi công việc đã xong chưa. Got it done xác nhận đã hoàn thành, còn before lunch cung cấp thêm mốc thời gian.",
+    "sentenceVi": "Bạn đã đảo lốp xe chưa?",
+    "optVi": {
+      "A": "Lốp mới cho hai bánh trước.",
+      "B": "Tôi đã làm xong trước giờ trưa.",
+      "C": "Tổng cộng là 60 đô la."
+    },
+    "trap": {
+      "A": "Nhắc đến lốp nhưng không xác nhận việc đảo lốp.",
+      "C": "Câu hỏi không hỏi giá dịch vụ."
+    },
+    "memo": ""
+  },
+  "24": {
+    "cue": {
+      "en": "Why are the customer wait times so long …? → **Because several agents called in sick.**",
+      "vi": "Vì sao khách phải chờ lâu vậy? → Bởi vì một số nhân viên gọi điện báo ốm."
+    },
+    "why": "Nhân viên báo nghỉ ốm làm giảm số người phục vụ. Điều đó giải thích vì sao khách phải chờ lâu hơn.",
+    "sentenceVi": "Tại sao thời gian chờ của khách hàng hôm nay lại lâu thế?",
+    "optVi": {
+      "A": "Gần bốn mươi một giờ.",
+      "B": "Khoảng mười phút mỗi người.",
+      "C": "Bởi vì một số nhân viên gọi điện báo ốm."
+    },
+    "trap": {
+      "A": "Câu trả lời không chỉ ra điều gì làm hàng chờ dài hôm nay.",
+      "B": "Thời lượng cho từng khách không giải thích nguyên nhân phát sinh chậm trễ."
+    },
+    "memo": ""
+  },
+  "25": {
+    "cue": {
+      "en": "How did you like the apartment …? → **It felt a little small, honestly.**",
+      "vi": "Bạn thấy căn hộ thế nào? → Thú thật là tôi thấy nó hơi nhỏ."
+    },
+    "why": "How did you like hỏi ấn tượng sau khi xem. Câu trả lời nêu một nhận xét cá nhân về không gian căn hộ.",
+    "sentenceVi": "Bạn thấy căn hộ vừa đi xem thế nào?",
+    "optVi": {
+      "A": "Thú thật là tôi thấy nó hơi nhỏ.",
+      "B": "Tiền thuê khoảng 1.200 một tháng.",
+      "C": "Vâng, tôi thường đi bộ đi làm."
+    },
+    "trap": {
+      "B": "Chỉ báo giá thuê mà không đưa ra đánh giá.",
+      "C": "Walked through nghĩa là đi xem căn hộ, không hỏi chuyện đi bộ."
+    },
+    "memo": ""
+  },
+  "26": {
+    "cue": {
+      "en": "Has the free trial ended …? → **No, it runs through the end of the month.**",
+      "vi": "Thời gian dùng thử đã hết chưa? → Chưa, nó kéo dài đến hết tháng."
+    },
+    "why": "Runs through the end of the month cho biết lượt dùng thử vẫn còn hiệu lực tới cuối tháng. Vì vậy câu đáp phủ định việc đã hết hạn.",
+    "sentenceVi": "Thời gian dùng thử miễn phí cho phần mềm thiết kế của chúng ta đã kết thúc chưa?",
+    "optVi": {
+      "A": "Ở phòng máy chủ tầng hai.",
+      "B": "Toàn bộ đội ngũ thiết kế phụ thuộc vào nó.",
+      "C": "Chưa, nó kéo dài đến hết tháng."
+    },
+    "trap": {
+      "A": "Nơi có phần mềm không cho biết hạn dùng thử.",
+      "B": "Mức độ sử dụng không xác định ngày kết thúc."
+    },
+    "memo": ""
+  },
+  "27": {
+    "cue": {
+      "en": "Which recipe did you enjoy making …? → **The lemon tart, definitely.**",
+      "vi": "Bạn thích làm món nào? → Chắc chắn là bánh tart chanh."
+    },
+    "why": "Which yêu cầu chọn một món trong số những món đã làm. Definitely nhấn mạnh người nói có lựa chọn rõ ràng.",
+    "sentenceVi": "Bạn thích làm công thức nào nhất?",
+    "optVi": {
+      "A": "Chắc chắn là bánh tart chanh.",
+      "B": "Vâng, cả buổi học đều vui.",
+      "C": "Tôi để hóa đơn trong túi."
+    },
+    "trap": {
+      "B": "Lời khen cả buổi không chỉ ra món nào.",
+      "C": "Receipt gần âm với recipe nhưng chỉ hóa đơn."
+    },
+    "memo": "Nghe riêng recipe và receipt."
+  },
+  "28": {
+    "cue": {
+      "en": "When did this arena hold its very first event? → **Long before I started working here.**",
+      "vi": "Đấu trường này tổ chức sự kiện đầu tiên khi nào? → Từ rất lâu trước khi tôi bắt đầu làm ở đây."
+    },
+    "why": "Long before đưa ra mốc tương đối: sự kiện diễn ra lâu trước lúc người trả lời làm ở đó. When không bắt buộc có ngày chính xác.",
+    "sentenceVi": "Nhà thi đấu này tổ chức sự kiện đầu tiên khi nào?",
+    "optVi": {
+      "A": "Từ rất lâu trước khi tôi bắt đầu làm ở đây.",
+      "B": "Gần hai mươi nghìn người.",
+      "C": "Tôi nghĩ là thị trưởng thời đó."
+    },
+    "trap": {
+      "B": "Số người trả lời How many.",
+      "C": "Tên một người ở thời đó không xác định thời điểm."
+    },
+    "memo": ""
+  },
+  "29": {
+    "cue": {
+      "en": "return the car at a different branch? → **There's an extra charge for that.**",
+      "vi": "trả xe tại chi nhánh khác? → Việc đó phải trả thêm phí."
+    },
+    "why": "Phụ phí cho that trỏ lại việc trả xe ở chi nhánh khác. Đáp lời này ngầm xác nhận được trả xe ở đó nếu trả thêm tiền.",
+    "sentenceVi": "Tôi có thể trả xe ở chi nhánh khác không?",
+    "optVi": {
+      "A": "Chi nhánh kia đóng cửa lúc sáu giờ.",
+      "B": "Việc đó phải trả thêm phí.",
+      "C": "Xe chạy rất êm."
+    },
+    "trap": {
+      "A": "Giờ đóng cửa không xác nhận được phép trả xe ở nơi khác.",
+      "C": "Cảm giác khi lái xe không liên quan điều kiện trả xe."
+    },
+    "memo": ""
+  },
+  "30": {
+    "cue": {
+      "en": "The … delivery truck still hasn't come in, has it? → **Someone said he got held up in traffic.**",
+      "vi": "Xe giao hàng… vẫn chưa đến, đúng không? → Có người nói anh ấy bị kẹt xe."
+    },
+    "why": "Câu hỏi đuôi cần xác nhận chuyến chiều vẫn chưa tới. Tin tài xế kẹt xe giải thích vì sao xe đến chậm.",
+    "sentenceVi": "Xe tải giao hàng buổi chiều vẫn chưa đến, đúng không?",
+    "optVi": {
+      "A": "Có người nói anh ấy bị kẹt xe.",
+      "B": "Họ dỡ hàng ở bến đằng xa.",
+      "C": "Hàng được giao vào mỗi thứ Ba."
+    },
+    "trap": {
+      "B": "Chỗ dỡ hàng không cho biết xe hôm nay đã tới chưa.",
+      "C": "Lịch thường lệ không xác nhận tình trạng chuyến chiều nay."
+    },
+    "memo": ""
+  },
+  "31": {
+    "cue": {
+      "en": "Who's in charge of checking the machines …? → **Gareth, the floor supervisor.**",
+      "vi": "Ai phụ trách kiểm tra các máy? → Gareth, giám sát xưởng."
+    },
+    "why": "In charge of hỏi người chịu trách nhiệm. Gareth được nêu đích danh kèm chức vụ, đủ để xác định người cần hỏi.",
+    "sentenceVi": "Ai phụ trách kiểm tra máy móc trước mỗi ca làm?",
+    "optVi": {
+      "A": "Hôm qua tôi trả phòng/ra về sớm.",
+      "B": "Gareth, giám sát xưởng.",
+      "C": "Ngay sau giờ nghỉ buổi sáng."
+    },
+    "trap": {
+      "A": "Người nói kể lúc mình rời đi, không nêu ai kiểm tra máy.",
+      "C": "Mốc giờ trả lời When chứ không xác định người."
+    },
+    "memo": ""
+  },
+  "32": {
+    "cue": {
+      "en": "Your lease ends Friday, Mr. Ramsey, so I'm checking each room against the list before you hand the place back.",
+      "vi": "Hợp đồng thuê của ông hết hạn thứ Sáu, nên tôi đang kiểm tra từng phòng trước khi ông trả lại chỗ ở."
+    },
+    "why": "Lease ends và hand the place back là dấu hiệu trả nhà thuê. Việc kiểm từng phòng và bàn giao chìa khóa phù hợp với căn hộ đã thuê.",
+    "sentenceVi": "Cuộc trò chuyện này nhiều khả năng diễn ra ở đâu?",
+    "optVi": {
+      "A": "Trong phòng khách sạn",
+      "B": "Tại cơ sở kho chứa đồ",
+      "C": "Trong tòa nhà văn phòng",
+      "D": "Trong căn hộ cho thuê"
+    },
+    "trap": {
+      "A": "Thủ tục có hợp đồng, tiền cọc và mẫu trả nhà, không phải trả phòng khách sạn.",
+      "B": "Chỗ kiểm có nhiều phòng và ban công, không phải nơi chứa hàng.",
+      "C": "Văn phòng tòa nhà chỉ là nơi để chìa khóa."
+    },
+    "memo": ""
+  },
+  "33": {
+    "cue": {
+      "en": "there are deep scratches in the floor where those heavy pieces stood",
+      "vi": "có những vết xước sâu trên sàn ở chỗ đặt mấy món đồ nặng"
+    },
+    "why": "Deep scratches cụ thể hóa tình trạng bề mặt sàn bị hư hại. Vì vượt mức hao mòn thường lệ, chi phí sửa sẽ trừ vào tiền cọc.",
+    "sentenceVi": "Người phụ nữ nói vấn đề là gì?",
+    "optVi": {
+      "A": "Một số đồ đạc chưa được chuyển ra.",
+      "B": "Một khoản thanh toán chưa nhận được.",
+      "C": "Bề mặt sàn đã bị hư hại.",
+      "D": "Một việc sửa chữa đã làm kém."
+    },
+    "trap": {
+      "A": "Kệ sách còn lại sẽ được dọn chiều nay, và cô đồng ý.",
+      "B": "Cô nói trừ chi phí sửa từ tiền cọc, không nhắc khoản chưa thanh toán.",
+      "D": "Đội thợ còn chưa được đặt lịch."
+    },
+    "memo": ""
+  },
+  "34": {
+    "cue": {
+      "en": "Please write your next address on the move-out form.",
+      "vi": "Xin ông ghi địa chỉ sắp tới vào biểu mẫu trả nhà."
+    },
+    "why": "Write và move-out form cho biết phải ghi thông tin bằng văn bản. Địa chỉ mới được dùng để gửi phần tiền cọc còn lại.",
+    "sentenceVi": "Người phụ nữ yêu cầu người đàn ông làm gì?",
+    "optVi": {
+      "A": "Tự hoàn thiện lại sàn",
+      "B": "Ghi địa chỉ mới ra giấy",
+      "C": "Để chìa khóa cho hàng xóm",
+      "D": "Đặt lịch kiểm tra lần hai"
+    },
+    "trap": {
+      "A": "Người đàn ông tự đề nghị sửa, nhưng cô từ chối.",
+      "C": "Chìa khóa để ở văn phòng tòa nhà, không giao hàng xóm.",
+      "D": "Cô đặt lịch thợ sửa, không đặt buổi kiểm tra lần hai."
+    },
+    "memo": ""
+  },
+  "35": {
+    "cue": {
+      "en": "we're asking shoppers to taste it and tell us what they think",
+      "vi": "chúng tôi đang mời người mua sắm nếm thử và cho biết ý kiến"
+    },
+    "why": "Taste it rồi tell us what they think là cách lấy phản hồi về sốt mì. Gói mẫu và thẻ quà giúp mời khách tham gia khảo sát.",
+    "sentenceVi": "Tại sao người phụ nữ bắt chuyện với người đàn ông?",
+    "optVi": {
+      "A": "Để thưởng cho anh vì đã mua sắm ở cửa hàng.",
+      "B": "Để lấy ý kiến của anh về một sản phẩm thực phẩm.",
+      "C": "Để biết anh nghĩ gì về cửa hàng.",
+      "D": "Để chỉ cho anh nơi trưng bày một món hàng."
+    },
+    "trap": {
+      "A": "Thẻ quà dành cho người tham gia khảo sát, không phải thưởng mua sắm.",
+      "C": "Cô muốn đánh giá sản phẩm chứ không hỏi chất lượng cửa hàng.",
+      "D": "Mục tiêu là nếm thử, không hướng dẫn khách tìm kệ."
+    },
+    "memo": ""
+  },
+  "36": {
+    "cue": {
+      "en": "A school group just started a session in there.",
+      "vi": "Một đoàn học sinh vừa bắt đầu một buổi trong đó."
+    },
+    "why": "School group là nhóm đang chiếm phòng. Việc họ vừa bắt đầu buổi sinh hoạt giải thích tại sao nhóm thử sốt chưa dùng được phòng.",
+    "sentenceVi": "Tại sao phòng nếm thử không dùng được?",
+    "optVi": {
+      "A": "Hôm nay phòng đóng cửa để dọn dẹp.",
+      "B": "Phòng được kê thêm bàn.",
+      "C": "Phòng đang được một nhóm khác sử dụng.",
+      "D": "Phòng quá nhỏ so với nhóm."
+    },
+    "trap": {
+      "A": "Không nhắc lịch dọn phòng.",
+      "B": "Bàn thứ hai được kê vào ngày mai.",
+      "D": "Small mô tả phòng; lý do hiện tại là phòng đang có người."
+    },
+    "memo": ""
+  },
+  "37": {
+    "cue": {
+      "en": "Just write your email address on this sheet while I get your pack.",
+      "vi": "Anh chỉ cần ghi địa chỉ email vào tờ này trong lúc tôi lấy gói mẫu."
+    },
+    "why": "While I get your pack đặt việc viết email ngay lúc này. Ghi địa chỉ email là cung cấp thông tin liên lạc.",
+    "sentenceVi": "Người đàn ông có lẽ sẽ làm gì tiếp theo?",
+    "optVi": {
+      "A": "Đón con gái ở trường.",
+      "B": "Ghi lại thông tin liên lạc.",
+      "C": "Điền bảng câu hỏi trực tuyến.",
+      "D": "Nếm sốt trong phòng phía sau."
+    },
+    "trap": {
+      "A": "Anh đón con lúc 4 giờ, sau việc đang được yêu cầu.",
+      "C": "Bảng hỏi sẽ làm buổi tối sau khi nếm mẫu.",
+      "D": "Phòng sau đang có người; anh mang mẫu về nhà."
+    },
+    "memo": ""
+  },
+  "38": {
+    "cue": {
+      "en": "next month we're holding a customer appreciation day",
+      "vi": "tháng sau chúng tôi tổ chức ngày tri ân khách hàng"
+    },
+    "why": "Customer appreciation day là một sự kiện để cảm ơn khách. Mốc next month phân biệt nó với các hoạt động từng tổ chức trước đây.",
+    "sentenceVi": "Tháng sau người đàn ông tổ chức gì?",
+    "optVi": {
+      "A": "Đợt bán xả hàng trên vỉa hè",
+      "B": "Việc sửa sang cửa hàng",
+      "C": "Sự kiện cảm ơn khách mua sắm",
+      "D": "Buổi đào tạo nhân viên mới"
+    },
+    "trap": {
+      "A": "Bán ngoài vỉa hè là cách làm những năm trước.",
+      "B": "Việc sửa sang cửa hàng đã xong.",
+      "D": "Không ai nhắc kế hoạch đào tạo nhân viên."
+    },
+    "memo": ""
+  },
+  "39": {
+    "cue": {
+      "en": "I'll bring the board and sign-up sheets over the day before.",
+      "vi": "Tôi sẽ mang bảng và tờ đăng ký đến vào hôm trước."
+    },
+    "why": "Board và sign-up sheets là vật dụng cô sẽ mang qua. The day before xác định việc đó xảy ra trước hôm tổ chức.",
+    "sentenceVi": "Người phụ nữ hứa làm gì?",
+    "optVi": {
+      "A": "Mang một số vật dụng đến trước",
+      "B": "Bày bàn vào buổi sáng",
+      "C": "In tờ rơi liệt kê các cửa hàng",
+      "D": "Tuyển thêm vài tình nguyện viên"
+    },
+    "trap": {
+      "B": "Cô không cần bàn; tình nguyện viên chỉ rảnh từ trưa.",
+      "C": "Người đàn ông mới lo việc cho in tờ rơi.",
+      "D": "Cô muốn tìm thành viên mới, không hứa tuyển thêm người hỗ trợ."
+    },
+    "memo": ""
+  },
+  "40": {
+    "cue": {
+      "en": "I'll leave a parking pass at our counter for the back lot.",
+      "vi": "Tôi sẽ để thẻ đỗ xe cho bãi phía sau tại quầy."
+    },
+    "why": "Parking pass là thẻ cho phép vào bãi. Việc để thẻ ở quầy giúp cô dùng bãi phía sau khi đường trước bị chặn.",
+    "sentenceVi": "Người đàn ông sẽ cung cấp gì cho người phụ nữ?",
+    "optVi": {
+      "A": "Các bản tờ rơi đã in",
+      "B": "Bàn và ghế gấp",
+      "C": "Quyền vào một khu đỗ xe",
+      "D": "Danh sách các cửa hàng khác"
+    },
+    "trap": {
+      "A": "Tên bên cô được in trên tờ rơi, nhưng anh không hứa đưa bản in.",
+      "B": "Anh có đề nghị cho mượn, nhưng cô nói không cần bàn.",
+      "D": "Danh sách bên tham gia nằm trên tờ rơi; anh không hứa đưa riêng."
+    },
+    "memo": ""
+  },
+  "41": {
+    "cue": {
+      "en": "We do the copying here on our own machines … so you can approve the picture quality.",
+      "vi": "Chúng tôi sao chép tại đây bằng máy của mình… để chị duyệt chất lượng hình."
+    },
+    "why": "Khách muốn số hóa băng ghi hình cũ. Sao chép bằng máy của tiệm và duyệt chất lượng hình là dấu hiệu tiệm sao chép video.",
+    "sentenceVi": "Người đàn ông nhiều khả năng làm việc ở đâu?",
+    "optVi": {
+      "A": "Tại cửa hàng sao chép băng video",
+      "B": "Tại phòng thu âm",
+      "C": "Tại tiệm sửa đồ gia dụng",
+      "D": "Tại cửa hàng cho thuê thiết bị"
+    },
+    "trap": {
+      "B": "Phòng thu thường tạo bản ghi mới; ở đây khách mang băng có sẵn.",
+      "C": "Không có thiết bị nào được nhận để sửa.",
+      "D": "Tiệm giữ đầu phát để tự làm dịch vụ, không đem cho thuê."
+    },
+    "memo": ""
+  },
+  "42": {
+    "cue": {
+      "en": "I'll message you a sample when the first one's done so you can approve the picture quality.",
+      "vi": "Khi xong cuốn đầu tiên tôi sẽ gửi chị bản mẫu để chị duyệt chất lượng hình."
+    },
+    "why": "Sample chỉ mẫu gửi sau khi chép xong cuốn đầu. Mục đích là cho khách kiểm chất lượng hình trước khi làm tiếp.",
+    "sentenceVi": "Người đàn ông hứa sẽ liên lạc với người phụ nữ về điều gì?",
+    "optVi": {
+      "A": "Hình ảnh của một bản sao đã làm xong",
+      "B": "Tổng chi phí đơn hàng",
+      "C": "Tiến độ của các cuốn còn lại",
+      "D": "Ngày cô đến lấy lần cuối"
+    },
+    "trap": {
+      "B": "Giá cố định đã được niêm yết nên anh không cần gọi báo tổng.",
+      "C": "Anh chỉ hứa nhắn về bản đầu tiên.",
+      "D": "Khách tự nói sẽ lấy phần còn lại sau, không hẹn thông báo ngày lấy."
+    },
+    "memo": ""
+  },
+  "43": {
+    "cue": {
+      "en": "Which do you need first?",
+      "vi": "Chị cần cuốn nào trước?"
+    },
+    "why": "Do khâu sao chép tốn thời gian và cả hộp có nhiều băng, anh hỏi cuốn nào cần trước. Lời hỏi báo rằng khó làm hết kịp buổi họp mặt.",
+    "sentenceVi": "Tại sao người đàn ông nói: \"Mỗi bản ghi phải phát hết trong khi sao chép, và có tới 22 cuốn\"?",
+    "optVi": {
+      "A": "Để khen các bản ghi cũ của cô",
+      "B": "Để sửa lại con số cô đưa ra",
+      "C": "Để yêu cầu cô mang phần còn lại về",
+      "D": "Để cảnh báo rằng cả lô sẽ mất quá nhiều thời gian"
+    },
+    "trap": {
+      "A": "Không có lời đánh giá chất lượng bản ghi cũ.",
+      "B": "Anh bàn thứ tự làm, không đính chính số lượng băng.",
+      "C": "Anh đề nghị ưu tiên một phần, không yêu cầu khách đem băng về."
+    },
+    "memo": ""
+  },
+  "44": {
+    "cue": {
+      "en": "so the last item is the van on your route, Nadine",
+      "vi": "vì vậy mục cuối cùng là chiếc xe tải trên tuyến đường của cô, Nadine"
+    },
+    "why": "Van on your route chỉ chiếc xe gắn với tuyến của Nadine. Chuyện bảo dưỡng và giữ các điểm dừng cho thấy đây là xe giao hàng.",
+    "sentenceVi": "Những người nói đang bàn về thiết bị nào?",
+    "optVi": {
+      "A": "Xe nâng",
+      "B": "Xe giao hàng",
+      "C": "Xe đẩy tay",
+      "D": "Chân đỡ máy quét"
+    },
+    "trap": {
+      "A": "Không có việc nâng pallet hay vận hành xe nâng.",
+      "C": "Cuộc nói chuyện bàn xe chạy cả tuyến.",
+      "D": "Máy quét không phải phương tiện phải đưa đi sửa."
+    },
+    "memo": ""
+  },
+  "45": {
+    "cue": {
+      "en": "the shop wants it back a full week for brakes and bodywork. That's our busiest week. I can't cover my stops without the van.",
+      "vi": "xưởng muốn nhận lại xe trong cả một tuần để sửa phanh và thân xe. Đó là tuần bận rộn nhất của chúng ta. Tôi không thể hoàn thành các điểm dừng mà không có xe tải."
+    },
+    "why": "Busiest week xác định lúc nhu cầu cao. Xe phải nằm xưởng cả tuần, nên người phụ nữ lo không có xe để chạy tuyến.",
+    "sentenceVi": "Người phụ nữ nêu vấn đề gì?",
+    "optVi": {
+      "A": "Chi phí sửa chữa gần đây tăng mạnh.",
+      "B": "Một tuyến giao hàng dài hơn nhiều.",
+      "C": "Một tài xế sẽ vắng cả tuần.",
+      "D": "Một chiếc xe sẽ không dùng được vào lúc cao điểm."
+    },
+    "trap": {
+      "A": "Không có khoản chi phí nào được so với trước.",
+      "B": "Điểm dừng sẵn có không đổi.",
+      "C": "Xe đi sửa, không nói tài xế nghỉ."
+    },
+    "memo": ""
+  },
+  "46": {
+    "cue": {
+      "en": "So I'll rent one the same size for that week at the dock Monday morning on my department's account.",
+      "vi": "Vì vậy tôi sẽ thuê một chiếc cùng kích cỡ cho tuần đó tại bến vào sáng thứ Hai bằng tài khoản của phòng tôi."
+    },
+    "why": "Rent one for that week là thuê xe chỉ trong thời gian chiếc đang dùng đi sửa. Cùng cỡ xe giúp Nadine chạy tuyến như thường.",
+    "sentenceVi": "Người quản lý đề nghị gì cho người phụ nữ?",
+    "optVi": {
+      "A": "Được dùng một chiếc xe tạm thời",
+      "B": "Một chiếc xe mới mua",
+      "C": "Thêm một tài xế trong tuần đó",
+      "D": "Thay đổi lịch giao hàng của cô"
+    },
+    "trap": {
+      "B": "Thuê một tuần không phải mua xe.",
+      "C": "Người đàn ông lo phương tiện, không tuyển người lái thêm.",
+      "D": "Xe đi thuê nhằm giữ được lịch hiện tại."
+    },
+    "memo": ""
+  },
+  "47": {
+    "cue": {
+      "en": "jams and pickles like yours",
+      "vi": "mứt và đồ ngâm như của chị"
+    },
+    "why": "Mứt và đồ ngâm đã qua chế biến rồi đậy kín trong lọ. Đó là dấu hiệu đồ nấu để bảo quản lâu.",
+    "sentenceVi": "Rosa Duval làm loại sản phẩm nào?",
+    "optVi": {
+      "A": "Trái cây tươi từ vườn của cô",
+      "B": "Thực phẩm nấu tại nhà để bảo quản lâu",
+      "C": "Bánh mì và bánh nướng mới ra lò",
+      "D": "Hộp đựng bằng gỗ làm thủ công"
+    },
+    "trap": {
+      "A": "Sản phẩm được nấu và đóng lọ, không bán tươi.",
+      "C": "Không có mặt hàng nướng nào được mô tả.",
+      "D": "Lọ chứa thực phẩm, không bán hộp gỗ."
+    },
+    "memo": ""
+  },
+  "48": {
+    "cue": {
+      "en": "I'd like to go over when you can pull in and where your van goes.",
+      "vi": "Tôi muốn trao đổi khi nào chị có thể lái xe vào và xe của chị đỗ ở đâu."
+    },
+    "why": "Pull in và where your van goes nói đến giờ xe vào và chỗ xe đỗ. Hai chi tiết thuộc quy định đưa xe vào chợ.",
+    "sentenceVi": "Người đàn ông muốn trao đổi điều gì với Rosa Duval?",
+    "optVi": {
+      "A": "Ngày đóng phí gian hàng",
+      "B": "Ý tưởng bày bàn hàng",
+      "C": "Quy định lái xe vào khu chợ",
+      "D": "Tên những người bán khác"
+    },
+    "trap": {
+      "A": "Không bàn mốc thu phí.",
+      "B": "Câu hỏi hướng vào xe, không hướng vào cách bày hàng.",
+      "D": "Người đàn ông không định giới thiệu người bán."
+    },
+    "memo": ""
+  },
+  "49": {
+    "cue": {
+      "en": "The city hasn't approved our operating license",
+      "vi": "Thành phố chưa phê duyệt giấy phép hoạt động của chúng tôi"
+    },
+    "why": "Hasn't approved cho biết giấy phép hoạt động chưa được thành phố duyệt. Ban tổ chức phải chờ giấy phép rồi mới mở chợ.",
+    "sentenceVi": "Tại sao ngày khai trương bị hoãn?",
+    "optVi": {
+      "A": "Một gian hàng đã được giao cho người khác.",
+      "B": "Một số người bán chưa đăng ký.",
+      "C": "Lịch bị in sai.",
+      "D": "Một giấy phép bắt buộc chưa được cấp."
+    },
+    "trap": {
+      "A": "Gian lớn đã có người, nhưng đó chỉ là vấn đề chọn gian của cô.",
+      "B": "Chưa duyệt giấy phép, chứ không thiếu hồ sơ đăng ký của người bán.",
+      "C": "Không có thông tin lịch in bị sai."
+    },
+    "memo": ""
+  },
+  "50": {
+    "cue": {
+      "en": "I had the transmission replaced last spring, and the offer doesn't seem to reflect that.",
+      "vi": "Mùa xuân năm ngoái tôi đã thay hộp số, và mức giá dường như chưa tính đến việc đó."
+    },
+    "why": "Transmission replaced là một lần sửa cơ khí. Người phụ nữ cho rằng mức định giá chưa tính tới khoản thay hộp số đó.",
+    "sentenceVi": "Vì sao người phụ nữ không đồng tình với mức giá được đưa ra?",
+    "optVi": {
+      "A": "Nó bỏ sót một lần sửa chữa máy móc gần đây.",
+      "B": "Nó dựa trên số dặm sai.",
+      "C": "Nó quá coi trọng yếu tố sơn xe.",
+      "D": "Nó thấp hơn giá của một đại lý khác."
+    },
+    "trap": {
+      "B": "Cô đồng ý số dặm phù hợp với tuổi xe.",
+      "C": "Cô chấp nhận nhận xét về lớp sơn.",
+      "D": "Cô đang so sánh đề nghị, chưa nói ai trả cao hơn."
+    },
+    "memo": ""
+  },
+  "51": {
+    "cue": {
+      "en": "Let me work out a new figure with your receipts.",
+      "vi": "Để tôi tính một mức giá mới dựa trên biên lai của chị."
+    },
+    "why": "Work out a new figure là tính lại mức giá dựa trên hóa đơn sửa xe. Người đàn ông đề xuất tự làm việc đó ngay.",
+    "sentenceVi": "Người đàn ông đề nghị làm gì?",
+    "optVi": {
+      "A": "Đợi bảng giá mới.",
+      "B": "Tính lại một mức tiền mới.",
+      "C": "Xin quản lý phê duyệt.",
+      "D": "Kiểm tra xe lại lần nữa."
+    },
+    "trap": {
+      "A": "Anh cân nhắc bảng giá tuần rồi chọn tự tính.",
+      "C": "Ông Vance đi vắng; người nói không đề nghị xin phê duyệt lúc này.",
+      "D": "Anh muốn xem hóa đơn thay vì kiểm định lại xe."
+    },
+    "memo": ""
+  },
+  "52": {
+    "cue": {
+      "en": "I won't decide today. I'm still comparing offers. Could the figure stay valid for two weeks?",
+      "vi": "Hôm nay tôi sẽ chưa quyết định. Tôi vẫn đang so sánh. Mức giá có thể giữ hiệu lực hai tuần không?"
+    },
+    "why": "Stay valid for two weeks là đề nghị giữ giá thêm hai tuần. Cô cần thời gian để so các đề nghị trước khi quyết định.",
+    "sentenceVi": "Người phụ nữ yêu cầu điều gì?",
+    "optVi": {
+      "A": "Một bản sao báo cáo kiểm định.",
+      "B": "Lái thử một chiếc van khác.",
+      "C": "Được chở từ đại lý về nhà.",
+      "D": "Thêm thời gian để đưa ra quyết định."
+    },
+    "trap": {
+      "A": "Cô nhắc đọc định giá, không xin bản báo cáo kiểm định.",
+      "B": "Không có yêu cầu lái thử xe khác.",
+      "C": "Không có yêu cầu chở về nhà."
+    },
+    "memo": ""
+  },
+  "53": {
+    "cue": {
+      "en": "Could a business pay for a team's shirts and have our name on them?",
+      "vi": "Một doanh nghiệp có thể trả tiền áo cho một đội và được in tên lên áo không?"
+    },
+    "why": "Pay for a team's shirts và in tên công ty trên áo là hình thức tài trợ đồng phục. Đây là đề nghị cô đưa ra trước khi bàn băng rôn.",
+    "sentenceVi": "Người phụ nữ hỏi người đàn ông về việc gì?",
+    "optVi": {
+      "A": "Thuê sân tập",
+      "B": "Tài trợ đồ uống cho buổi dã ngoại",
+      "C": "Trả tiền đồng phục cho đội",
+      "D": "Quảng cáo tại giải đấu"
+    },
+    "trap": {
+      "A": "Cô không hỏi thuê sân.",
+      "B": "Cô hỏi về áo đội, không bàn đồ uống.",
+      "D": "Người đàn ông mới đề xuất phương án treo băng rôn tại giải."
+    },
+    "memo": ""
+  },
+  "54": {
+    "cue": {
+      "en": "this year's shirts came back from the printer before opening day. The boxes are in my office.",
+      "vi": "Áo năm nay đã được xưởng in giao về trước ngày khai mạc. Các thùng áo ở trong văn phòng tôi."
+    },
+    "why": "Áo đã được in và cất trong văn phòng. Tài trợ bằng cách in thêm tên lên lô áo năm nay vì thế không còn phù hợp.",
+    "sentenceVi": "Vì sao người đàn ông khuyên đợi đến mùa giải sau?",
+    "optVi": {
+      "A": "Giám đốc phải phê duyệt.",
+      "B": "Sau này chi phí sẽ thấp hơn.",
+      "C": "Mùa giải sắp kết thúc.",
+      "D": "Một số món đồ đã được làm xong."
+    },
+    "trap": {
+      "A": "Không nêu điều kiện cần giám đốc duyệt.",
+      "B": "Không so sánh giá in ở các thời điểm.",
+      "C": "Mốc được nêu là áo đã xong trước khai mạc, không phải mùa giải sắp hết."
+    },
+    "memo": ""
+  },
+  "55": {
+    "cue": {
+      "en": "Could you send me your company logo for it?",
+      "vi": "Chị gửi cho tôi logo công ty để làm việc đó được không?"
+    },
+    "why": "Người đàn ông xin logo để làm băng rôn. I'll do that là lời đồng ý gửi tệp hình nhận diện của công ty khi cô về bàn.",
+    "sentenceVi": "Người phụ nữ nhiều khả năng sẽ làm gì tiếp theo?",
+    "optVi": {
+      "A": "Dự một giải thể thao",
+      "B": "Liên hệ công ty in",
+      "C": "Nói chuyện với giám đốc",
+      "D": "Cung cấp một tệp hình ảnh"
+    },
+    "trap": {
+      "A": "Không có lời hứa trực tiếp đến dự giải.",
+      "B": "Người đàn ông lo việc in băng rôn.",
+      "C": "Không nhắc cô cần gặp giám đốc."
+    },
+    "memo": ""
+  },
+  "56": {
+    "cue": {
+      "en": "Would Marigold Gifts consider putting them on your shelves?",
+      "vi": "Marigold Gifts có thể cân nhắc bày chúng lên kệ không?"
+    },
+    "why": "Put them on your shelves là đề nghị bày nến lên kệ để bán. Them chỉ các sản phẩm do người phụ nữ tự làm.",
+    "sentenceVi": "Hai người chủ yếu đang bàn về việc gì?",
+    "optVi": {
+      "A": "Mở một trang bán hàng trực tuyến",
+      "B": "Trả lời câu hỏi của người mua",
+      "C": "Bán sản phẩm của một người thợ thủ công tại cửa hàng",
+      "D": "Thiết kế lại khu trưng bày ở lối vào cửa hàng"
+    },
+    "trap": {
+      "A": "Trang bán online đã có, nhưng cô đang hỏi cửa hàng vật lý.",
+      "B": "Cô muốn cửa hàng nhận hàng bán, không nhờ xử lý câu hỏi khách.",
+      "D": "Việc trưng bày là bước sau, chưa phải mục đích của lời hỏi."
+    },
+    "memo": ""
+  },
+  "57": {
+    "cue": {
+      "en": "They're $28 online.",
+      "vi": "Chúng có giá 28 đô la trực tuyến."
+    },
+    "why": "Người đàn ông nhắc khách thường tìm một món quà nhỏ ngay sau khi nghe giá 28 đô. Ông muốn nói mức giá có thể vượt ngân sách mua nhanh.",
+    "sentenceVi": "Người đàn ông ngụ ý gì khi nói: \"Phần lớn khách của tôi ghé vào mua một món quà nhỏ trên đường đi đâu đó\"?",
+    "optVi": {
+      "A": "Khách hàng của anh ấy thường đang vội.",
+      "B": "Nến của cô ấy có thể quá đắt đối với khách hàng của anh ấy.",
+      "C": "Sản lượng hàng tháng của cô ấy quá ít đối với cửa hàng của anh ấy.",
+      "D": "Khách hàng của anh ấy thích quà tặng hơn đồ gia dụng."
+    },
+    "trap": {
+      "A": "Việc ghé trên đường gợi bối cảnh mua quà nhỏ, không phải phàn nàn khách thiếu giờ.",
+      "C": "Sản lượng được hỏi ở lượt sau, không giải thích câu nhận xét này.",
+      "D": "Nến vẫn có thể là quà; điểm vướng là mức giá."
+    },
+    "memo": ""
+  },
+  "58": {
+    "cue": {
+      "en": "It's the smaller ones I want to see. Bring a few in early next week with the price you charge us.",
+      "vi": "Tôi muốn xem loại nhỏ hơn. Hãy mang một ít đến vào đầu tuần tới với mức giá bạn tính cho chúng tôi."
+    },
+    "why": "Smaller ones là loại nến cỡ nhỏ, được nói đến như lựa chọn hợp sức mua. Ông yêu cầu mang vài mẫu cùng báo giá bán sỉ.",
+    "sentenceVi": "Người đàn ông khuyên người phụ nữ làm gì tiếp theo?",
+    "optVi": {
+      "A": "Để lại hai cây nến cô ấy đã mang theo",
+      "B": "Tăng sản lượng nến hàng tháng",
+      "C": "Mang đến những cây nến ít tốn kém hơn của cô ấy",
+      "D": "Chuẩn bị một tấm thẻ cho khu trưng bày của cửa hàng"
+    },
+    "trap": {
+      "A": "Ông muốn xem loại nhỏ vào tuần tới, không xin giữ hai cây hiện có.",
+      "B": "Chưa chốt số lượng đặt hay yêu cầu tăng sản xuất.",
+      "D": "Ông nói sẽ tự lo thẻ trên kệ."
+    },
+    "memo": ""
+  },
+  "59": {
+    "cue": {
+      "en": "Doesn't the city cover part? … Half of it for exterior work.",
+      "vi": "Thành phố có hỗ trợ một phần mà, đúng không? … Một nửa cho hạng mục bên ngoài."
+    },
+    "why": "Thành phố cover một nửa phần thi công bên ngoài, tức gánh giúp một phần chi phí. Câu hỏi xoay quanh khoản hỗ trợ này.",
+    "sentenceVi": "Hai người chủ yếu đang nói về điều gì?",
+    "optVi": {
+      "A": "Quảng cáo trên bản tin doanh nghiệp",
+      "B": "Được hỗ trợ một phần chi phí sửa chữa",
+      "C": "Thuê nhà thầu cho một dự án",
+      "D": "Đặt lịch kiểm tra mặt tiền cửa hàng"
+    },
+    "trap": {
+      "A": "Không bàn mua quảng cáo.",
+      "C": "Báo giá nhà thầu là thủ tục để xin hỗ trợ.",
+      "D": "Việc kiểm tra do bên chương trình thực hiện sau."
+    },
+    "memo": ""
+  },
+  "60": {
+    "cue": {
+      "en": "The pet food bags fade and the dog beds lose their color.",
+      "vi": "Các bao thức ăn thú cưng bị phai và đệm cho chó bị bạc màu."
+    },
+    "why": "Bao thức ăn và đệm chó là hàng bán dành cho vật nuôi. Hai nhóm sản phẩm giúp nhận ra loại cửa hàng của người phụ nữ.",
+    "sentenceVi": "Người phụ nữ sở hữu loại hình kinh doanh nào?",
+    "optVi": {
+      "A": "Cửa hàng đồ dùng cho thú cưng",
+      "B": "Dịch vụ chăm sóc, cắt tỉa lông thú cưng",
+      "C": "Trung tâm làm vườn",
+      "D": "Cửa hàng nội thất"
+    },
+    "trap": {
+      "B": "Không nhắc hoạt động tắm hay cắt tỉa lông.",
+      "C": "Không có cây hoặc vật tư làm vườn.",
+      "D": "Đệm được mô tả dành cho chó, không phải nội thất gia đình."
+    },
+    "memo": ""
+  },
+  "61": {
+    "cue": {
+      "en": "ask two contractors to put their prices in writing",
+      "vi": "đề nghị hai nhà thầu báo giá bằng văn bản"
+    },
+    "why": "Put their prices in writing là yêu cầu nhà thầu đưa giá trên giấy. Đó là hai báo giá bằng văn bản cần lấy trước.",
+    "sentenceVi": "Người đàn ông khuyên nên làm gì?",
+    "optVi": {
+      "A": "Điền mẫu đơn trực tuyến",
+      "B": "Chụp ảnh mặt tiền cửa hàng",
+      "C": "Lấy báo giá bằng văn bản",
+      "D": "Tham dự buổi thông tin"
+    },
+    "trap": {
+      "A": "Mẫu trên web dành cho chương trình khác.",
+      "B": "Việc chụp ảnh là phần thanh tra thực hiện.",
+      "D": "Buổi thông tin đã diễn ra tháng trước."
+    },
+    "memo": ""
+  },
+  "62": {
+    "cue": {
+      "en": "they found the walls needed repairs nobody expected",
+      "vi": "họ phát hiện tường cần sửa chữa ngoài dự kiến"
+    },
+    "why": "Repairs nobody expected nghĩa là đội thi công phát hiện tường cần sửa ngoài kế hoạch. Việc phát sinh khiến không gian chưa sẵn sàng.",
+    "sentenceVi": "Điều gì xảy ra khi công việc bắt đầu tại cửa hàng thứ hai của người đàn ông?",
+    "optVi": {
+      "A": "Lô hàng đến sớm.",
+      "B": "Đội thi công đến trễ một ngày.",
+      "C": "Sàn mới bị hư hại.",
+      "D": "Cần thêm công việc sửa chữa."
+    },
+    "trap": {
+      "A": "Vấn đề là nơi nhận chưa sẵn sàng, không phải hàng đến trước lịch.",
+      "B": "Không nhắc đội thi công tới trễ.",
+      "C": "Chi tiết hư hại nằm ở tường, không ở sàn mới."
+    },
+    "memo": ""
+  },
+  "63": {
+    "cue": {
+      "en": "We can't take it Thursday. Could you keep everything at your warehouse until the space is ready?",
+      "vi": "Thứ Năm chúng tôi không nhận được. Chị giữ hàng ở kho đến khi mặt bằng sẵn sàng được không?"
+    },
+    "why": "Keep everything at your warehouse until … cho biết người nhận muốn kho giữ hàng tới khi mặt bằng sẵn sàng. Đó là xin dời ngày giao.",
+    "sentenceVi": "Tại sao người đàn ông gọi điện?",
+    "optVi": {
+      "A": "Ông ấy muốn hoãn một lô hàng.",
+      "B": "Ông ấy muốn đổi địa chỉ.",
+      "C": "Ông ấy muốn thêm một món hàng.",
+      "D": "Ông ấy muốn thay hóa đơn."
+    },
+    "trap": {
+      "B": "Địa chỉ nhận không được đổi.",
+      "C": "Ông xin giữ nguyên cả lô, không gọi thêm món.",
+      "D": "Không nhờ sửa thông tin thanh toán."
+    },
+    "memo": ""
+  },
+  "64": {
+    "cue": {
+      "en": "so seven weeks total",
+      "vi": "nên tổng cộng bảy tuần"
+    },
+    "why": "Người đàn ông tính tổng thời gian giữ hàng là bảy tuần. Trong bảng, bảy tuần thuộc gói Extended Hold từ sáu đến chín tuần, giá 170 đô.",
+    "sentenceVi": "Nhìn vào bảng. Người đàn ông sẽ bị tính phí bao nhiêu?",
+    "optVi": {
+      "A": "45 đô la",
+      "B": "110 đô la",
+      "C": "170 đô la",
+      "D": "260 đô la"
+    },
+    "trap": {
+      "A": "Mức này chỉ áp dụng đến hai tuần.",
+      "B": "Mức này áp dụng từ ba đến năm tuần.",
+      "D": "Mức này dành cho thời gian từ mười tuần trở lên."
+    },
+    "memo": ""
+  },
+  "65": {
+    "cue": {
+      "en": "holds six bikes and it's full before most mornings",
+      "vi": "chứa sáu xe đạp và hầu như sáng nào cũng đã kín chỗ"
+    },
+    "why": "It's full và việc nhân viên khóa xe vào lan can cho thấy giá cũ đã kín. Has run out ở đáp án diễn đạt rằng không còn chỗ.",
+    "sentenceVi": "Người phụ nữ mô tả vấn đề gì?",
+    "optVi": {
+      "A": "Lan can cầu thang đã bị hỏng.",
+      "B": "Đã hết chỗ để xe đạp.",
+      "C": "Lối đi bị đóng cửa để sửa chữa.",
+      "D": "Cửa bên bị khóa."
+    },
+    "trap": {
+      "A": "Lan can chỉ được dùng để khóa xe tạm, không có dấu hiệu hỏng.",
+      "C": "Lối đi cần để thông thoáng, không bị đóng để sửa.",
+      "D": "Cửa phía tây được nhắc như mốc đặt giá mới."
+    },
+    "memo": ""
+  },
+  "66": {
+    "cue": {
+      "en": "the overhang by the west door would work, covered and well off the walkway",
+      "vi": "phần mái nhô ra ở cửa phía tây sẽ ổn, có mái che và cách xa lối đi"
+    },
+    "why": "Từ west door và overhang, dò mái che cạnh cửa phía tây trên sơ đồ. Vị trí 1 ở đó và nằm ngoài lối đi được nhắc.",
+    "sentenceVi": "Nhìn vào sơ đồ. Giá để xe đạp mới sẽ được lắp đặt ở đâu?",
+    "optVi": {
+      "A": "Vị trí 1",
+      "B": "Vị trí 2",
+      "C": "Vị trí 3",
+      "D": "Vị trí 4"
+    },
+    "trap": {
+      "B": "Đây là phía bắc, ngay lối đi cạnh bậc thềm phải giữ trống.",
+      "C": "Điểm này ở mé đông, sát các vạch đỗ xe.",
+      "D": "Điểm này ở phía nam, không cạnh cửa phía tây."
+    },
+    "memo": ""
+  },
+  "67": {
+    "cue": {
+      "en": "could you ask your team how many of them ride in?",
+      "vi": "anh có thể hỏi nhóm của mình xem có bao nhiêu người đi xe đạp đến không?"
+    },
+    "why": "How many of them ride in là hỏi số người trong đội đi xe đạp đến chỗ làm. Người đàn ông được nhờ hỏi để ước lượng sức chứa giá mới.",
+    "sentenceVi": "Người phụ nữ yêu cầu người đàn ông làm gì?",
+    "optVi": {
+      "A": "Tìm hiểu xem có bao nhiêu nhân viên đi xe đạp",
+      "B": "Đặt giá mới từ nhà cung cấp",
+      "C": "Sửa lan can cạnh các bậc thềm trước",
+      "D": "Giữ lối đi chính không bị xe đạp chắn"
+    },
+    "trap": {
+      "B": "Chưa nhờ anh mua hoặc đặt giá.",
+      "C": "Lan can chỉ là nơi khóa xe tạm.",
+      "D": "Giữ lối đi trống là tiêu chí chọn chỗ lắp, không phải việc giao cho anh."
+    },
+    "memo": ""
+  },
+  "68": {
+    "cue": {
+      "en": "It's steep and unpaved, and several members walk with canes.",
+      "vi": "Đường đó dốc và không lát, mà vài thành viên phải chống gậy khi đi."
+    },
+    "why": "Đường dốc và chưa lát, trong khi một số thành viên dùng gậy. Từ hai chi tiết này suy ra họ khó đi trên tuyến đó.",
+    "sentenceVi": "Vì sao người phụ nữ nói đường mòn trên đồi không phù hợp với nhóm của cô ấy?",
+    "optVi": {
+      "A": "Nó đóng cửa để làm lại mặt đường.",
+      "B": "Nó cách xa bãi đỗ xe.",
+      "C": "Nó đã được dành cho nhóm khác.",
+      "D": "Một số người đi bộ sẽ gặp khó khăn khi đi đường đó."
+    },
+    "trap": {
+      "A": "Đường vẫn được bàn như một lựa chọn, không có lịch đóng để làm lại.",
+      "B": "Vấn đề được nêu là độ dốc và mặt đường.",
+      "C": "Không nhắc nhóm nào đã giữ chỗ."
+    },
+    "memo": ""
+  },
+  "69": {
+    "cue": {
+      "en": "Could you post a notice at the gate where we always meet, by the playground?",
+      "vi": "Anh có thể dán thông báo ở cổng nơi chúng tôi vẫn thường gặp nhau, cạnh sân chơi, được không?"
+    },
+    "why": "Post a notice at the gate tương đương đặt thông báo tại một lối vào. Cô cần báo điểm hẹn mới cho người có thể đến chỗ cũ.",
+    "sentenceVi": "Người phụ nữ yêu cầu người đàn ông làm gì?",
+    "optVi": {
+      "A": "Gửi cho cô ấy bản đồ công viên.",
+      "B": "Đặt một phòng trong nhà cho nhóm.",
+      "C": "Đặt biển thông báo ở một lối vào công viên.",
+      "D": "Gửi email cho các thành viên trong nhóm."
+    },
+    "trap": {
+      "A": "Bản đồ chỉ giúp xác định mốc, cô không xin gửi bản đồ.",
+      "B": "Chỗ trú khi mưa không phải yêu cầu đặt phòng.",
+      "D": "Người phụ nữ nói cô sẽ gửi email."
+    },
+    "memo": ""
+  },
+  "70": {
+    "cue": {
+      "en": "We'll gather at the entrance by the visitor center",
+      "vi": "Chúng tôi sẽ tập trung ở lối vào cạnh trung tâm du khách."
+    },
+    "why": "Visitor center là mốc của lối vào mới. Đối chiếu sơ đồ, lối này nằm trên đại lộ Larkin.",
+    "sentenceVi": "Nhìn vào hình. Nhóm sẽ tập trung ở lối vào nào?",
+    "optVi": {
+      "A": "Ngõ Bellamy",
+      "B": "Đường Quarry",
+      "C": "Phố Talbot",
+      "D": "Đại lộ Larkin"
+    },
+    "trap": {
+      "A": "Bellamy là lối cạnh sân chơi, nơi nhóm thường gặp.",
+      "B": "Quarry không dẫn tới lối cạnh trung tâm khách tham quan.",
+      "C": "Talbot không có mốc trung tâm khách tham quan tại lối vào."
+    },
+    "memo": ""
+  },
+  "71": {
+    "cue": {
+      "en": "we've just brought in the Trailmark line of wheeled travel cases",
+      "vi": "chúng tôi vừa đưa về dòng vali kéo du lịch Trailmark"
+    },
+    "why": "Wheeled travel cases gọi cụ thể loại vali có bánh xe. A piece of luggage là cách gọi bao quát cùng sản phẩm.",
+    "sentenceVi": "Loại mặt hàng nào đang được quảng cáo?",
+    "optVi": {
+      "A": "Sách hướng dẫn du lịch",
+      "B": "Ba lô leo núi",
+      "C": "Một món hành lý (vali)",
+      "D": "Bộ túi sắp xếp hành lý"
+    },
+    "trap": {
+      "A": "Không nói đến việc mua sách cho chuyến đi.",
+      "B": "Sản phẩm có bánh xe và tay kéo.",
+      "D": "Bộ túi chỉ được tặng khi khách mang vali cũ đến."
+    },
+    "memo": ""
+  },
+  "72": {
+    "cue": {
+      "en": "you can swap out the wheels, the pole handle, even the zipper pulls, yourself",
+      "vi": "bạn có thể tự thay thế bánh xe, tay kéo, thậm chí cả khóa kéo"
+    },
+    "why": "Swap out là thay linh kiện. Yourself cho biết người sở hữu tự thay được bánh, tay kéo và đầu khóa, nên có thể tự sửa.",
+    "sentenceVi": "Sản phẩm này khác với vali của các công ty khác ở điểm nào?",
+    "optVi": {
+      "A": "Nó được bán với giá thấp hơn.",
+      "B": "Nó được sửa chữa bởi nhân viên cửa hàng.",
+      "C": "Chủ sở hữu có thể tự sửa nó.",
+      "D": "Nó được làm bằng vật liệu nhẹ hơn."
+    },
+    "trap": {
+      "A": "Giá được mô tả tương đương các hãng khác.",
+      "B": "Điểm nổi bật là khách tự làm, không cần chờ nhân viên sửa.",
+      "D": "Không có lợi thế về trọng lượng so với các loại tương đương."
+    },
+    "memo": ""
+  },
+  "73": {
+    "cue": {
+      "en": "bring in any old case and we'll send it for recycling and hand you a free packing organizer set",
+      "vi": "mang bất kỳ chiếc vali cũ nào đến, chúng tôi sẽ gửi đi tái chế và trao cho bạn một bộ túi sắp xếp hành lý miễn phí"
+    },
+    "why": "Bring in any old case là mang vali cũ đến nộp lại. Cửa hàng đem nó đi tái chế và tặng bộ túi sắp hành lý.",
+    "sentenceVi": "Người nghe làm thế nào để đủ điều kiện nhận một bộ túi sắp xếp miễn phí?",
+    "optVi": {
+      "A": "Bằng cách nộp lại một chiếc vali đã qua sử dụng",
+      "B": "Bằng cách đặt hàng từ trang web",
+      "C": "Bằng cách tham gia chương trình phần thưởng",
+      "D": "Bằng cách chi tiêu một số tiền nhất định"
+    },
+    "trap": {
+      "B": "Đặt hàng online được miễn phí vận chuyển, không kèm bộ túi này.",
+      "C": "Hội viên chỉ được xem giá ưu đãi sớm hơn.",
+      "D": "Không yêu cầu hóa đơn đạt một mức tiền nhất định."
+    },
+    "memo": ""
+  },
+  "74": {
+    "cue": {
+      "en": "I'd be glad to lead one of the hands-on sessions.",
+      "vi": "Tôi rất sẵn lòng phụ trách một trong các buổi thực hành."
+    },
+    "why": "I'd be glad to cho thấy người nói nhận lời. Lead a hands-on session nghĩa là trực tiếp phụ trách một buổi thực hành.",
+    "sentenceVi": "Vì sao người nói gọi điện?",
+    "optVi": {
+      "A": "Để rút khỏi cam kết diễn thuyết",
+      "B": "Để xin một bản chương trình",
+      "C": "Để nhận lời tổ chức một buổi thực hành",
+      "D": "Để xác nhận kế hoạch đi lại cho chuyến đi"
+    },
+    "trap": {
+      "A": "Thư thoại xác nhận tham gia, không xin rút.",
+      "B": "Bản chương trình chỉ là nơi đăng phần tóm tắt.",
+      "D": "Không có lịch đi lại được chốt trong lời nhắn."
+    },
+    "memo": ""
+  },
+  "75": {
+    "cue": {
+      "en": "I checked with my department supervisor yesterday and she's cleared me to be out of the office that day.",
+      "vi": "Hôm qua tôi đã hỏi trưởng bộ phận và cô ấy đã đồng ý cho tôi vắng mặt hôm đó."
+    },
+    "why": "Cleared me to be out of the office nghĩa là cấp trên đã cho phép nghỉ khỏi văn phòng hôm đó. Người nói xác nhận vừa xin phép hôm qua.",
+    "sentenceVi": "Hôm qua người nói đã làm gì?",
+    "optVi": {
+      "A": "Cập nhật bài trình chiếu.",
+      "B": "Sắp xếp việc đi lại đến hội thảo.",
+      "C": "Gửi bản tóm tắt buổi trình bày.",
+      "D": "Xin được phép vắng mặt."
+    },
+    "trap": {
+      "A": "Không nói đã sửa các trang trình chiếu.",
+      "B": "Không kể đã đặt phương tiện hay sắp lịch đi lại.",
+      "C": "Bản tóm tắt sẽ gửi ngày mai."
+    },
+    "memo": ""
+  },
+  "76": {
+    "cue": {
+      "en": "Tomorrow I'll send you a short written summary for the printed program.",
+      "vi": "Ngày mai tôi sẽ gửi bà bản tóm tắt ngắn cho chương trình in."
+    },
+    "why": "Short written summary là phần nội dung viết sẽ gửi để in vào chương trình. Đây là hành động tương lai được nêu rõ.",
+    "sentenceVi": "Ngày mai người nói sẽ làm gì?",
+    "optVi": {
+      "A": "Rút ngắn bài trình chiếu",
+      "B": "Đặt phòng họp",
+      "C": "Cung cấp tài liệu viết",
+      "D": "Sắp xếp kế hoạch đi lại"
+    },
+    "trap": {
+      "A": "Người nói không hứa chỉnh độ dài bài trình chiếu.",
+      "B": "Không nhận việc giữ phòng.",
+      "D": "Không cam kết lo việc di chuyển."
+    },
+    "memo": ""
+  },
+  "77": {
+    "cue": {
+      "en": "Let's take a minute before the lunch rush. Thanks for handling that long line at the counter yesterday.",
+      "vi": "Dành một phút trước giờ cao điểm bữa trưa nhé. Cảm ơn đã xử lý hàng dài ở quầy hôm qua."
+    },
+    "why": "Lunch rush và long line at the counter chỉ giờ phục vụ đông ở quầy ăn. Nhóm được cảm ơn vì đã xử lý hàng khách trưa hôm qua.",
+    "sentenceVi": "Người nói có khả năng đang nói với ai?",
+    "optVi": {
+      "A": "Nhà thầu vệ sinh",
+      "B": "Nhân viên văn phòng",
+      "C": "Nhân viên căng tin",
+      "D": "Quản lý tòa nhà"
+    },
+    "trap": {
+      "A": "Không bàn hợp đồng hoặc quy trình làm vệ sinh.",
+      "B": "Nhân viên văn phòng là khách đến lấy đồ ăn.",
+      "D": "Người quản lý là bên duyệt quyền lợi, không phải nhóm đang nghe."
+    },
+    "memo": ""
+  },
+  "78": {
+    "cue": {
+      "en": "staff from the offices will still ask for a paper container, so explain the change and point out the return shelf",
+      "vi": "nhân viên văn phòng vẫn sẽ xin hộp giấy, nên hãy giải thích sự thay đổi và chỉ kệ trả đồ"
+    },
+    "why": "Explain the change và point out the return shelf là hai việc giúp khách hiểu quy trình dùng và trả đồ mới.",
+    "sentenceVi": "Người nghe được nhắc làm gì?",
+    "optVi": {
+      "A": "Rửa bát đĩa khách trả lại",
+      "B": "Lau quầy sau giờ cao điểm",
+      "C": "Dán thực đơn hằng ngày lên bảng",
+      "D": "Thông báo cho khách về quy trình mới"
+    },
+    "trap": {
+      "A": "Không giao nhiệm vụ rửa đồ khách trả.",
+      "B": "Không nhắc việc lau quầy lúc hết khách.",
+      "C": "Không giao đăng thông tin món ăn."
+    },
+    "memo": ""
+  },
+  "79": {
+    "cue": {
+      "en": "management has agreed we can park in the garage at no charge",
+      "vi": "ban quản lý đã đồng ý cho chúng ta đỗ xe miễn phí trong nhà xe"
+    },
+    "why": "At no charge loại bỏ phí đỗ xe. Management has agreed báo quyền lợi quản lý đã duyệt cho nhóm nhân viên.",
+    "sentenceVi": "Người nói cho biết người nghe sẽ được gì?",
+    "optVi": {
+      "A": "Được dùng bãi đỗ xe miễn phí",
+      "B": "Lương thêm cho thời gian tăng thêm",
+      "C": "Bữa ăn miễn phí trong giờ cao điểm trưa",
+      "D": "Một bản in của lịch làm việc"
+    },
+    "trap": {
+      "B": "Không nói tăng lương cho giờ làm thêm.",
+      "C": "Không có ưu đãi về bữa trưa.",
+      "D": "Người nói thông báo quyền lợi, không phát lịch."
+    },
+    "memo": ""
+  },
+  "80": {
+    "cue": {
+      "en": "On Thursday, the card we have on file is billed, and your account continues another year.",
+      "vi": "Vào thứ Năm, thẻ chúng tôi lưu trong hồ sơ sẽ bị tính phí, và tài khoản của ông được tiếp tục thêm một năm."
+    },
+    "why": "The card we have on file is billed nghĩa là hệ thống tính tiền vào thẻ đã lưu. Gói tiếp tục một năm mà khách không phải làm thêm.",
+    "sentenceVi": "Theo người nói, điều gì sẽ xảy ra vào thứ Năm?",
+    "optVi": {
+      "A": "Một catalog sẽ được gửi cho các hội viên.",
+      "B": "Một sự kiện đặc biệt của cửa hàng sẽ được tổ chức.",
+      "C": "Một khoản phí sẽ tự động được trừ vào thẻ.",
+      "D": "Mức giá gói thấp hơn sẽ có hiệu lực."
+    },
+    "trap": {
+      "A": "Không có việc gửi danh mục vào thứ Năm.",
+      "B": "Sự kiện ưu đãi được bàn ở phần khác, không phải mốc gia hạn.",
+      "D": "Chỉ có giá thấp hơn nếu khách nộp yêu cầu đổi gói trước thứ Năm."
+    },
+    "memo": ""
+  },
+  "81": {
+    "cue": {
+      "en": "only one of those four cards was used all year",
+      "vi": "cả năm chỉ có một trong bốn thẻ đó được dùng"
+    },
+    "why": "Gói có bốn thẻ nhưng chỉ một thẻ được dùng. Chênh lệch này là lý do người nói cho rằng khách đang trả tiền cho quyền lợi dư.",
+    "sentenceVi": "Người nói ngụ ý gì khi nói \"chỉ một trong bốn thẻ đó được sử dụng suốt cả năm\"?",
+    "optVi": {
+      "A": "Ông ấy nên đặt hàng thường xuyên hơn.",
+      "B": "Ông ấy quên phát các thẻ phụ.",
+      "C": "Ông ấy cần kiểm tra hồ sơ tài khoản.",
+      "D": "Ông ấy đang trả tiền cho những quyền lợi không dùng đến."
+    },
+    "trap": {
+      "A": "Nhân viên gợi ý gói nhỏ hơn, không khuyên đặt thêm.",
+      "B": "Số thẻ không dùng chưa chứng minh người mua quên phát.",
+      "C": "Nhân viên đã xem hồ sơ để đưa ra nhận xét."
+    },
+    "memo": ""
+  },
+  "82": {
+    "cue": {
+      "en": "If you'd like that, fill out the change request on our website or pick one up at the desk before Thursday.",
+      "vi": "Nếu ông muốn gói đó, hãy điền đơn yêu cầu thay đổi trên trang web của chúng tôi hoặc lấy một bản tại bàn trước thứ Năm."
+    },
+    "why": "Change request là mẫu yêu cầu đổi gói. Khách cần điền mẫu online hoặc lấy ở quầy trước khi kỳ phí mới được tính.",
+    "sentenceVi": "Người nói yêu cầu người nghe làm gì?",
+    "optVi": {
+      "A": "Gửi thông tin thanh toán đã cập nhật",
+      "B": "Yêu cầu một gói hội viên khác",
+      "C": "Gọi lại cho quầy hội viên",
+      "D": "Tham dự sự kiện hàng hóa chỉ dành cho hội viên"
+    },
+    "trap": {
+      "A": "Người nói không yêu cầu đổi thông tin thẻ.",
+      "C": "Đến quầy lấy mẫu là một cách nộp, không yêu cầu gọi lại.",
+      "D": "Ngày mở bán sớm là quyền lợi đang được so sánh."
+    },
+    "memo": ""
+  },
+  "83": {
+    "cue": {
+      "en": "No filling, no labeling, no cases of juice for the stores we supply.",
+      "vi": "Không chiết rót, không dán nhãn, không có thùng nước ép cho các cửa hàng chúng ta cung cấp."
+    },
+    "why": "Filling và labeling trước khi chuyển nước ép tới cửa hàng mô tả dây chuyền đóng chai. Xe tải chỉ là khâu sau sản xuất.",
+    "sentenceVi": "Người nghe nhiều khả năng làm việc ở đâu?",
+    "optVi": {
+      "A": "Tại một nhà máy đóng chai",
+      "B": "Tại một kho giao hàng",
+      "C": "Tại một cửa hàng tạp hóa",
+      "D": "Tại một công ty điện"
+    },
+    "trap": {
+      "B": "Kho giao nhận không chiết rót hoặc dán nhãn sản phẩm theo dây chuyền.",
+      "C": "Các cửa hàng là nơi nhận nước ép sau khi sản xuất.",
+      "D": "Đơn vị điện có thể tham gia sửa, nhưng không làm ra nước ép."
+    },
+    "memo": ""
+  },
+  "84": {
+    "cue": {
+      "en": "I need four people for the restart. … I'll have dinner brought in for everyone staying.",
+      "vi": "Tôi cần bốn người để khởi động lại. … Tôi sẽ cho mang bữa tối đến cho những người ở lại."
+    },
+    "why": "Người nói cần bốn người giúp khởi động lại và đặt bữa tối cho người ở lại. Từ đó suy ra một số nhân viên sẽ làm qua giờ thường lệ.",
+    "sentenceVi": "Người nói có ý gì khi nói “các dây chuyền không tự khởi động đâu”?",
+    "optVi": {
+      "A": "Một số công nhân sẽ phải ở lại muộn hơn bình thường.",
+      "B": "Thợ điện bên ngoài sẽ lo việc khởi động lại.",
+      "C": "Các dây chuyền sản xuất cũng đang được thay.",
+      "D": "Nhà máy sẽ đóng cửa vài ngày."
+    },
+    "trap": {
+      "B": "Nhóm được hỏi ở lại để làm bước khởi động.",
+      "C": "Dừng và khởi động lại dây chuyền không đồng nghĩa thay mới.",
+      "D": "Kế hoạch xử lý trong ngày, không đóng nhà máy nhiều ngày."
+    },
+    "memo": ""
+  },
+  "85": {
+    "cue": {
+      "en": "I'll have dinner brought in for everyone staying.",
+      "vi": "Tôi sẽ cho mang bữa tối đến cho tất cả những người ở lại."
+    },
+    "why": "Have dinner brought in là thu xếp mang bữa tối đến cho người ở lại. Đây là phần hỗ trợ được hứa trực tiếp.",
+    "sentenceVi": "Người nói cho biết cô sẽ cung cấp gì?",
+    "optVi": {
+      "A": "Thêm ngày nghỉ phép",
+      "B": "Phương tiện đưa về nhà buổi tối",
+      "C": "Bữa tối miễn phí",
+      "D": "Mức lương tăng ca cao hơn"
+    },
+    "trap": {
+      "A": "Không nhắc bù ngày nghỉ.",
+      "B": "Không có kế hoạch xe đưa về nhà.",
+      "D": "Không nhắc tiền làm thêm."
+    },
+    "memo": ""
+  },
+  "86": {
+    "cue": {
+      "en": "hundreds of Red Bank residents walked through classrooms at Red Bank Community College, sat in on sample lessons and talked with instructors",
+      "vi": "hàng trăm cư dân Red Bank tham quan phòng học, dự buổi học mẫu và trò chuyện với giảng viên"
+    },
+    "why": "Cư dân được vào phòng học, dự tiết mẫu và nói chuyện với giảng viên. Đó là hoạt động mở cửa giới thiệu trường với công chúng.",
+    "sentenceVi": "Điều gì đã diễn ra tại trường cao đẳng vào thứ Bảy tuần trước?",
+    "optVi": {
+      "A": "Ngày hội mở cửa cho công chúng",
+      "B": "Lễ tốt nghiệp cho sinh viên",
+      "C": "Hội chợ tuyển dụng giảng viên",
+      "D": "Tiệc trao giải cho nhà tài trợ"
+    },
+    "trap": {
+      "B": "Không nhắc sinh viên nhận bằng.",
+      "C": "Người đến tìm hiểu việc học, không phỏng vấn giảng viên.",
+      "D": "Không có lễ vinh danh hay nhà tài trợ nhận giải."
+    },
+    "memo": ""
+  },
+  "87": {
+    "cue": {
+      "en": "Visitors said the one thing stopping them from signing up was that every class meets while they're at work.",
+      "vi": "Khách cho biết điều duy nhất khiến họ chưa đăng ký là mọi lớp đều học trong giờ họ đi làm."
+    },
+    "why": "Giờ học hiện tại trùng giờ làm của khách tham quan. Thêm giờ học khác giúp nhóm cư dân đó có thể đăng ký.",
+    "sentenceVi": "Vì sao trường bổ sung các lớp học thứ Bảy?",
+    "optVi": {
+      "A": "Để tận dụng một dãy nhà đã cải tạo",
+      "B": "Để giảm sĩ số các lớp",
+      "C": "Để thu hút thêm giảng viên",
+      "D": "Để tiếp cận những cư dân có giờ làm trùng giờ học"
+    },
+    "trap": {
+      "A": "Khu cải tạo liên quan tới kế hoạch bị dời, không phải lý do đổi giờ.",
+      "B": "Không nêu lớp hiện tại quá đông.",
+      "C": "Không thiếu giảng viên trong lời giải thích."
+    },
+    "memo": ""
+  },
+  "88": {
+    "cue": {
+      "en": "That's now moved to winter because the wing being remodeled to hold them won't be ready.",
+      "vi": "Lịch được dời sang mùa đông vì dãy nhà đang cải tạo cho các lớp này sẽ chưa sẵn sàng."
+    },
+    "why": "The wing being remodeled … won't be ready nói khu nhà dùng để mở lớp chưa xong. Vì thiếu nơi học, kế hoạch phải dời sang mùa đông.",
+    "sentenceVi": "Vì sao thời điểm khai giảng các lớp bị dời sang mùa đông?",
+    "optVi": {
+      "A": "Chưa tuyển được giảng viên",
+      "B": "Chưa đủ sinh viên đăng ký",
+      "C": "Một phần khuôn viên trường chưa hoàn thiện",
+      "D": "Danh sách khóa học chưa được in"
+    },
+    "trap": {
+      "A": "Không gắn việc hoãn với tuyển giảng viên.",
+      "B": "Không nói lượng đăng ký thấp.",
+      "D": "Lý do nằm ở phòng chưa sẵn sàng, không ở ấn phẩm."
+    },
+    "memo": ""
+  },
+  "89": {
+    "cue": {
+      "en": "the caller on your line no longer hears the chatter around you … every station's headset connection was rebuilt",
+      "vi": "người gọi không còn nghe tiếng nói chuyện xung quanh bạn… kết nối tai nghe ở mỗi bàn đã được làm lại"
+    },
+    "why": "Caller, headset và giảm tiếng ồn từ bàn bên cạnh là dấu hiệu nhiều nhân viên đang nghe điện thoại hỗ trợ khách cùng lúc.",
+    "sentenceVi": "Những người nghe có khả năng làm việc ở đâu nhất?",
+    "optVi": {
+      "A": "Ở một phòng thu âm",
+      "B": "Ở một tiệm sửa đồ điện tử",
+      "C": "Ở quầy lễ tân khách sạn",
+      "D": "Ở một văn phòng hỗ trợ qua điện thoại"
+    },
+    "trap": {
+      "A": "Mục tiêu là người gọi nghe rõ, không phải thu âm.",
+      "B": "Kết nối tai nghe được sửa để phục vụ công việc chính, không phải để bán dịch vụ sửa.",
+      "C": "Không nhắc khách lưu trú hay làm thủ tục phòng."
+    },
+    "memo": ""
+  },
+  "90": {
+    "cue": {
+      "en": "then drew the plan for where each desk and panel now sits",
+      "vi": "rồi vẽ sơ đồ vị trí của từng bàn và tấm cách âm"
+    },
+    "why": "Drew the plan for where each desk and panel sits cho biết người này lên phương án bố trí mặt bằng và vách ngăn. Đó là công việc thiết kế nơi làm việc.",
+    "sentenceVi": "Naomi Whitfield là ai?",
+    "optVi": {
+      "A": "Một thanh tra công trình",
+      "B": "Một nhà thiết kế không gian làm việc",
+      "C": "Một nhân viên bảo trì",
+      "D": "Một nhà cung cấp thiết bị"
+    },
+    "trap": {
+      "A": "Không mô tả việc kiểm tra công trình theo quy chuẩn.",
+      "C": "Bản bố trí thể hiện vai trò thiết kế, không chỉ giữ thiết bị hoạt động.",
+      "D": "Không có việc bán đồ nội thất hoặc cung cấp tai nghe."
+    },
+    "memo": ""
+  },
+  "91": {
+    "cue": {
+      "en": "bags and coats go in the storage units by the entrance",
+      "vi": "túi xách và áo khoác để trong tủ đựng đồ cạnh lối vào"
+    },
+    "why": "Storage units by the entrance là chỗ cất đồ cạnh cửa vào. Túi và áo khoác là các ví dụ đồ cá nhân cần để ở đó.",
+    "sentenceVi": "Người nói nhắc người nghe làm gì?",
+    "optVi": {
+      "A": "Nộp lại thẻ hành lang",
+      "B": "Để đồ cá nhân vào tủ",
+      "C": "Điền khảo sát sáng nay",
+      "D": "Kiểm tra kết nối tai nghe"
+    },
+    "trap": {
+      "A": "Không có yêu cầu trả thẻ qua cửa.",
+      "C": "Không yêu cầu hoàn thành khảo sát buổi sáng.",
+      "D": "Tai nghe đã được xử lý trong đợt cải tạo."
+    },
+    "memo": ""
+  },
+  "92": {
+    "cue": {
+      "en": "let me go over how your drop-offs will be handled",
+      "vi": "tôi xin trình bày cách xử lý các đợt giao hàng của quý vị"
+    },
+    "why": "Go over how … will be handled báo người nói sắp hướng dẫn cách giao hàng. Phần sau giải thích tài xế vào cổng và dỡ hàng thế nào.",
+    "sentenceVi": "Mục đích của tin nhắn là gì?",
+    "optVi": {
+      "A": "Giải thích quy trình giao hàng mới",
+      "B": "Hoãn đợt giao vật tư tuần này",
+      "C": "Báo cáo vấn đề với một lô hàng",
+      "D": "Yêu cầu sửa một ô cửa hẹp"
+    },
+    "trap": {
+      "B": "Không nêu việc hủy hay dời một chuyến cụ thể.",
+      "C": "Đây là hướng dẫn cho các lần giao tiếp theo.",
+      "D": "Ô cửa chỉ liên quan tuyến đi, không có nhiệm vụ sửa cửa."
+    },
+    "memo": ""
+  },
+  "93": {
+    "cue": {
+      "en": "Each driver has to stop at the guard desk by the north gate to sign in and pick up a temporary pass.",
+      "vi": "Mỗi tài xế phải dừng ở bàn bảo vệ cạnh cổng bắc để đăng ký và nhận thẻ tạm."
+    },
+    "why": "Stop at the guard desk và sign in yêu cầu tài xế làm thủ tục với bảo vệ. Thẻ tạm sẽ được cấp ở cùng điểm đó.",
+    "sentenceVi": "Công ty của người nghe phải làm gì?",
+    "optVi": {
+      "A": "Cho tài xế đăng ký với bảo vệ",
+      "B": "Cho tài xế đi qua sảnh chính",
+      "C": "Cử thêm người giúp dỡ hàng",
+      "D": "Cung cấp trước danh sách hàng hóa"
+    },
+    "trap": {
+      "B": "Tuyến mới vào cổng phía bắc, không qua sảnh chính.",
+      "C": "Không yêu cầu thêm nhân viên bốc dỡ.",
+      "D": "Quy trình không yêu cầu gửi danh mục hàng từ trước."
+    },
+    "memo": ""
+  },
+  "94": {
+    "cue": {
+      "en": "Next week, I'll send a map with the route marked.",
+      "vi": "Tuần sau, tôi sẽ gửi bản đồ có đánh dấu tuyến đường."
+    },
+    "why": "Next week gắn trực tiếp với I'll send a map. Bản đồ được gửi tuần sau để đánh dấu đường tài xế cần đi.",
+    "sentenceVi": "Theo người nói, điều gì sẽ diễn ra vào tuần sau?",
+    "optVi": {
+      "A": "Cách nhận hàng mới sẽ có hiệu lực",
+      "B": "Bản đồ tuyến đường sẽ được gửi",
+      "C": "Cửa bốc dỡ cũ sẽ đóng",
+      "D": "Giờ giao hàng khác sẽ được áp dụng"
+    },
+    "trap": {
+      "A": "Mốc áp dụng quy trình không phải mốc gửi tuần sau.",
+      "C": "Bài không gắn việc đóng cửa bốc dỡ với mốc đó.",
+      "D": "Tuyến nhận hàng đổi, không có lịch giờ mới được hứa cho tuần sau."
+    },
+    "memo": ""
+  },
+  "95": {
+    "cue": {
+      "en": "I handle our promotional campaigns, our customer newsletter and our contacts with the press",
+      "vi": "tôi phụ trách các chiến dịch quảng bá, bản tin khách hàng và quan hệ báo chí"
+    },
+    "why": "Chiến dịch quảng bá, bản tin khách hàng và liên hệ báo chí là một nhóm nhiệm vụ marketing. Bản tin chỉ là một phần công việc.",
+    "sentenceVi": "Người phụ nữ có khả năng là ai nhất?",
+    "optVi": {
+      "A": "Biên tập viên bản tin",
+      "B": "Quản lý marketing",
+      "C": "Người xét giải thưởng",
+      "D": "Nhiếp ảnh gia của công ty"
+    },
+    "trap": {
+      "A": "Vai trò còn bao gồm chiến dịch và làm việc với báo chí.",
+      "C": "Người nói chuẩn bị hồ sơ dự giải, không xét giải.",
+      "D": "Ảnh là tài liệu cần cho hồ sơ, không phải nghề của người nói."
+    },
+    "memo": ""
+  },
+  "96": {
+    "cue": {
+      "en": "That leaves the category closing at the end of April",
+      "vi": "Vậy chỉ còn hạng mục đóng vào cuối tháng Tư"
+    },
+    "why": "Hạng mục còn phù hợp đóng vào cuối tháng Tư. Bảng ghép ngày 30/4 với Small Business Growth, nên chọn hạng mục đó.",
+    "sentenceVi": "Nhìn vào bảng. Công ty sẽ dự thi hạng mục giải thưởng nào?",
+    "optVi": {
+      "A": "Chăm sóc khách hàng xuất sắc",
+      "B": "Sản phẩm mới của năm",
+      "C": "Hợp tác cộng đồng",
+      "D": "Tăng trưởng doanh nghiệp nhỏ"
+    },
+    "trap": {
+      "A": "Hạn 3/3 đã qua.",
+      "B": "Hạn 17/3 không đủ thời gian chuẩn bị một tháng.",
+      "C": "Hạn 26/3 cũng quá gần."
+    },
+    "memo": ""
+  },
+  "97": {
+    "cue": {
+      "en": "Tomorrow morning, I'll write the short summary the entry form asks for",
+      "vi": "Sáng mai, tôi sẽ viết bản tóm tắt ngắn mà mẫu dự thi yêu cầu"
+    },
+    "why": "Write the short summary là soạn bản trình bày ngắn theo phiếu dự thi. Mốc tomorrow morning nói rõ khi nào người nói sẽ làm.",
+    "sentenceVi": "Người nói cho biết sáng mai cô ấy sẽ làm gì?",
+    "optVi": {
+      "A": "Liên hệ với hiệp hội",
+      "B": "Gửi nhận xét của khách hàng",
+      "C": "Chụp một số bức ảnh",
+      "D": "Soạn một bản trình bày bằng văn bản"
+    },
+    "trap": {
+      "A": "Cuộc gọi với hiệp hội đã xong.",
+      "B": "Đó là việc người nghe làm và gửi trước thứ Sáu.",
+      "C": "Việc chụp ảnh có thể chờ tới tuần sau."
+    },
+    "memo": ""
+  },
+  "98": {
+    "cue": {
+      "en": "You decide what fruit goes on the shelves in your stores",
+      "vi": "Quý vị quyết định loại trái cây nào được bày lên kệ ở cửa hàng của mình"
+    },
+    "why": "Khách quyết định trái cây nào lên kệ và đặt đơn cho cửa hàng mình. Hai trách nhiệm đó phù hợp với người thu mua.",
+    "sentenceVi": "Người nghe nhiều khả năng là ai?",
+    "optVi": {
+      "A": "Công nhân của nông trại",
+      "B": "Sinh viên ngành nông nghiệp",
+      "C": "Phóng viên báo",
+      "D": "Người thu mua cho cửa hàng thực phẩm"
+    },
+    "trap": {
+      "A": "Khách đến để xem hàng trước khi đặt đơn cho cửa hàng.",
+      "B": "Không có nội dung học hay buổi thực hành.",
+      "C": "Tuyến in trên giấy phục vụ tham quan, không phải tài liệu viết bài."
+    },
+    "memo": ""
+  },
+  "99": {
+    "cue": {
+      "en": "We'll start at the field on the far side of the pond, right beside the packing shed",
+      "vi": "Chúng ta sẽ bắt đầu ở cánh đồng phía bên kia ao, ngay cạnh nhà đóng gói"
+    },
+    "why": "Đối chiếu hai mốc bên kia ao và sát nhà đóng gói trên sơ đồ. Chỉ cánh đồng 2 thỏa đồng thời hai vị trí này.",
+    "sentenceVi": "Nhìn vào hình. Đoàn sẽ đi bộ đến cánh đồng nào đầu tiên?",
+    "optVi": {
+      "A": "Cánh đồng 1",
+      "B": "Cánh đồng 2",
+      "C": "Cánh đồng 3",
+      "D": "Cánh đồng 4"
+    },
+    "trap": {
+      "A": "Nằm gần quầy bán và bãi đỗ, không sát nhà đóng gói.",
+      "C": "Bị ngăn với nhà đóng gói bởi cánh đồng 2 và lối sỏi.",
+      "D": "Đã được hái sạch, người nói bảo không còn gì để xem."
+    },
+    "memo": ""
+  },
+  "100": {
+    "cue": {
+      "en": "the farm joined the area's weekend farm trail",
+      "vi": "nông trại đã tham gia tuyến tham quan nông trại cuối tuần của khu vực"
+    },
+    "why": "Farm trail là tuyến tham quan nơi khách ghé nhiều nông trại cuối tuần. Việc trang trại tham gia tuyến là tham gia chương trình đón khách của vùng.",
+    "sentenceVi": "Nông trại đã bắt đầu tham gia vào việc gì?",
+    "optVi": {
+      "A": "Việc mở rộng chợ nông sản",
+      "B": "Một chương trình đón khách tham quan trong khu vực",
+      "C": "Một buổi tập huấn về xử lý trái cây",
+      "D": "Một thiết kế bao bì trái cây mới"
+    },
+    "trap": {
+      "A": "Không nói mở rộng nơi bán nông sản.",
+      "C": "Khách được xem cách làm nhưng không đăng ký khóa tập huấn.",
+      "D": "Tuyến tham quan không phải thay đổi bao bì."
+    },
+    "memo": ""
+  },
+  "101": {
+    "cue": {
+      "en": "must remain **current**",
+      "vi": "phải luôn được cập nhật"
+    },
+    "why": "Sau remain cần adj chỉ trạng thái. Cả bốn đều là adj, nên xét mục đích giữ số liên lạc dùng được khi thông tin nhân viên thay đổi.",
+    "sentenceVi": "Số liên lạc khẩn cấp trong hồ sơ nhân sự phải luôn được cập nhật, kể cả khi nhân viên chuyển nhà hoặc chuyển bộ phận.",
+    "sentenceViBlank": "Số liên lạc khẩn cấp trong hồ sơ nhân sự phải luôn [[được cập nhật]], kể cả khi nhân viên chuyển nhà hoặc chuyển bộ phận.",
+    "optVi": {
+      "A": "adj · cố định, vĩnh viễn",
+      "B": "adj · cuối cùng",
+      "C": "adj · về sau",
+      "D": "adj · hiện hành, cập nhật"
+    },
+    "trap": {
+      "A": "Thông tin phải có thể thay đổi khi nhân viên chuyển chỗ ở.",
+      "B": "Quy trình không chốt một số dùng lần cuối.",
+      "C": "Yêu cầu có hiệu lực ngay, không đợi đến một thời điểm về sau."
+    },
+    "memo": "remain / stay + adj"
+  },
+  "102": {
+    "cue": {
+      "en": "**are interviewed** briefly by an instructor",
+      "vi": "được giáo viên phỏng vấn ngắn"
+    },
+    "why": "Chủ ngữ applicants ở số nhiều. Người phỏng vấn được nêu sau by, nên dùng bị động với are.",
+    "sentenceVi": "Ứng viên có điểm xếp lớp thấp hơn một chút so với ngưỡng của cấp tiếp theo sẽ được phỏng vấn ngắn bởi giáo viên trước khi danh sách lớp chính thức được công bố.",
+    "sentenceViBlank": "Ứng viên có điểm xếp lớp thấp hơn một chút so với ngưỡng của cấp tiếp theo sẽ [[được phỏng vấn]] ngắn bởi giáo viên trước khi danh sách lớp chính thức được công bố.",
+    "optVi": {
+      "A": "v · được phỏng vấn (số ít)",
+      "B": "v · đang phỏng vấn",
+      "C": "v · được phỏng vấn (số nhiều)",
+      "D": "v · phỏng vấn"
+    },
+    "trap": {
+      "A": "Is không hòa hợp với applicants.",
+      "B": "Dạng -ing thiếu động từ hữu hạn và sai thể.",
+      "D": "Ứng viên tiếp nhận hành động, không thực hiện hành động."
+    },
+    "memo": "Tìm chủ ngữ trước mệnh đề whose để chia động từ chính."
+  },
+  "103": {
+    "cue": {
+      "en": "printed documents **more frequently**",
+      "vi": "in tài liệu thường xuyên hơn"
+    },
+    "why": "Ô trống bổ nghĩa cho printed và có than ở vế sau. Cần adv ở dạng so sánh hơn.",
+    "sentenceVi": "Theo báo cáo cơ sở vật chất công bố tuần trước, trong sáu tuần thử nghiệm, nhân viên tại tầng bốn mới trang bị đã in tài liệu thường xuyên hơn đồng nghiệp ở bất kỳ tầng nào khác.",
+    "sentenceViBlank": "Theo báo cáo cơ sở vật chất công bố tuần trước, trong sáu tuần thử nghiệm, nhân viên tại tầng bốn mới trang bị đã in tài liệu [[thường xuyên hơn]] đồng nghiệp ở bất kỳ tầng nào khác.",
+    "optVi": {
+      "A": "n · tần suất",
+      "B": "adj · thường xuyên",
+      "C": "adv · thường xuyên hơn",
+      "D": "adv · thường xuyên"
+    },
+    "trap": {
+      "A": "Danh từ không bổ nghĩa cho printed ở vị trí này.",
+      "B": "Tính từ này cần danh từ để bổ nghĩa.",
+      "D": "Thiếu dạng so sánh hơn để nối với than."
+    },
+    "memo": "more + adv + than"
+  },
+  "104": {
+    "cue": {
+      "en": "will be **advised** in advance to fill",
+      "vi": "sẽ được khuyến cáo trước là nên đổ đầy"
+    },
+    "why": "Câu nêu lời hướng dẫn để chuẩn bị khi thay van, dùng advise someone to do something ở thể bị động.",
+    "sentenceVi": "Vì đội thợ phải thay van chính vào sáng sớm thứ Ba, các hộ dọc đường Bramwell sẽ được khuyến cáo trước là nên đổ đầy nước uống vào vài bình chứa.",
+    "sentenceViBlank": "Vì đội thợ phải thay van chính vào sáng sớm thứ Ba, các hộ dọc đường Bramwell sẽ [[được khuyến cáo]] trước là nên đổ đầy nước uống vào vài bình chứa.",
+    "optVi": {
+      "A": "vt · đề xuất",
+      "B": "vt · thông báo",
+      "C": "vt · báo cho biết",
+      "D": "vt · khuyên, khuyến cáo"
+    },
+    "trap": {
+      "A": "Suggest không dùng mẫu suggest someone to do something.",
+      "B": "Inform thường nối với of hoặc that để báo nội dung.",
+      "C": "Notify thường nối với of hoặc that, không dùng ở đây để hướng dẫn hành động."
+    },
+    "memo": "advise + người + to + v"
+  },
+  "105": {
+    "cue": {
+      "en": "days **unless** the sender supplies",
+      "vi": "ngày, trừ khi người gửi cung cấp"
+    },
+    "why": "Vế sau là ngoại lệ đối với thời hạn giữ hàng. Unless đưa vào điều kiện để quy định ở vế trước không còn áp dụng.",
+    "sentenceVi": "Theo quy trình phòng thư mới, kiện hàng thiếu tên bộ phận được giữ tại quầy nhận trong năm ngày làm việc, trừ khi người gửi cung cấp đầy đủ chỉ dẫn giao hàng.",
+    "sentenceViBlank": "Theo quy trình phòng thư mới, kiện hàng thiếu tên bộ phận được giữ tại quầy nhận trong năm ngày làm việc, [[trừ khi]] người gửi cung cấp đầy đủ chỉ dẫn giao hàng.",
+    "optVi": {
+      "A": "conj · trừ khi",
+      "B": "prep · mặc dù",
+      "C": "conj · liệu",
+      "D": "adv · thay vào đó"
+    },
+    "trap": {
+      "B": "Despite không đứng trực tiếp trước mệnh đề có chủ ngữ và động từ.",
+      "C": "Whether nêu điều chưa biết hoặc hai khả năng, không đặt ngoại lệ ở đây.",
+      "D": "Instead không tự nối mệnh đề the sender supplies với vế trước."
+    },
+    "memo": "unless = if … not"
+  },
+  "106": {
+    "cue": {
+      "en": "are **promptly** reviewed",
+      "vi": "được xem xét nhanh chóng"
+    },
+    "why": "Ô trống bổ nghĩa cho hành động reviewed trong cụm bị động. Cần adv chỉ cách thực hiện.",
+    "sentenceVi": "Vì phần lớn khách dự hội nghị bán hàng ở đến đầu giờ chiều, quản lý lễ tân trực ban nhanh chóng xem xét các yêu cầu trả phòng muộn.",
+    "sentenceViBlank": "Vì phần lớn khách dự hội nghị bán hàng ở đến đầu giờ chiều, quản lý lễ tân trực ban [[nhanh chóng]] xem xét các yêu cầu trả phòng muộn.",
+    "optVi": {
+      "A": "adj · nhanh chóng",
+      "B": "n · sự nhanh chóng",
+      "C": "adv · nhanh chóng",
+      "D": "v · đang thúc đẩy"
+    },
+    "trap": {
+      "A": "Adj không bổ nghĩa cho reviewed.",
+      "B": "Danh từ không chen vào giữa trợ động từ và phân từ theo cách này.",
+      "D": "Dạng -ing không bổ nghĩa cho reviewed."
+    },
+    "memo": "be + adv + phân từ"
+  },
+  "107": {
+    "cue": {
+      "en": "a brief written **description** of each item",
+      "vi": "bản mô tả ngắn bằng văn bản về từng món"
+    },
+    "why": "Sau a brief written cần danh từ làm trung tâm cụm. Description còn đi với of để nêu đối tượng được mô tả.",
+    "sentenceVi": "Hành khách muốn nhận lại đồ bỏ quên trên khoang phải gửi cho bộ phận hành lý bản mô tả ngắn bằng văn bản về từng món, kèm số hiệu chuyến bay.",
+    "sentenceViBlank": "Hành khách muốn nhận lại đồ bỏ quên trên khoang phải gửi cho bộ phận hành lý [[bản mô tả]] ngắn bằng văn bản về từng món, kèm số hiệu chuyến bay.",
+    "optVi": {
+      "A": "n · bản mô tả",
+      "B": "adj · mang tính mô tả",
+      "C": "adv · theo lối mô tả",
+      "D": "v · đang mô tả"
+    },
+    "trap": {
+      "B": "Cụm a brief written vẫn thiếu danh từ chính.",
+      "C": "Adv không làm trung tâm cụm có a.",
+      "D": "Dạng -ing không tạo được cụm a brief written … of each item ở đây."
+    },
+    "memo": "a description of + vật"
+  },
+  "108": {
+    "cue": {
+      "en": "items must **be returned** to the supplier",
+      "vi": "hàng phải được trả lại cho nhà cung cấp"
+    },
+    "why": "Hàng hóa tiếp nhận hành động trả lại. Sau must dùng nguyên mẫu be, rồi đến phân từ returned tạo thể bị động.",
+    "sentenceVi": "Nếu lô giao có hàng bị hỏng khi đến nơi, các món bị hỏng phải được trả lại cho nhà cung cấp trong vòng mười ngày làm việc kể từ khi nhận.",
+    "sentenceViBlank": "Nếu lô giao có hàng bị hỏng khi đến nơi, các món bị hỏng phải [[được trả lại]] cho nhà cung cấp trong vòng mười ngày làm việc kể từ khi nhận.",
+    "optVi": {
+      "A": "v · đang trả lại",
+      "B": "v · được trả lại",
+      "C": "v · trả lại",
+      "D": "v · đã trả lại"
+    },
+    "trap": {
+      "A": "Dạng tiếp diễn chủ động khiến hàng hóa thành bên thực hiện.",
+      "C": "Sau must không dùng nguyên mẫu có to.",
+      "D": "Thiếu be để tạo bị động sau must."
+    },
+    "memo": "must + be + phân từ"
+  },
+  "109": {
+    "cue": {
+      "en": "**in order to** still receive credit",
+      "vi": "để vẫn được bảo lưu tiền vé"
+    },
+    "why": "Cụm sau giải thích mục đích của việc báo trước. In order to đi thẳng với động từ nguyên mẫu receive, có thể xen still.",
+    "sentenceVi": "Khán giả không thể dự buổi diễn tối thứ Sáu phải báo phòng vé trước ít nhất một ngày để vẫn được bảo lưu tiền khi mua vé cho buổi diễn sau.",
+    "sentenceViBlank": "Khán giả không thể dự buổi diễn tối thứ Sáu phải báo phòng vé trước ít nhất một ngày [[để]] vẫn được bảo lưu tiền khi mua vé cho buổi diễn sau.",
+    "optVi": {
+      "A": "prep · với mục đích",
+      "B": "conj · mặc dù",
+      "C": "adv · chẳng hạn",
+      "D": "prep · để"
+    },
+    "trap": {
+      "A": "For the purpose of cần danh từ hoặc dạng -ing.",
+      "B": "Phần sau thiếu mệnh đề đầy đủ và nêu mục đích, không nêu nhượng bộ.",
+      "C": "Không có ví dụ minh họa cho yêu cầu báo trước."
+    },
+    "memo": "in order to + v"
+  },
+  "110": {
+    "cue": {
+      "en": "**selected** the optional in-home assembly service",
+      "vi": "đã chọn dịch vụ lắp ráp tại nhà tùy chọn"
+    },
+    "why": "Purchased nằm trong mệnh đề who bổ nghĩa cho customers. Câu vẫn cần vị ngữ chính chia quá khứ, nhận tân ngữ là dịch vụ.",
+    "sentenceVi": "Trong đợt ưu đãi mùa xuân, phần lớn khách mua tủ quần áo lớn đã chọn dịch vụ lắp ráp tại nhà được giới thiệu khi thanh toán.",
+    "sentenceViBlank": "Trong đợt ưu đãi mùa xuân, phần lớn khách mua tủ quần áo lớn [[đã chọn]] dịch vụ lắp ráp tại nhà được giới thiệu khi thanh toán.",
+    "optVi": {
+      "A": "n · sự lựa chọn",
+      "B": "v · đang lựa chọn",
+      "C": "adj · có tính chọn lọc",
+      "D": "vt · đã chọn"
+    },
+    "trap": {
+      "A": "Danh từ để câu thiếu vị ngữ chính.",
+      "B": "Dạng -ing không tự làm vị ngữ hữu hạn.",
+      "C": "Adj không nhận cụm dịch vụ làm tân ngữ."
+    },
+    "memo": "Gạch mệnh đề who để tìm động từ chính."
+  },
+  "111": {
+    "cue": {
+      "en": "must print name badges **themselves**",
+      "vi": "phải tự in thẻ tên"
+    },
+    "why": "Đại từ phản thân đứng sau tân ngữ để nhấn mạnh người dự tự làm. Participants là ngôi ba số nhiều.",
+    "sentenceVi": "Vì quầy đăng ký chính chưa mở trước chín giờ, người dự hội nghị đến sớm phải tự in thẻ tên tại máy tự phục vụ gần lối vào sảnh.",
+    "sentenceViBlank": "Vì quầy đăng ký chính chưa mở trước chín giờ, người dự hội nghị đến sớm phải [[tự]] in thẻ tên tại máy tự phục vụ gần lối vào sảnh.",
+    "optVi": {
+      "A": "pron · chính anh ấy",
+      "B": "pron · chính các bạn",
+      "C": "pron · chính họ",
+      "D": "pron · chính nó"
+    },
+    "trap": {
+      "A": "Participants chỉ nhiều người.",
+      "B": "Câu đang nói về họ, không trực tiếp xưng hô với họ.",
+      "D": "Không dùng đại từ số ít chỉ vật cho nhóm người."
+    },
+    "memo": "Bỏ đại từ nhấn mạnh, câu vẫn đủ chủ ngữ và động từ."
+  },
+  "112": {
+    "cue": {
+      "en": "could not **reach** a final decision",
+      "vi": "chưa thể đưa ra quyết định cuối cùng"
+    },
+    "why": "Reach a decision là cụm cố định. Sau chỗ trống đã có tân ngữ trực tiếp a final decision.",
+    "sentenceVi": "Vì lời tường trình của tài xế khác báo cáo của tiệm sửa xe, bộ phận bồi thường chưa thể đưa ra quyết định cuối cùng cho đến khi giám định viên kiểm tra xe.",
+    "sentenceViBlank": "Vì lời tường trình của tài xế khác báo cáo của tiệm sửa xe, bộ phận bồi thường chưa thể [[đưa ra]] quyết định cuối cùng cho đến khi giám định viên kiểm tra xe.",
+    "optVi": {
+      "A": "vi · đến",
+      "B": "vt · đi đến, đưa ra",
+      "C": "v · kết luận",
+      "D": "vt · giải quyết"
+    },
+    "trap": {
+      "A": "Arrive cần at trước a decision.",
+      "C": "Conclude không kết hợp với a decision theo nghĩa ra quyết định.",
+      "D": "Settle thường đi với dispute hoặc bill, không tự nhiên với a decision."
+    },
+    "memo": "reach / make / arrive at a decision"
+  },
+  "113": {
+    "cue": {
+      "en": "an equally **successful** outcome",
+      "vi": "kết quả thành công tương tự"
+    },
+    "why": "Equally bổ nghĩa cho adj đứng trước outcome. Ngữ cảnh so hiệu quả của buổi thứ ba với hai buổi trước.",
+    "sentenceVi": "Vì hai buổi hội thảo giờ trưa đầu tiên thu hút nhiều nhân viên hơn dự kiến, điều phối viên đào tạo lên lịch buổi thứ ba với hy vọng đạt kết quả thành công tương tự.",
+    "sentenceViBlank": "Vì hai buổi hội thảo giờ trưa đầu tiên thu hút nhiều nhân viên hơn dự kiến, điều phối viên đào tạo lên lịch buổi thứ ba với hy vọng đạt kết quả [[thành công]] tương tự.",
+    "optVi": {
+      "A": "adv · một cách thành công",
+      "B": "n · sự thành công",
+      "C": "n · người kế nhiệm",
+      "D": "adj · thành công"
+    },
+    "trap": {
+      "A": "Adv không trực tiếp bổ nghĩa cho outcome.",
+      "B": "Danh từ success không đứng sau equally để bổ nghĩa cho outcome.",
+      "C": "Câu đang đánh giá kết quả của sự kiện, không nói thay người."
+    },
+    "memo": "equally + adj + n"
+  },
+  "114": {
+    "cue": {
+      "en": "accepts full **responsibility** for receiving",
+      "vi": "nhận toàn bộ trách nhiệm nhận hàng"
+    },
+    "why": "Sau full cần danh từ. Mẫu accept responsibility for dùng để nói ai nhận phần việc về mình.",
+    "sentenceVi": "Vì quầy tiếp tân không có người trực từ 12 giờ đến 1 giờ trưa mỗi ngày, trợ lý ngồi gần cửa chính nhất chịu toàn bộ trách nhiệm nhận hàng và đón khách.",
+    "sentenceViBlank": "Vì quầy tiếp tân không có người trực từ 12 giờ đến 1 giờ trưa mỗi ngày, trợ lý ngồi gần cửa chính nhất chịu toàn bộ [[trách nhiệm]] nhận hàng và đón khách.",
+    "optVi": {
+      "A": "n · trách nhiệm",
+      "B": "adj · có trách nhiệm",
+      "C": "adv · một cách có trách nhiệm",
+      "D": "vi · đáp lại"
+    },
+    "trap": {
+      "B": "Adj vẫn để cụm full … thiếu danh từ.",
+      "C": "Adv không làm tân ngữ của accepts.",
+      "D": "Câu đã có động từ chính accepts."
+    },
+    "memo": "be responsible for / accept responsibility for"
+  },
+  "115": {
+    "cue": {
+      "en": "a basic **requirement** rather than an optional extra",
+      "vi": "một nhu cầu thiết yếu thay vì tiện ích tùy chọn"
+    },
+    "why": "Rather than đặt hai ý đối lập. Bãi xe phải đáp ứng nhu cầu thực tế của người đi làm, đối lập với một tiện ích có cũng được.",
+    "sentenceVi": "Số nhân viên đạp xe đi làm tăng mỗi tháng, nên bộ phận cơ sở vật chất nay coi chỗ để xe có mái che là nhu cầu thiết yếu thay vì tiện ích tùy chọn.",
+    "sentenceViBlank": "Số nhân viên đạp xe đi làm tăng mỗi tháng, nên bộ phận cơ sở vật chất nay coi chỗ để xe có mái che là [[nhu cầu thiết yếu]] thay vì tiện ích tùy chọn.",
+    "optVi": {
+      "A": "n · lời nhắc",
+      "B": "n · đặc quyền",
+      "C": "n · yêu cầu, nhu cầu",
+      "D": "n · phần thưởng"
+    },
+    "trap": {
+      "A": "Chỗ đỗ xe là cơ sở vật chất, không phải thông báo.",
+      "B": "Nhu cầu tăng ở nhiều nhân viên, không nói đến quyền riêng của một nhóm.",
+      "D": "Không có tiêu chí thành tích hay ai được thưởng."
+    },
+    "memo": ""
+  },
+  "116": {
+    "cue": {
+      "en": "to **accommodate** borrowers who call",
+      "vi": "để phục vụ người mượn gọi đến"
+    },
+    "why": "Việc nâng cấp giúp hệ thống đáp ứng các cuộc gọi ngoài giờ. Tân ngữ là người được phục vụ, không phải lịch hẹn hay tổn thất.",
+    "sentenceVi": "Vì thư viện nhận yêu cầu gia hạn bất kể giờ nào, đường dây tự động đã được nâng cấp để phục vụ người mượn sách gọi đến sau khi thư viện đã đóng cửa từ lâu.",
+    "sentenceViBlank": "Vì thư viện nhận yêu cầu gia hạn bất kể giờ nào, đường dây tự động đã được nâng cấp để [[phục vụ]] người mượn sách gọi đến sau khi thư viện đã đóng cửa từ lâu.",
+    "optVi": {
+      "A": "vt · dự đoán",
+      "B": "vt · đáp ứng, phục vụ",
+      "C": "v · bồi thường",
+      "D": "vt · đổi lịch"
+    },
+    "trap": {
+      "A": "Hệ thống cần tiếp nhận yêu cầu thực tế của người gọi.",
+      "C": "Không có thiệt hại hay khoản đền bù.",
+      "D": "Người gọi cần gia hạn sách, không đổi một cuộc hẹn."
+    },
+    "memo": "accommodate customers / requests"
+  },
+  "117": {
+    "cue": {
+      "en": "written **references** from two previous supervisors",
+      "vi": "thư giới thiệu từ hai quản lý cũ"
+    },
+    "why": "Cụm written … from two previous supervisors là chủ ngữ của are reviewed. Cần danh từ số nhiều chỉ giấy tờ hỗ trợ tuyển dụng.",
+    "sentenceVi": "Vì vị trí này được tiếp cận hồ sơ mật của khách hàng, các thư giới thiệu từ hai quản lý cũ được xem xét kỹ trước khi gửi bất kỳ lời mời làm việc nào.",
+    "sentenceViBlank": "Vì vị trí này được tiếp cận hồ sơ mật của khách hàng, [[các thư giới thiệu]] từ hai quản lý cũ được xem xét kỹ trước khi gửi bất kỳ lời mời làm việc nào.",
+    "optVi": {
+      "A": "v · đã giới thiệu, được giới thiệu",
+      "B": "n · thư giới thiệu (số ít)",
+      "C": "v · đang giới thiệu",
+      "D": "n · thư giới thiệu (số nhiều)"
+    },
+    "trap": {
+      "A": "Phân từ đứng đây không tạo được chủ ngữ chỉ giấy tờ.",
+      "B": "Danh từ số ít không hòa hợp với are reviewed.",
+      "C": "Dạng -ing không làm được danh từ chỉ nhiều thư đứng sau written."
+    },
+    "memo": "Đối chiếu danh từ chính với are, dù chúng đứng xa nhau."
+  },
+  "118": {
+    "cue": {
+      "en": "each additional **replacement** issued",
+      "vi": "mỗi thẻ thay thế được cấp thêm"
+    },
+    "why": "Each additional cần danh từ đếm được số ít. Replacement ở đây là vật thay cho thẻ đã mất.",
+    "sentenceVi": "Vì thẻ ra vào thường bị thất lạc, văn phòng hội viên thu một khoản phí nhỏ cho mỗi thẻ thay thế được cấp thêm trong cùng năm dương lịch.",
+    "sentenceViBlank": "Vì thẻ ra vào thường bị thất lạc, văn phòng hội viên thu một khoản phí nhỏ cho mỗi [[thẻ thay thế]] được cấp thêm trong cùng năm dương lịch.",
+    "optVi": {
+      "A": "adj · có thể thay thế",
+      "B": "n · thẻ thay thế",
+      "C": "v · đang thay thế",
+      "D": "v · đã thay thế, được thay thế"
+    },
+    "trap": {
+      "A": "Tính từ để cụm each additional thiếu danh từ chính.",
+      "C": "Hành động dạng -ing không chỉ một thẻ được cấp.",
+      "D": "Phân từ này không gọi tên chiếc thẻ mới."
+    },
+    "memo": "each + n số ít"
+  },
+  "119": {
+    "cue": {
+      "en": "employees **whose** recorded hours differ",
+      "vi": "nhân viên có số giờ ghi nhận khác lịch"
+    },
+    "why": "Recorded hours là chủ ngữ của differ và thuộc về employees. Dùng whose trước danh từ để vừa chỉ sở hữu vừa nối mệnh đề quan hệ.",
+    "sentenceVi": "Theo quy trình tính lương mới, nhân viên có số giờ ghi nhận khác lịch đã niêm yết phải nộp phiếu điều chỉnh có chữ ký trước chiều thứ Năm.",
+    "sentenceViBlank": "Theo quy trình tính lương mới, nhân viên [[có]] số giờ ghi nhận khác lịch đã niêm yết phải nộp phiếu điều chỉnh có chữ ký trước chiều thứ Năm.",
+    "optVi": {
+      "A": "pron · người mà (làm chủ ngữ)",
+      "B": "pron · người mà (làm tân ngữ)",
+      "C": "det · có, của người mà",
+      "D": "det · của họ"
+    },
+    "trap": {
+      "A": "Recorded hours đã giữ vai trò chủ ngữ của differ.",
+      "B": "Mệnh đề không thiếu tân ngữ để whom thay thế.",
+      "D": "Their diễn đạt sở hữu nhưng không nối được mệnh đề quan hệ."
+    },
+    "memo": "whose + n + v"
+  },
+  "120": {
+    "cue": {
+      "en": "keep production downtime to a **minimum**",
+      "vi": "giữ thời gian ngừng sản xuất ở mức tối thiểu"
+    },
+    "why": "Cụm keep something to a minimum nói giữ một đại lượng thấp hết mức có thể. Tổ làm qua đêm để giảm số giờ gián đoạn.",
+    "sentenceVi": "Vì dây chuyền đóng gói không thể chạy trong lúc thay băng tải, đội bảo trì sẽ làm xong trong đêm thứ Bảy để giữ thời gian ngừng sản xuất ở mức tối thiểu.",
+    "sentenceViBlank": "Vì dây chuyền đóng gói không thể chạy trong lúc thay băng tải, đội bảo trì sẽ làm xong trong đêm thứ Bảy để giữ thời gian ngừng sản xuất ở [[mức tối thiểu]].",
+    "optVi": {
+      "A": "n · sự sụt giảm",
+      "B": "n · sự đình trệ",
+      "C": "n · mức tối thiểu",
+      "D": "n · sự cắt giảm"
+    },
+    "trap": {
+      "A": "A decrease nói về biến động, không gọi mức đích sau keep … to.",
+      "B": "To a standstill thường đi với bring hoặc come; câu cần giảm thời gian dừng.",
+      "D": "Không dùng keep downtime to a reduction để nêu giới hạn."
+    },
+    "memo": "keep + n + to a minimum"
+  },
+  "121": {
+    "cue": {
+      "en": "are now routinely **provided** with",
+      "vi": "hiện thường được cấp"
+    },
+    "why": "With đứng trước vật cấp phát. Dạng chủ động là provide someone with something; ở câu này người nhận được đưa lên làm chủ ngữ.",
+    "sentenceVi": "Vì khách sạn ở nước ngoài hay yêu cầu đặt cọc lúc nhận phòng, nhân viên đi công tác nước ngoài nay thường được cấp thẻ thanh toán công ty trước khi khởi hành.",
+    "sentenceViBlank": "Vì khách sạn ở nước ngoài hay yêu cầu đặt cọc lúc nhận phòng, nhân viên đi công tác nước ngoài nay thường [[được cấp]] thẻ thanh toán công ty trước khi khởi hành.",
+    "optVi": {
+      "A": "vt · cấp, cung cấp",
+      "B": "vt · tính phí",
+      "C": "vt · cấp, ban",
+      "D": "vt · trao tận tay"
+    },
+    "trap": {
+      "B": "Charge thường nối với for khi nêu khoản phải trả.",
+      "C": "Grant nhận vật được cấp trực tiếp, không dùng granted with ở đây.",
+      "D": "Hand dùng mẫu hand someone something hoặc hand something to someone."
+    },
+    "memo": "provide + người + with + vật"
+  },
+  "122": {
+    "cue": {
+      "en": "must **coordinate** all appointment times with",
+      "vi": "phải thống nhất mọi giờ hẹn với"
+    },
+    "why": "Vì căn hộ đang có người ở, môi giới cần sắp lịch với người thuê. Coordinate dùng được với tân ngữ appointment times rồi đến with.",
+    "sentenceVi": "Từ tháng tới, môi giới cho thuê phải thống nhất mọi giờ hẹn với người thuê hiện tại trước khi dẫn khách tiềm năng xem căn hộ đang có người ở.",
+    "sentenceViBlank": "Từ tháng tới, môi giới cho thuê phải [[thống nhất]] mọi giờ hẹn với người thuê hiện tại trước khi dẫn khách tiềm năng xem căn hộ đang có người ở.",
+    "optVi": {
+      "A": "vt · dự liệu",
+      "B": "vt · điều phối, thống nhất",
+      "C": "vi · tham gia",
+      "D": "vt · bồi thường"
+    },
+    "trap": {
+      "A": "Biết trước giờ hẹn chưa đủ để thống nhất giờ với người thuê.",
+      "C": "Participate cần in trước hoạt động, không nhận appointment times trực tiếp.",
+      "D": "Ngữ cảnh không có khoản đền bù cho người thuê."
+    },
+    "memo": "coordinate schedules with someone"
+  },
+  "123": {
+    "cue": {
+      "en": "must be **consistently** labeled",
+      "vi": "phải được dán nhãn nhất quán"
+    },
+    "why": "Ô trống bổ nghĩa cho hành động labeled. Adv nói việc ghi đúng mã tài khoản phải được thực hiện đồng đều cho mọi thùng.",
+    "sentenceVi": "Vì nhiều đơn gấp thường được đóng gói cạnh nhau, mọi thùng hàng phải được dán nhãn một cách nhất quán với số tài khoản của người mua trước khi rời khu xuất hàng.",
+    "sentenceViBlank": "Vì nhiều đơn gấp thường được đóng gói cạnh nhau, mọi thùng hàng phải được dán nhãn [[một cách nhất quán]] với số tài khoản của người mua trước khi rời khu xuất hàng.",
+    "optVi": {
+      "A": "n · tính nhất quán",
+      "B": "adv · một cách nhất quán",
+      "C": "adj · nhất quán",
+      "D": "adj · nhất quán hơn"
+    },
+    "trap": {
+      "A": "Danh từ không bổ nghĩa cho labeled.",
+      "C": "Adj không dùng để bổ nghĩa cho hành động dán nhãn ở đây.",
+      "D": "Vừa sai loại từ vừa không có đối tượng để so sánh."
+    },
+    "memo": "be + adv + phân từ"
+  },
+  "124": {
+    "cue": {
+      "en": "answering routine **inquiries** from staff",
+      "vi": "trả lời câu hỏi thường gặp của nhân viên"
+    },
+    "why": "Answering cần tân ngữ chỉ nội dung người dùng hỏi để nhận thông tin hoặc trợ giúp. Cổng tự phục vụ giảm lượng câu hỏi đó.",
+    "sentenceVi": "Nay nhân viên tự đặt lại được mật khẩu đã quên trên cổng nội bộ, đội hỗ trợ kỹ thuật tốn ít thời gian hơn nhiều để trả lời câu hỏi thường gặp về quyền truy cập tài khoản.",
+    "sentenceViBlank": "Nay nhân viên tự đặt lại được mật khẩu đã quên trên cổng nội bộ, đội hỗ trợ kỹ thuật tốn ít thời gian hơn nhiều để trả lời [[câu hỏi]] thường gặp về quyền truy cập tài khoản.",
+    "optVi": {
+      "A": "n · ý kiến phản đối",
+      "B": "n · câu hỏi, yêu cầu thông tin",
+      "C": "n · lời nhắc",
+      "D": "n · chỉ dẫn"
+    },
+    "trap": {
+      "A": "Nhân viên cần hỗ trợ truy cập, không phản đối một quyết định.",
+      "C": "Không có việc nhắc bộ phận kỹ thuật thực hiện nghĩa vụ.",
+      "D": "Bộ phận hỗ trợ mới là bên hướng dẫn, không nhận chỉ dẫn từ người hỏi."
+    },
+    "memo": "answer an inquiry / make an inquiry"
+  },
+  "125": {
+    "cue": {
+      "en": "a full **breakdown** of the individual fees",
+      "vi": "bản liệt kê chi tiết từng khoản phí"
+    },
+    "why": "Cụm individual fees cho biết khách cần tách riêng từng khoản đã tính để đối chiếu. Breakdown of phù hợp với mục đích đó.",
+    "sentenceVi": "Người đăng ký không nhận ra một khoản trên hóa đơn tháng có thể xin bộ phận thanh toán bản liệt kê chi tiết từng khoản phí đã tính trong tháng trước.",
+    "sentenceViBlank": "Người đăng ký không nhận ra một khoản trên hóa đơn tháng có thể xin bộ phận thanh toán [[bản liệt kê chi tiết]] từng khoản phí đã tính trong tháng trước.",
+    "optVi": {
+      "A": "n · bản liệt kê chi tiết",
+      "B": "n · bản ước tính",
+      "C": "n · lời nhắc",
+      "D": "n · bản sao"
+    },
+    "trap": {
+      "B": "Tiền tháng trước đã tính rồi, không cần dự báo.",
+      "C": "Khách cần biết phí gồm những gì, không cần nhắc đến hạn trả.",
+      "D": "Sao lại hóa đơn chưa chắc bóc tách được các khoản riêng lẻ."
+    },
+    "memo": "a breakdown of costs / fees"
+  },
+  "126": {
+    "cue": {
+      "en": "a temporary **stop** marked beside",
+      "vi": "một điểm dừng tạm được đánh dấu bên cạnh"
+    },
+    "why": "Động từ collect passengers và giới từ beside xác định một điểm đón cụ thể. Stop gọi được địa điểm đó.",
+    "sentenceVi": "Trong khi bãi đỗ phía sau được làm lại mặt đường tháng này, xe đưa đón buổi chiều sẽ đón khách tại điểm dừng tạm được đánh dấu cạnh lối vào sảnh chính.",
+    "sentenceViBlank": "Trong khi bãi đỗ phía sau được làm lại mặt đường tháng này, xe đưa đón buổi chiều sẽ đón khách tại [[điểm dừng]] tạm được đánh dấu cạnh lối vào sảnh chính.",
+    "optVi": {
+      "A": "n · điểm dừng",
+      "B": "n · tuyến đường",
+      "C": "n · chỗ ngồi",
+      "D": "n · bước, bậc"
+    },
+    "trap": {
+      "B": "Câu chỉ một điểm cạnh lối vào, không mô tả đường xe chạy.",
+      "C": "Vị trí này nằm cạnh sảnh, không ở bên trong xe.",
+      "D": "Không có dấu hiệu đây là bậc thềm dùng để lên xuống."
+    },
+    "memo": "at a bus stop / on a bus route"
+  },
+  "127": {
+    "cue": {
+      "en": "posted dates remain **provisional**",
+      "vi": "ngày đã đăng vẫn chỉ là dự kiến"
+    },
+    "why": "Các ngày đã công bố nhưng còn phụ thuộc số người tham gia. Adj sau remain cần cho thấy lịch vẫn có thể thay đổi.",
+    "sentenceVi": "Ngày trồng cây đã đăng trên trang của sở công viên vẫn chỉ là dự kiến vì một số trường địa phương chưa xác nhận số học sinh tham gia.",
+    "sentenceViBlank": "Ngày trồng cây đã đăng trên trang của sở công viên vẫn [[chỉ là dự kiến]] vì một số trường địa phương chưa xác nhận số học sinh tham gia.",
+    "optVi": {
+      "A": "adj · do dự",
+      "B": "adj · quá sớm",
+      "C": "adj · miễn cưỡng",
+      "D": "adj · tạm thời, chưa chốt"
+    },
+    "trap": {
+      "A": "Ngày tháng không có tâm trạng.",
+      "B": "Chưa chốt lịch không đồng nghĩa với đăng lịch quá sớm.",
+      "C": "Lịch không có ý muốn để nói đến sự miễn cưỡng."
+    },
+    "memo": "provisional dates / provisional schedule"
+  },
+  "128": {
+    "cue": {
+      "en": "keeps four spare toner cartridges **on hand**",
+      "vi": "luôn giữ sẵn bốn hộp mực dự phòng"
+    },
+    "why": "Kết quả cần đạt là có mực dùng ngay khi cần. On hand chỉ tình trạng sẵn để sử dụng.",
+    "sentenceVi": "Điều phối viên vật tư giữ sẵn bốn hộp mực dự phòng để phòng sao in tầng ba không hết mực vào những tuần phải in nhiều.",
+    "sentenceViBlank": "Điều phối viên vật tư [[giữ sẵn]] bốn hộp mực dự phòng để phòng sao in tầng ba không hết mực vào những tuần phải in nhiều.",
+    "optVi": {
+      "A": "adv · dài dòng, kỹ lưỡng",
+      "B": "adv · có sẵn",
+      "C": "adv · để đáp lại",
+      "D": "adv · như sau"
+    },
+    "trap": {
+      "A": "Câu nói về lượng hàng dự trữ, không về thời lượng giải thích.",
+      "C": "Không có hành động đổi chác hay đáp lễ.",
+      "D": "Phía sau không có danh sách hoặc nội dung để dẫn ra."
+    },
+    "memo": "keep + vật + on hand"
+  },
+  "129": {
+    "cue": {
+      "en": "wait **considerably** longer than usual",
+      "vi": "chờ lâu hơn thường lệ đáng kể"
+    },
+    "why": "Longer đã là so sánh hơn. Cần adv chỉ mức độ chênh lệch, đứng ngay trước longer.",
+    "sentenceVi": "Vì thiết bị chụp duy nhất của phòng khám ngừng hoạt động hôm thứ Năm, bệnh nhân dời lịch sang tuần sau có thể phải chờ lâu hơn thường lệ đáng kể để khám định kỳ.",
+    "sentenceViBlank": "Vì thiết bị chụp duy nhất của phòng khám ngừng hoạt động hôm thứ Năm, bệnh nhân dời lịch sang tuần sau có thể phải chờ lâu hơn thường lệ [[đáng kể]] để khám định kỳ.",
+    "optVi": {
+      "A": "adv · đáng kể",
+      "B": "adj · đáng kể",
+      "C": "n · sự cân nhắc",
+      "D": "v · cân nhắc (số ít)"
+    },
+    "trap": {
+      "B": "Adj không bổ nghĩa trực tiếp cho longer ở đây.",
+      "C": "Danh từ không thể hiện mức độ cho longer.",
+      "D": "Wait đã là động từ sau may, không thể chèn thêm động từ chia thì."
+    },
+    "memo": "much / considerably / slightly + dạng so sánh hơn"
+  },
+  "130": {
+    "cue": {
+      "en": "a brief **inspection** of the vehicle's exterior",
+      "vi": "một lượt kiểm tra nhanh bên ngoài xe"
+    },
+    "why": "A brief mở đầu cụm danh từ làm chủ ngữ của has been recorded. Inspection chỉ thao tác kiểm tra và nối với đối tượng bằng of.",
+    "sentenceVi": "Theo chính sách trả xe mới, nhân viên quầy thuê xe chỉ hoàn tiền cọc sau khi đã ghi nhận việc kiểm tra nhanh bên ngoài xe.",
+    "sentenceViBlank": "Theo chính sách trả xe mới, nhân viên quầy thuê xe chỉ hoàn tiền cọc sau khi đã ghi nhận [[việc kiểm tra]] nhanh bên ngoài xe.",
+    "optVi": {
+      "A": "vt · kiểm tra",
+      "B": "v · đang kiểm tra",
+      "C": "n · cuộc kiểm tra",
+      "D": "v · đã kiểm tra, được kiểm tra"
+    },
+    "trap": {
+      "A": "Động từ nguyên mẫu không đứng sau a brief làm danh từ.",
+      "B": "Dạng -ing không hợp mẫu a brief … of trong câu này.",
+      "D": "Phân từ không thể làm danh từ chính của cụm có a."
+    },
+    "memo": "an inspection of + vật"
+  },
+  "131": {
+    "cue": {
+      "en": "whose ten stores **operate** in neighborhoods",
+      "vi": "có mười cửa hàng hoạt động ở các khu dân cư"
+    },
+    "why": "Chủ ngữ trong mệnh đề whose là ten stores. Động từ hiện tại đơn theo chủ ngữ số nhiều, dù company đứng trước whose là số ít.",
+    "sentenceVi": "Đợt quyên góp đồ dùng học tập tại Stonebridge Grocers, công ty có mười cửa hàng hoạt động ở các khu dân cư khắp thành phố, đã kết thúc hôm thứ Sáu với 6.200 món, vượt xa mục tiêu 4.000 món.",
+    "sentenceViBlank": "Đợt quyên góp đồ dùng học tập tại Stonebridge Grocers, công ty có mười cửa hàng [[hoạt động]] ở các khu dân cư khắp thành phố, đã kết thúc hôm thứ Sáu với 6.200 món, vượt xa mục tiêu 4.000 món.",
+    "optVi": {
+      "A": "vi · hoạt động (số ít)",
+      "B": "vi · đang hoạt động",
+      "C": "vi · hoạt động (số nhiều)",
+      "D": "adj · đang vận hành"
+    },
+    "trap": {
+      "A": "Đuôi -s chỉ hợp chủ ngữ số ít.",
+      "B": "Dạng -ing cần trợ động từ để làm vị ngữ tiếp diễn.",
+      "D": "Adj cần động từ nối để làm vị ngữ."
+    },
+    "memo": "whose + n + động từ hòa hợp với n"
+  },
+  "132": {
+    "cue": {
+      "en": "Nearly 900 **households** that had not",
+      "vi": "Gần 900 hộ gia đình trước đó chưa"
+    },
+    "why": "Con số gần 900 chỉ nhóm quyên góp mới. Đoạn sau tách người góp đồ trong cộng đồng khỏi người phân loại, người kiểm đếm và đơn vị nhận đồ.",
+    "sentenceVi": "Gần 900 hộ gia đình chưa từng tham gia những năm trước đã đóng góp.",
+    "sentenceViBlank": "Gần 900 [[hộ gia đình]] chưa từng tham gia những năm trước đã đóng góp.",
+    "optVi": {
+      "A": "n · tình nguyện viên",
+      "B": "n · hộ gia đình",
+      "C": "n · nhân viên",
+      "D": "n · trường học"
+    },
+    "trap": {
+      "A": "Chỉ có 40 người trong đội phân loại và đóng hộp.",
+      "C": "Công ty có 60 người hỗ trợ, chủ yếu kiểm đếm.",
+      "D": "12 trường là bên nhận các hộp đồ."
+    },
+    "memo": ""
+  },
+  "133": {
+    "cue": {
+      "en": "Residents responded **warmly** to a simple request",
+      "vi": "Cư dân hưởng ứng nồng nhiệt một lời kêu gọi đơn giản"
+    },
+    "why": "Sau responded cần adv mô tả cách hưởng ứng. Số đồ quyên góp vượt mục tiêu cho thấy phản ứng tích cực.",
+    "sentenceVi": "“Cư dân đã hưởng ứng nồng nhiệt một lời kêu gọi đơn giản,” bà Adele Kessler, người điều phối đợt quyên góp, cho biết.",
+    "sentenceViBlank": "“Cư dân đã hưởng ứng [[nồng nhiệt]] một lời kêu gọi đơn giản,” bà Adele Kessler, người điều phối đợt quyên góp, cho biết.",
+    "optVi": {
+      "A": "adj · ấm áp, nồng nhiệt",
+      "B": "n · sự ấm áp, nhiệt tình",
+      "C": "vt · đã làm ấm",
+      "D": "adv · nồng nhiệt"
+    },
+    "trap": {
+      "A": "Adj không bổ nghĩa cho hành động responded.",
+      "B": "Danh từ không làm trạng ngữ chỉ cách hưởng ứng ở đây.",
+      "C": "Câu đã có vị ngữ và không nói tới thay đổi nhiệt độ."
+    },
+    "memo": "respond warmly / respond positively"
+  },
+  "134": {
+    "cue": {
+      "en": "**Those two items**, she added, run short most often in the middle of the year.",
+      "vi": "Bà nói thêm rằng hai món đó thường thiếu nhất vào giữa năm."
+    },
+    "why": "Those two items ở câu sau đòi hai vật cụ thể vừa được nêu. Vở và bút chì cũng giải thích vì sao một thùng được duy trì quanh năm.",
+    "sentenceVi": "Bà Kessler cho biết một thùng quyên góp sẽ mở quanh năm để nhận vở và bút chì.",
+    "optVi": {
+      "A": "Bà Kessler cảm ơn tình nguyện viên đã dành các buổi tối để đóng hộp.",
+      "B": "Stonebridge Grocers sẽ mở thêm hai cửa hàng trong quận vào đầu xuân tới.",
+      "C": "Giáo viên tại 12 trường sẽ báo cáo cách sử dụng đồ quyên góp.",
+      "D": "Bà Kessler nói sẽ giữ một thùng nhận vở và bút chì quanh năm."
+    },
+    "trap": {
+      "A": "Chỉ nhắc người đóng hộp, không nêu hai vật dụng.",
+      "B": "Hai cửa hàng không thể là hai món đồ bị thiếu giữa năm.",
+      "C": "Không gọi tên hai vật dụng mà câu sau nhắc."
+    },
+    "memo": "Từ chỉ định: tìm đúng đối tượng và số lượng ở câu trước."
+  },
+  "135": {
+    "cue": {
+      "en": "**That inspection** identified a worn roller in the paper tray",
+      "vi": "Cuộc kiểm tra đó phát hiện con lăn trong khay giấy đã mòn."
+    },
+    "why": "Câu sau dùng that inspection để chỉ một lần kiểm tra cụ thể đã có kết quả. Việc thợ kiểm tra máy tuần trước tạo đúng mốc cho lời giải thích nguyên nhân.",
+    "sentenceVi": "Một kỹ thuật viên trong đội chúng tôi đã đến kiểm tra máy tại chỗ vào tuần trước.",
+    "optVi": {
+      "A": "Nhân viên nên kiểm tra khay giấy trước mỗi lần in.",
+      "B": "Kỹ thuật viên của chúng tôi sẽ kiểm tra máy vào cuối tháng này.",
+      "C": "Một kỹ thuật viên của chúng tôi đã kiểm tra máy tại chỗ tuần trước.",
+      "D": "Gần đây các khách khác cũng báo lỗi tương tự."
+    },
+    "trap": {
+      "A": "Đây là lời khuyên, chưa có cuộc kiểm tra thực tế.",
+      "B": "Câu sau đã nêu kết quả, nên không thể là lịch kiểm tra tương lai.",
+      "D": "Báo lỗi ở nơi khác không tạo tiền đề cho cuộc kiểm tra máy này."
+    },
+    "memo": "Điền câu: dò danh từ có this hoặc that ở câu sau."
+  },
+  "136": {
+    "cue": {
+      "en": "deliver a **comparable** model on Friday",
+      "vi": "giao mẫu tương đương vào thứ Sáu"
+    },
+    "why": "Ô trống đứng giữa a và model nên cần adj. Máy gửi tạm phải đáp ứng công việc tương tự trong lúc chờ sửa máy chính.",
+    "sentenceVi": "Trong lúc chờ sửa máy, chúng tôi sẽ giao một mẫu máy tương đương vào thứ Sáu để công việc hằng ngày của quý vị không bị gián đoạn.",
+    "sentenceViBlank": "Trong lúc chờ sửa máy, chúng tôi sẽ giao một mẫu máy [[tương đương]] vào thứ Sáu để công việc hằng ngày của quý vị không bị gián đoạn.",
+    "optVi": {
+      "A": "adj · tương đương",
+      "B": "adv · ở mức tương đương",
+      "C": "v · so sánh (số ít)",
+      "D": "v · đã so sánh, được so sánh"
+    },
+    "trap": {
+      "B": "Adv không bổ nghĩa trực tiếp cho model.",
+      "C": "Vị trí trước model không cần động từ chia ngôi.",
+      "D": "Câu không nói chiếc máy từng được đem ra so sánh."
+    },
+    "memo": "comparable to + vật dùng làm chuẩn"
+  },
+  "137": {
+    "cue": {
+      "en": "to **refill** the tray each morning",
+      "vi": "nạp thêm giấy vào khay mỗi sáng"
+    },
+    "why": "Khay chứa ít giấy hơn nên phải bổ sung giấy đều đặn. Sau advise someone to, ô trống dùng động từ nguyên mẫu.",
+    "sentenceVi": "Khay giấy của máy này nhỏ hơn khay trên máy của quý vị, nên chúng tôi khuyên nhân viên nạp thêm giấy vào khay mỗi sáng.",
+    "sentenceViBlank": "Khay giấy của máy này nhỏ hơn khay trên máy của quý vị, nên chúng tôi khuyên nhân viên [[nạp thêm giấy]] vào khay mỗi sáng.",
+    "optVi": {
+      "A": "vt · đặt mua lại",
+      "B": "vt · nạp đầy lại",
+      "C": "vt · cài đặt lại",
+      "D": "vt · tháo ra"
+    },
+    "trap": {
+      "A": "Khay vẫn dùng được, không cần mua khay mới.",
+      "C": "Đặt lại cài đặt không bổ sung lượng giấy trong khay.",
+      "D": "Lấy khay ra không giải quyết được vấn đề sức chứa."
+    },
+    "memo": "refill the tray / refill the tank"
+  },
+  "138": {
+    "cue": {
+      "en": "recommend **clearing** the space around the copier",
+      "vi": "khuyên dọn trống khu vực quanh máy photocopy"
+    },
+    "why": "Hành động cần chuẩn bị theo sau recommend trực tiếp. Dùng dạng -ing khi không nêu người thực hiện bằng một mệnh đề riêng.",
+    "sentenceVi": "Chúng tôi cũng khuyên quý vị dọn trống khu vực quanh máy photocopy từ trước.",
+    "sentenceViBlank": "Chúng tôi cũng khuyên quý vị [[dọn trống]] khu vực quanh máy photocopy từ trước.",
+    "optVi": {
+      "A": "vt · dọn trống (dạng -ing)",
+      "B": "vt · dọn trống (nguyên mẫu có to)",
+      "C": "vt · đã dọn, được dọn",
+      "D": "vt · dọn trống (nguyên mẫu)"
+    },
+    "trap": {
+      "B": "Recommend không dùng to + v trực tiếp theo mẫu này.",
+      "C": "Dạng quá khứ hoặc phân từ không làm bổ ngữ hành động tại đây.",
+      "D": "Nguyên mẫu có thể đứng trong mệnh đề có chủ ngữ, không đứng trực tiếp sau recommend."
+    },
+    "memo": "recommend + v-ing / recommend that + chủ ngữ + v"
+  },
+  "139": {
+    "cue": {
+      "en": "a full set of built-in **fixtures**",
+      "vi": "đầy đủ thiết bị và nội thất gắn cố định"
+    },
+    "why": "Đoạn sau liệt kê kệ, quầy và đèn đã lắp sẵn và ở lại cùng mặt bằng. Cần một danh từ bao quát cả ba nhóm này.",
+    "sentenceVi": "Mỗi mặt bằng mở thẳng ra vỉa hè, rộng 1.000 foot vuông và có đầy đủ trang bị gắn cố định.",
+    "sentenceViBlank": "Mỗi mặt bằng mở thẳng ra vỉa hè, rộng 1.000 foot vuông và có đầy đủ [[trang bị gắn cố định]].",
+    "optVi": {
+      "A": "n · đồ điện gia dụng",
+      "B": "n · trang bị gắn cố định",
+      "C": "n · đồ nội thất, đồ trang trí",
+      "D": "n · kệ"
+    },
+    "trap": {
+      "A": "Kệ và quầy không phải đồ điện.",
+      "C": "Từ này quá rộng, không nêu đặc điểm được lắp cố định.",
+      "D": "Chỉ bao quát một trong ba món được liệt kê."
+    },
+    "memo": "fixtures and fittings"
+  },
+  "140": {
+    "cue": {
+      "en": "units **have attracted** steady demand since",
+      "vi": "các mặt bằng luôn thu hút người thuê kể từ"
+    },
+    "why": "Since the building opened đặt mốc bắt đầu trong quá khứ. Nhu cầu kéo dài đến hiện tại và units là số nhiều, nên dùng have + phân từ.",
+    "sentenceVi": "Khu phố có hai điểm dừng phương tiện công cộng, và mặt bằng tầng trệt của chúng tôi luôn thu hút người thuê kể từ khi tòa nhà mở cửa.",
+    "sentenceViBlank": "Khu phố có hai điểm dừng phương tiện công cộng, và mặt bằng tầng trệt của chúng tôi [[luôn thu hút]] người thuê kể từ khi tòa nhà mở cửa.",
+    "optVi": {
+      "A": "vt · đã thu hút (quá khứ đơn)",
+      "B": "vt · thu hút (số ít)",
+      "C": "vt · đã thu hút trước mốc quá khứ",
+      "D": "vt · đã thu hút đến nay"
+    },
+    "trap": {
+      "A": "Quá khứ đơn không thể hiện nhu cầu kéo dài tới hiện tại.",
+      "B": "Attracts không hòa hợp với units, cũng thiếu ý kéo dài từ mốc quá khứ.",
+      "C": "Không có mốc quá khứ thứ hai làm điểm quy chiếu."
+    },
+    "memo": "have/has + phân từ + since + mốc"
+  },
+  "141": {
+    "cue": {
+      "en": "Sign a **three-year initial term** before March 31",
+      "vi": "Ký hợp đồng ban đầu ba năm trước ngày 31/3."
+    },
+    "why": "Then trong câu điền trỏ lại điều kiện ký hợp đồng ba năm trước hạn. Nó bổ sung quyền lợi và giữ được mạch về hợp đồng dài hạn ở câu sau.",
+    "sentenceVi": "Khi đó, quý khách sẽ được miễn tiền thuê mặt bằng trong tháng đầu tiên.",
+    "optVi": {
+      "A": "Khi đó, quý khách được miễn tiền thuê tháng đầu.",
+      "B": "Tiền sưởi và nước đã bao gồm trong giá thuê tháng.",
+      "C": "Người thuê trước vừa sơn lại tường.",
+      "D": "Hiện chúng tôi chỉ còn hợp đồng ngắn hạn."
+    },
+    "trap": {
+      "B": "Tiền điện nước không phải ưu đãi gắn với điều kiện ký ba năm.",
+      "C": "Không liên quan đến mức giảm tiền thuê hay thời hạn hợp đồng.",
+      "D": "Mâu thuẫn với ưu đãi dành cho hợp đồng dài hạn."
+    },
+    "memo": "Then có thể trỏ lại điều kiện vừa nêu."
+  },
+  "142": {
+    "cue": {
+      "en": "**Affordable** retail units in this district",
+      "vi": "mặt bằng bán lẻ giá phải chăng tại khu này"
+    },
+    "why": "Chỗ trống đứng trước cụm danh từ retail units và mô tả giá thuê. Cần adj để bổ nghĩa cho mặt bằng.",
+    "sentenceVi": "Các mặt bằng bán lẻ giá phải chăng tại khu này thường được thuê rất nhanh.",
+    "sentenceViBlank": "Các mặt bằng bán lẻ [[giá phải chăng]] tại khu này thường được thuê rất nhanh.",
+    "optVi": {
+      "A": "adv · với giá phải chăng",
+      "B": "n · khả năng chi trả",
+      "C": "vt · có khả năng chi trả",
+      "D": "adj · giá phải chăng"
+    },
+    "trap": {
+      "A": "Adv không trực tiếp mô tả retail units.",
+      "B": "Cụm retail units đã có danh từ chính; cần từ mô tả giá.",
+      "C": "Câu đã có vị ngữ are taken và không có người chi trả làm chủ ngữ."
+    },
+    "memo": "affordable rent / affordable housing"
+  },
+  "143": {
+    "cue": {
+      "en": "review of your documents **was completed** on Tuesday",
+      "vi": "việc rà hồ sơ của bà đã hoàn tất hôm thứ Ba"
+    },
+    "why": "Chủ ngữ chính là the review, số ít. Công việc đã xong hôm thứ Ba và chính việc xét hoàn tất dẫn đến thông báo vào vòng hai.",
+    "sentenceVi": "Việc xét hồ sơ của bà đã hoàn tất hôm thứ Ba và tôi rất vui thông báo rằng hồ sơ của bà đã vào vòng hai.",
+    "sentenceViBlank": "Việc xét hồ sơ của bà [[đã hoàn tất]] hôm thứ Ba và tôi rất vui thông báo rằng hồ sơ của bà đã vào vòng hai.",
+    "optVi": {
+      "A": "v · đã được hoàn tất (số nhiều)",
+      "B": "v · đã được hoàn tất (số ít)",
+      "C": "v · sẽ được hoàn tất",
+      "D": "v · đang hoàn tất"
+    },
+    "trap": {
+      "A": "Were không hòa hợp với review; documents nằm trong cụm of.",
+      "C": "Hồ sơ đã qua vòng một, không thể đang chờ hoàn thành việc xét.",
+      "D": "Dạng -ing không làm vị ngữ hữu hạn và sai thể."
+    },
+    "memo": "Trong n + of + n, xác định danh từ nào là chủ ngữ chính."
+  },
+  "144": {
+    "cue": {
+      "en": "A staff member will then collect **the completed form**",
+      "vi": "Sau đó, một nhân viên sẽ thu mẫu đã điền."
+    },
+    "why": "Then và the completed form ở câu sau cho thấy ứng viên vừa điền một phiếu. Câu được chèn nối đúng hai bước đến quầy và nộp phiếu.",
+    "sentenceVi": "Nhân viên lễ tân sẽ đề nghị bà điền phiếu khách đến làm việc.",
+    "optVi": {
+      "A": "Lễ tân sẽ đề nghị bà điền phiếu khách.",
+      "B": "Sảnh chính nằm ở phía bắc tòa nhà mới.",
+      "C": "Rất nhiều hồ sơ đã đến vào mùa xuân vừa qua.",
+      "D": "Chúng tôi sẽ sớm gửi tin nhắn xác nhận giờ."
+    },
+    "trap": {
+      "B": "Chỉ nói vị trí sảnh, không giới thiệu mẫu phiếu.",
+      "C": "Số hồ sơ không liên quan tới quy trình đón khách.",
+      "D": "Xác nhận giờ là việc trước buổi hẹn, không giải thích phiếu đã điền."
+    },
+    "memo": "the + danh từ: tìm chi tiết được giới thiệu ngay trước đó."
+  },
+  "145": {
+    "cue": {
+      "en": "**For that reason**, your reply must reach us",
+      "vi": "vì vậy, chúng tôi phải nhận được phản hồi của bà"
+    },
+    "why": "Các quản lý chỉ có thể phỏng vấn trong tuần đã nêu. Hạn nhận phản hồi là hệ quả của giới hạn lịch đó.",
+    "sentenceVi": "Vì vậy, chúng tôi phải nhận được phản hồi của bà chậm nhất vào thứ Sáu, ngày 3/4.",
+    "sentenceViBlank": "[[Vì vậy]], chúng tôi phải nhận được phản hồi của bà chậm nhất vào thứ Sáu, ngày 3/4.",
+    "optVi": {
+      "A": "adv · dù vậy",
+      "B": "adv · thay vào đó",
+      "C": "adv · vì vậy",
+      "D": "adv · tương tự"
+    },
+    "trap": {
+      "A": "Hai câu không đi ngược kỳ vọng của nhau.",
+      "B": "Không có phương án thay thế một việc đã nêu.",
+      "D": "Không so sánh hai lịch trình hay hai tình huống giống nhau."
+    },
+    "memo": "for that reason / therefore: báo hệ quả"
+  },
+  "146": {
+    "cue": {
+      "en": "Your **preferred** time will be confirmed",
+      "vi": "khung giờ bà ưu tiên sẽ được xác nhận"
+    },
+    "why": "Ứng viên được tự chọn một trong ba giờ trống. Từ đứng trước time phải nói đến lựa chọn của ứng viên, trước khi công ty xác nhận.",
+    "sentenceVi": "Khung giờ bà ưu tiên sẽ được xác nhận ngay khi tôi nhận được phản hồi.",
+    "sentenceViBlank": "Khung giờ bà [[ưu tiên]] sẽ được xác nhận ngay khi tôi nhận được phản hồi.",
+    "optVi": {
+      "A": "adj · thường lệ",
+      "B": "adj · rảnh, dư ra",
+      "C": "adj · được ưu tiên, ưa chọn",
+      "D": "adj · được ấn định"
+    },
+    "trap": {
+      "A": "Đây là cuộc hẹn mới, không phải lịch lặp lại.",
+      "B": "Giờ ở đây là giờ ứng viên muốn chọn trong các suất đã mở.",
+      "D": "Công ty đợi ứng viên chọn, chưa chỉ định giờ sẵn."
+    },
+    "memo": "preferred time / preferred date"
+  },
+  "147": {
+    "cue": {
+      "en": "Please read the draft, mark any wording that needs correcting, and pass the packet on in the order shown in the table below",
+      "vi": "Hãy đọc bản thảo, đánh dấu chỗ cần sửa rồi chuyển tập theo thứ tự trong bảng."
+    },
+    "why": "Các phòng nhận bản thảo để đánh dấu chỗ cần sửa trước khi in. Việc chuyển tập theo bảng giúp lần lượt thu góp ý của từng phòng.",
+    "sentenceVi": "Vì sao bản ghi nhớ được gửi đến các bộ phận liệt kê?",
+    "optVi": {
+      "A": "Ghi nơi lưu tập tài liệu đã hoàn tất",
+      "B": "Thu góp ý chỉnh sửa trước khi in",
+      "C": "Xác nhận mọi bộ phận đã ký bản thảo",
+      "D": "Duyệt số bản cần in"
+    },
+    "trap": {
+      "A": "Văn phòng hồ sơ chỉ là điểm trả tập sau khi rà xong.",
+      "C": "Thông báo nói không cần ký trang cuối.",
+      "D": "Số lượng 400 bản đã được ấn định."
+    },
+    "memo": ""
+  },
+  "148": {
+    "cue": {
+      "en": "the Purchasing desk is unstaffed this week, so that position is to be passed over.",
+      "vi": "Tuần này phòng Mua hàng không có người trực, nên bỏ qua vị trí đó."
+    },
+    "why": "Từ hàng Cơ sở vật chất, đi xuống theo thứ tự chuyển tập. Passed over yêu cầu bỏ qua Mua hàng, nên người nhận tiếp theo là Đào tạo.",
+    "sentenceVi": "Người rà bản thảo ở bộ phận Cơ sở vật chất nhiều khả năng sẽ làm gì tiếp theo?",
+    "optVi": {
+      "A": "Đưa tập tài liệu đến văn phòng hồ sơ",
+      "B": "Chuyển tập tài liệu cho bộ phận Đào tạo",
+      "C": "Thêm chữ ký tắt của bộ phận Cơ sở vật chất vào bảng",
+      "D": "Thu xếp cho Kế toán đọc lại"
+    },
+    "trap": {
+      "A": "Chỉ trả về văn phòng hồ sơ khi đã qua mọi phòng cần rà.",
+      "C": "Chữ ký tắt của Cơ sở vật chất đã có trong bảng.",
+      "D": "Kế toán không nằm ở lượt kế tiếp sau khi bỏ qua Mua hàng."
+    },
+    "memo": ""
+  },
+  "149": {
+    "cue": {
+      "en": "After your most recent job, the items listed below were kept on file so that the same printing could be repeated later without new setup work.",
+      "vi": "Sau đơn gần đây nhất của quý khách, chúng tôi lưu các mục dưới đây để lần sau in lại mà không phải chuẩn bị từ đầu."
+    },
+    "why": "Your most recent job là đơn in gần nhất của người nhận. Xưởng giữ vật liệu từ đơn ấy để có thể in lại mà không phải chuẩn bị từ đầu.",
+    "sentenceVi": "Bức thư nhiều khả năng gửi cho ai?",
+    "optVi": {
+      "A": "Nhân viên quản lý vật liệu lưu",
+      "B": "Khách đang có âm bản lưu tại xưởng",
+      "C": "Khách từng đặt in",
+      "D": "Nhà cung cấp bản in cho công ty"
+    },
+    "trap": {
+      "A": "Nhân viên là bên giữ vật liệu và gửi thư.",
+      "B": "Âm bản chỉ là trường hợp chung, không có trong danh sách lưu của người nhận này.",
+      "D": "Người nhận đặt in, còn xưởng thực hiện đơn."
+    },
+    "memo": ""
+  },
+  "150": {
+    "cue": {
+      "en": "Please mark your choice on the enclosed slip and return it to this office by June 20.",
+      "vi": "Hãy đánh dấu lựa chọn trên phiếu kèm theo và gửi lại văn phòng chậm nhất ngày 20/6."
+    },
+    "why": "Enclosed slip là phiếu đính kèm. Dù chọn lưu tiếp hay đến lấy, người nhận đều phải đánh dấu lựa chọn và gửi phiếu lại đúng hạn.",
+    "sentenceVi": "Người nhận được yêu cầu làm gì?",
+    "optVi": {
+      "A": "Thu xếp tái chế bản không cần nữa",
+      "B": "Gửi lại phiếu đã điền trước hạn",
+      "C": "Trả phí lưu thêm một tháng",
+      "D": "Đến lấy âm bản ảnh"
+    },
+    "trap": {
+      "A": "Xưởng tự xử lý vật liệu không ai lấy hoặc gia hạn.",
+      "C": "Chỉ người muốn lưu thêm mới trả phí.",
+      "D": "Danh mục của người nhận không có âm bản."
+    },
+    "memo": ""
+  },
+  "151": {
+    "cue": {
+      "en": "Good used household items sold on behalf of their owners",
+      "vi": "Đồ gia dụng cũ còn tốt được bán hộ chủ sở hữu."
+    },
+    "why": "On behalf of their owners cho biết cửa hàng bán hộ. Thông tin về điều kiện nhận đồ và cách trả tiền nhắm đến người mang đồ gia dụng tới ký gửi.",
+    "sentenceVi": "Thông tin này nhiều khả năng dành cho ai?",
+    "optVi": {
+      "A": "Người mua nội thất cũ",
+      "B": "Người có đồ gia dụng không còn muốn giữ",
+      "C": "Nhân viên gắn thẻ hàng nhận",
+      "D": "Tình nguyện viên thu gom đồ từ thiện"
+    },
+    "trap": {
+      "A": "Bài tập trung vào cách giao đồ cho cửa hàng, không hướng dẫn chọn mua.",
+      "C": "Người đọc được chỉ cách chuẩn bị đồ để gửi, không được giao việc gắn thẻ.",
+      "D": "Từ thiện chỉ nhận đồ còn lại sau thời hạn bán."
+    },
+    "memo": ""
+  },
+  "152": {
+    "cue": {
+      "en": "Telephone the shop beforehand so that a slot is held.",
+      "vi": "Hãy gọi cửa hàng trước để được giữ một suất thử."
+    },
+    "why": "Đồ điện phải được cắm thử tại quầy, mỗi giờ chỉ thử một món. Cuộc gọi giữ chỗ tạo ra giờ hẹn mà người gửi phải đến.",
+    "sentenceVi": "Loại đồ nào phải mang đến theo giờ hẹn trước?",
+    "optVi": {
+      "A": "Quần áo và phụ kiện",
+      "B": "Sách và đồ bếp",
+      "C": "Đồ điện gia dụng nhỏ",
+      "D": "Nội thất và thảm"
+    },
+    "trap": {
+      "A": "Quần áo có điều kiện về mùa và giặt ủi, không cần đặt giờ.",
+      "B": "Sách và đồ bếp có giới hạn về cách đóng gói, không cần giờ thử.",
+      "D": "Cửa hàng xem ảnh rồi thu xếp đến lấy đồ nếu phù hợp."
+    },
+    "memo": ""
+  },
+  "153": {
+    "cue": {
+      "en": "Payment is released only after an item sells",
+      "vi": "Chỉ trả tiền sau khi bán được món đồ."
+    },
+    "why": "Only after an item sells nêu mốc thanh toán là khi bán được đồ. Việc cửa hàng nhận hàng chưa làm phát sinh khoản trả cho chủ.",
+    "sentenceVi": "Điều nào không đúng về thỏa thuận này?",
+    "optVi": {
+      "A": "Một số mặt hàng phải được làm sạch trước",
+      "B": "Đồ được nhận sẽ trưng bày trong thời gian cố định",
+      "C": "Chủ được trả tiền khi cửa hàng nhận đồ",
+      "D": "Đồ không đến lấy được chuyển cho tổ chức từ thiện"
+    },
+    "trap": {
+      "A": "Đồ may mặc phải được giặt và ủi trước.",
+      "B": "Đồ được nhận sẽ bày bán sáu tuần.",
+      "D": "Đồ còn lại sau hạn nhận lại được chuyển cho tổ chức từ thiện."
+    },
+    "memo": ""
+  },
+  "154": {
+    "cue": {
+      "en": "Files with a shortfall pass to the quarterly review panel, which decides how incomplete renewals are handled.",
+      "vi": "Hồ sơ thiếu tín chỉ được chuyển cho hội đồng xét duyệt hằng quý, nơi quyết định cách xử lý hồ sơ gia hạn chưa đủ điều kiện."
+    },
+    "why": "Khi hồ sơ thiếu tín chỉ được chuyển đi, hội đồng mới là bên quyết định. Osgood muốn xác minh lớp học và xử lý phần thiếu khi hồ sơ vẫn thuộc quyền mình.",
+    "sentenceVi": "Osgood có ý gì khi nói muốn tự xử lý khi hồ sơ còn trên bàn mình?",
+    "optVi": {
+      "A": "Muốn dọn bớt hồ sơ trên bàn",
+      "B": "Mong hội đồng miễn tín chỉ",
+      "C": "Muốn Kovach nộp lại phí hằng năm",
+      "D": "Hy vọng xử lý phần thiếu mà chưa cần hội đồng"
+    },
+    "trap": {
+      "A": "Chiếc bàn chỉ biểu thị hồ sơ vẫn do Osgood xử lý.",
+      "B": "Ông muốn bổ sung bằng chứng về tín chỉ, chưa xin miễn.",
+      "C": "Khoản thiếu là tín chỉ, không phải phí."
+    },
+    "memo": ""
+  },
+  "155": {
+    "cue": {
+      "en": "Please send the course provider's written confirmation … to the records office by March 31.",
+      "vi": "Hãy gửi xác nhận của đơn vị tổ chức buổi nghiệp vụ kế toán cho văn phòng hồ sơ chậm nhất ngày 31/3."
+    },
+    "why": "Written confirmation từ đơn vị tổ chức chứng minh Kovach đã học buổi nghiệp vụ kế toán được tính hai tín chỉ. Đây là bằng chứng mà văn phòng hồ sơ cần.",
+    "sentenceVi": "Kovach được yêu cầu làm gì?",
+    "optVi": {
+      "A": "Tự thêm tín chỉ vào hồ sơ",
+      "B": "Nộp đơn gia hạn hằng năm",
+      "C": "Liên hệ trực tiếp hội đồng xét duyệt hằng quý",
+      "D": "Nộp bằng chứng đã tham dự một buổi đào tạo bổ sung"
+    },
+    "trap": {
+      "A": "Văn phòng cập nhật hồ sơ sau khi nhận chứng nhận.",
+      "B": "Vấn đề nằm ở hồ sơ hiện có; không yêu cầu nộp lại đơn.",
+      "C": "Địa chỉ nhận là văn phòng hồ sơ, chưa phải hội đồng."
+    },
+    "memo": ""
+  },
+  "156": {
+    "cue": {
+      "en": "The meeting was called to settle two proposals about the park entrance left undecided at the previous meeting.",
+      "vi": "Cuộc họp được triệu tập để chốt hai đề xuất về lối vào còn bỏ ngỏ từ cuộc trước."
+    },
+    "why": "Settle two proposals là xử lý hai đề xuất còn bỏ ngỏ. Biên bản ghi kết quả về biển chỉ dẫn và bước cần làm trước khi quyết định chỗ đỗ.",
+    "sentenceVi": "Mục đích chính của biên bản là gì?",
+    "optVi": {
+      "A": "Xin quản lý duyệt biển mới",
+      "B": "Giải thích riêng vì sao chưa kẻ ô giao hàng",
+      "C": "Ghi cách xử lý hai đề xuất về lối vào",
+      "D": "Quảng bá việc giảm giao nhầm"
+    },
+    "trap": {
+      "A": "Quản lý đã đồng ý vị trí biển trước cuộc họp.",
+      "B": "Chỗ đỗ chỉ là một trong hai đề xuất được ghi.",
+      "D": "Giảm giao nhầm là lợi ích dự kiến, không phải mục đích của biên bản."
+    },
+    "memo": ""
+  },
+  "157": {
+    "cue": {
+      "en": "the case for the change could not be settled without figures on how often those spaces are used.",
+      "vi": "Chưa thể kết luận cơ sở cho đề xuất thay đổi nếu thiếu số liệu về tần suất dùng các chỗ đó."
+    },
+    "why": "Case for the change là luận cứ ủng hộ việc đổi mục đích chỗ đỗ. Biên bản cần số liệu để biết lập luận đó có đứng vững hay không.",
+    "sentenceVi": "Từ case trong mục 2 gần nghĩa nhất với từ nào?",
+    "optVi": {
+      "A": "Hộp đựng",
+      "B": "Lập luận",
+      "C": "Trường hợp",
+      "D": "Cuộc điều tra"
+    },
+    "trap": {
+      "A": "Không nói đến vật chứa nào.",
+      "C": "For the change ở đây gắn với lý lẽ ủng hộ một đề xuất, không nêu tình huống riêng.",
+      "D": "Việc đếm cung cấp dữ liệu để xét đề xuất, không biến case thành cuộc điều tra."
+    },
+    "memo": ""
+  },
+  "158": {
+    "cue": {
+      "en": "Next meeting: April 8, Unit 4 meeting room. Before that date the committee secretary is to obtain written confirmations of cost sharing from the tenant firms.",
+      "vi": "Cuộc họp tới ngày 8/4. Trước hôm đó, thư ký phải lấy văn bản xác nhận chia chi phí từ các doanh nghiệp thuê."
+    },
+    "why": "Before that date trỏ tới ngày họp 8/4. Việc lấy xác nhận chia chi phí bằng văn bản phải hoàn tất trước mốc này.",
+    "sentenceVi": "Việc gì cần làm trước cuộc họp tới?",
+    "optVi": {
+      "A": "Đếm lượt sử dụng các chỗ đỗ dành cho khách",
+      "B": "Thu xác nhận chia sẻ chi phí bằng văn bản",
+      "C": "Xác nhận quản lý đã đồng ý vị trí đặt biển",
+      "D": "Báo cáo số liệu đỗ xe"
+    },
+    "trap": {
+      "A": "Việc đếm diễn ra trong hai tuần của tháng 5.",
+      "C": "Sự đồng ý của quản lý đã có trước cuộc họp 4/3.",
+      "D": "Báo cáo số liệu vào tháng 6."
+    },
+    "memo": ""
+  },
+  "159": {
+    "cue": {
+      "en": "Three entries in the listing given to members last week were printed with incorrect details. The affected lines are no longer valid.",
+      "vi": "Ba mục trong danh sách phát tuần trước bị in sai. Những dòng đó không còn hiệu lực."
+    },
+    "why": "Thông báo hủy hiệu lực ba dòng in sai và cung cấp cách lấy danh sách đã sửa. Mục tiêu là sửa thông tin hội viên đang dùng.",
+    "sentenceVi": "Thông báo được đưa ra để làm gì?",
+    "optVi": {
+      "A": "Giải thích nguyên nhân in sai",
+      "B": "Thu hút thêm hội viên",
+      "C": "Thu phí buổi sinh hoạt",
+      "D": "Sửa lỗi trong tài liệu đã phát"
+    },
+    "trap": {
+      "A": "Chỉ nêu có lỗi, không phân tích nguyên nhân in sai.",
+      "B": "Người đọc đã là hội viên và đã nhận danh sách.",
+      "C": "Các khoản phí là nội dung của lịch, không phải yêu cầu chính của thông báo."
+    },
+    "memo": ""
+  },
+  "160": {
+    "cue": {
+      "en": "Members holding a printed listing should exchange it for an amended sheet at the club desk in the staff lounge",
+      "vi": "Hội viên có bản in nên đổi lấy tờ đã sửa tại bàn câu lạc bộ trong phòng nghỉ nhân viên."
+    },
+    "why": "Exchange it for an amended sheet là mang bản in cũ đổi lấy tờ đã sửa. Địa điểm giao nhận là bàn câu lạc bộ trong phòng nghỉ nhân viên.",
+    "sentenceVi": "Người nhận danh sách tuần trước nên làm gì?",
+    "optVi": {
+      "A": "Gửi các chỉnh sửa bổ sung cho ban phụ trách",
+      "B": "Gọi số máy lẻ trong thông báo",
+      "C": "Chờ bản mới gửi qua bưu điện",
+      "D": "Đến quầy lấy tờ mới"
+    },
+    "trap": {
+      "A": "Không giao người nhận nhiệm vụ rà và gửi thêm lỗi.",
+      "B": "Giờ và nơi đổi tờ đã được nêu rõ, không yêu cầu gọi trước.",
+      "C": "Thông báo yêu cầu đến đổi trực tiếp."
+    },
+    "memo": ""
+  },
+  "161": {
+    "cue": {
+      "en": "The Pennington 500 grinders are assembled at our own workshop on Wrenfield Road",
+      "vi": "Máy mài Pennington 500 được lắp tại xưởng của chúng tôi trên đường Wrenfield."
+    },
+    "why": "Assembled at our own workshop cho thấy Draycott tự lắp ráp ít nhất một dòng máy họ bán. Thông tin chỉ áp dụng cho Pennington 500.",
+    "sentenceVi": "Công ty Draycott Trade Supply có đặc điểm nào?",
+    "optVi": {
+      "A": "Tự làm một số sản phẩm mình cung cấp",
+      "B": "Sản xuất động cơ cho các hãng khác",
+      "C": "Đóng xưởng trên đường Wrenfield vào tháng 12",
+      "D": "Sản xuất mọi mặt hàng trong danh mục"
+    },
+    "trap": {
+      "B": "Động cơ Larchmont đến từ nhà sản xuất khác.",
+      "C": "Mốc đóng đơn áp dụng cho Larchmont, không phải xưởng Wrenfield.",
+      "D": "Tài liệu không nói rằng xưởng làm mọi mặt hàng."
+    },
+    "memo": ""
+  },
+  "162": {
+    "cue": {
+      "en": "Every Pennington 500 grinder arrives with a second set of grinding wheels at no charge, and its guarantee runs for three years rather than one.",
+      "vi": "Mỗi máy Pennington 500 kèm bộ đá mài thứ hai miễn phí và được bảo hành ba năm thay vì một năm."
+    },
+    "why": "Bài nêu bộ đá mài tặng kèm, bảo hành ba năm và vỏ động cơ chống bụi. Không có số liệu hay so sánh nào về trọng lượng.",
+    "sentenceVi": "Tính năng nào của Pennington 500 không được nêu?",
+    "optVi": {
+      "A": "Bảo hành lâu hơn",
+      "B": "Vỏ động cơ chống bụi",
+      "C": "Tổng trọng lượng giảm",
+      "D": "Có bộ đá mài dự phòng"
+    },
+    "trap": {
+      "A": "Bài so ba năm với một năm.",
+      "B": "Vỏ động cơ có lớp kín ngăn bụi.",
+      "D": "Máy đi kèm bộ thứ hai miễn phí."
+    },
+    "memo": ""
+  },
+  "163": {
+    "cue": {
+      "en": "The withdrawal follows the decision of the firm that produces the motor unit installed in the Larchmont 300 to stop making it",
+      "vi": "Dòng máy bị rút sau khi hãng sản xuất cụm động cơ lắp trong Larchmont 300 quyết định ngừng làm cụm đó."
+    },
+    "why": "Nhà sản xuất dừng làm cụm động cơ của Larchmont 300. Không có động cơ cùng công suất vừa khung, nên dòng máy phải dừng theo.",
+    "sentenceVi": "Vì sao dòng Larchmont 300 ngừng bán?",
+    "optVi": {
+      "A": "Doanh số năm nay thấp",
+      "B": "Đã dùng hết linh kiện thay thế",
+      "C": "Không còn vừa bàn máy tiêu chuẩn",
+      "D": "Động cơ sẽ không còn được sản xuất"
+    },
+    "trap": {
+      "A": "Không có dữ liệu doanh số làm căn cứ.",
+      "B": "Vấn đề là nguồn động cơ trong tương lai, không phải hết kho linh kiện.",
+      "C": "Chi tiết không vừa liên quan đến động cơ thay thế và khung máy."
+    },
+    "memo": ""
+  },
+  "164": {
+    "cue": {
+      "en": "Final orders for the Larchmont 300 must reach our Trade Sales Department by November 30.",
+      "vi": "Đơn cuối cho Larchmont 300 phải tới bộ phận bán hàng chậm nhất ngày 30/11."
+    },
+    "why": "By that date trong câu cần chèn trỏ đến 30/11, hạn cuối nhận đơn Larchmont 300. Vị trí [4] nối trực tiếp với hạn đặt này.",
+    "sentenceVi": "Câu “Khách đặt hàng trước ngày đó sẽ đủ hàng trên kệ trong suốt giai đoạn chuyển đổi” phù hợp nhất với vị trí nào?",
+    "optVi": {
+      "A": "Vị trí [1]",
+      "B": "Vị trí [2]",
+      "C": "Vị trí [3]",
+      "D": "Vị trí [4]"
+    },
+    "trap": {
+      "A": "Chưa nêu ngày chốt nhận đơn.",
+      "B": "Đoạn này đang nói nguyên nhân ngừng sản xuất.",
+      "C": "Đặt ở đây sẽ tách that date khỏi mốc chốt đơn."
+    },
+    "memo": ""
+  },
+  "165": {
+    "cue": {
+      "en": "Fourteen people fit at the demonstration counter. Twenty-six have put their names down, and I don't want to turn twelve of them away.",
+      "vi": "Quầy trình diễn chứa 14 người. Có 26 người ghi tên và tôi không muốn từ chối 12 người."
+    },
+    "why": "Có 26 người đăng ký nhưng quầy chỉ đủ cho 14 người. Buổi thứ hai tạo thêm chỗ cho 12 người còn lại.",
+    "sentenceVi": "Theo Weaver, vì sao cần tổ chức buổi thứ hai?",
+    "optVi": {
+      "A": "Nhu cầu vượt sức chứa",
+      "B": "Thiếu bộ dụng cụ thực hành",
+      "C": "Lịch của Bishop bị trùng",
+      "D": "Khu vực tổ chức thay đổi"
+    },
+    "trap": {
+      "B": "Số bộ thiếu là hệ quả của việc thêm buổi.",
+      "C": "Bishop được hỏi có thể ở lại, không phải nguyên nhân phải thêm buổi.",
+      "D": "Quầy giữ nguyên, chia thành hai lượt."
+    },
+    "memo": ""
+  },
+  "166": {
+    "cue": {
+      "en": "Thursday's van was loaded and left the warehouse at eleven this morning.",
+      "vi": "Xe giao hàng thứ Năm đã chất hàng và rời kho lúc 11 giờ sáng nay."
+    },
+    "why": "Xe đã rời kho nên không thể chất thêm 12 bộ lên chuyến đó. Chi nhánh khác vẫn nhận đơn chiều nay để giao sáng mai.",
+    "sentenceVi": "Metcalf có ý gì khi nói xe giao thứ Năm đã rời kho lúc 11 giờ sáng?",
+    "optVi": {
+      "A": "Các bộ dụng cụ đã được gửi cho cửa hàng",
+      "B": "Không thể gửi thêm bộ dụng cụ theo chuyến đó",
+      "C": "Chưa nhận được yêu cầu về bộ dụng cụ",
+      "D": "Yêu cầu đến sau giờ chốt đơn trong ngày"
+    },
+    "trap": {
+      "A": "Xe đi không chứng minh trên xe có lô hàng đó.",
+      "C": "Metcalf nói đang xem yêu cầu của Weaver.",
+      "D": "Đơn từ chi nhánh Fairhill vẫn kịp nếu đến trước 3 giờ chiều."
+    },
+    "memo": ""
+  },
+  "167": {
+    "cue": {
+      "en": "I bring my knives and boards in the car, but I carry only fourteen practice sets",
+      "vi": "Tôi chở dao và thớt bằng xe, nhưng chỉ mang theo 14 bộ thực hành."
+    },
+    "why": "Bishop mang dao, thớt và bộ thực hành, rồi nhận phụ trách cả hai lượt. Việc chuẩn bị dụng cụ và đứng lớp cho thấy cô là người hướng dẫn.",
+    "sentenceVi": "Bishop nhiều khả năng là ai?",
+    "optVi": {
+      "A": "Giảng viên được mời phụ trách các buổi",
+      "B": "Nhân viên bán hàng của cửa hàng",
+      "C": "Tài xế của công ty cung ứng",
+      "D": "Khách đăng ký dự vào thứ Bảy"
+    },
+    "trap": {
+      "B": "Weaver mới là người sắp xếp chỗ và lịch cho cửa hàng.",
+      "C": "Người lo chuyến giao hàng là Metcalf.",
+      "D": "Cô phụ trách cả hai buổi thay vì đăng ký một suất tham gia."
+    },
+    "memo": ""
+  },
+  "168": {
+    "cue": {
+      "en": "Claudia, are you free to stay for the second session at 2:30?",
+      "vi": "Claudia, cô có rảnh ở lại cho buổi thứ hai lúc 2 giờ 30 không?"
+    },
+    "why": "Weaver hỏi Claudia Bishop có thể ở lại cho lượt thứ hai lúc 2 giờ 30 hay không. Đó là kiểm tra lịch rảnh của người hướng dẫn.",
+    "sentenceVi": "Weaver hỏi về việc gì?",
+    "optVi": {
+      "A": "Phí Metcalf tính cho chuyến hàng từ chi nhánh",
+      "B": "Bishop có rảnh vào thời điểm muộn hơn trong ngày thứ Bảy không",
+      "C": "Vị trí quầy trình diễn",
+      "D": "Số người đăng ký"
+    },
+    "trap": {
+      "A": "Metcalf chủ động báo phí khi đề xuất chuyến khác.",
+      "C": "Vị trí quầy được Weaver xác nhận giữ nguyên.",
+      "D": "Bishop hỏi số người; Weaver là người trả lời."
+    },
+    "memo": ""
+  },
+  "169": {
+    "cue": {
+      "en": "Calls are diverted to us when your line is already busy … and when nobody is at your desk to pick up.",
+      "vi": "Cuộc gọi được chuyển cho chúng tôi khi đường dây của quý khách bận… và khi không có ai ở bàn để nghe máy."
+    },
+    "why": "Melbury nhận thay khi đường dây bận, ngoài giờ hoặc không ai bắt máy. Chủ tài khoản dùng dịch vụ để nhận lại thông tin từ các cuộc gọi đó.",
+    "sentenceVi": "Doanh nghiệp nhiều khả năng sử dụng Melbury để làm gì?",
+    "optVi": {
+      "A": "Chuyển cuộc gọi đến số do nhà cung cấp liệt kê",
+      "B": "Thuê người tạm thời trực quầy lễ tân",
+      "C": "Nhận lời nhắn từ các cuộc gọi nhân viên không bắt máy được",
+      "D": "Trả lời điện thoại thay cho doanh nghiệp khác"
+    },
+    "trap": {
+      "A": "Số chuyển tiếp do doanh nghiệp cung cấp.",
+      "B": "Nhân viên Melbury làm từ xa; không đến thay người trực quầy.",
+      "D": "Đây là công việc của Melbury, không phải của doanh nghiệp mua dịch vụ."
+    },
+    "memo": ""
+  },
+  "170": {
+    "cue": {
+      "en": "you may replace those instructions at any time in the account area. A new set takes effect from the following business day.",
+      "vi": "Quý khách có thể đổi chỉ dẫn bất cứ lúc nào trong tài khoản. Bản mới có hiệu lực từ ngày làm việc tiếp theo."
+    },
+    "why": "Replace those instructions là cập nhật chỉ dẫn xử lý cuộc gọi. Following business day cho biết bản mới bắt đầu áp dụng vào ngày làm việc kế tiếp.",
+    "sentenceVi": "Có thể suy ra gì về Melbury?",
+    "optVi": {
+      "A": "Nhận số cuộc gọi không giới hạn mà không thu thêm phí",
+      "B": "Có tổng đài viên trực 24 giờ mỗi ngày",
+      "C": "Tiếp tục dùng chỉ dẫn cũ của khách trong phần còn lại của ngày",
+      "D": "Tự soạn lời chào khi nghe máy"
+    },
+    "trap": {
+      "A": "Quá 200 cuộc bị tính thêm 0,60 mỗi cuộc.",
+      "B": "Nhận cuộc ngoài giờ của khách không công bố thời gian trực liên tục 24 giờ.",
+      "D": "Khách tự cung cấp lời chào của doanh nghiệp."
+    },
+    "memo": ""
+  },
+  "171": {
+    "cue": {
+      "en": "a record of each message is also kept in the account area, where it stays viewable for 60 days.",
+      "vi": "Bản ghi của mỗi lời nhắn cũng được lưu trong tài khoản và có thể xem trong 60 ngày."
+    },
+    "why": "Dịch vụ có thể chuyển cuộc và ghi lại lời nhắn, kể cả lời nhắn đề nghị hẹn. Bài không nói tổng đài có quyền đặt lịch trực tiếp.",
+    "sentenceVi": "Dịch vụ nào không được nêu là cung cấp cho chủ tài khoản?",
+    "optVi": {
+      "A": "Chuyển cuộc gọi đến số được khách cung cấp",
+      "B": "Trả lời bằng tên doanh nghiệp của khách",
+      "C": "Lưu lời nhắn để khách xem lại",
+      "D": "Nhập cuộc hẹn vào lịch riêng của khách"
+    },
+    "trap": {
+      "A": "Cuộc gọi giao hàng có thể được chuyển đến số đã đăng ký.",
+      "B": "Tổng đài xưng tên của doanh nghiệp khi nghe máy.",
+      "C": "Bản ghi lời nhắn xem được trong tài khoản trong 60 ngày."
+    },
+    "memo": ""
+  },
+  "172": {
+    "cue": {
+      "en": "please clear loose packing material and old labels from it.",
+      "vi": "Hãy dọn vật liệu đóng gói rời và gỡ nhãn cũ khỏi thùng."
+    },
+    "why": "Tân ngữ là vật liệu đóng gói rời và nhãn cũ. Mẫu clear X from Y chỉ việc lấy các vật đó ra khỏi thùng.",
+    "sentenceVi": "Từ clear trong thông báo gần nghĩa nhất với từ nào?",
+    "optVi": {
+      "A": "Giải quyết, thanh toán",
+      "B": "Phê duyệt",
+      "C": "Dọn bỏ",
+      "D": "Đếm"
+    },
+    "trap": {
+      "A": "Tân ngữ không phải hóa đơn hay tranh chấp cần xử lý.",
+      "B": "Không có quyết định hay hồ sơ chờ phê duyệt.",
+      "D": "Đếm là việc của nhân viên kho sau khi nhận thùng."
+    },
+    "memo": ""
+  },
+  "173": {
+    "cue": {
+      "en": "Credit is added to the statement issued in the month after the warehouse count has been confirmed.",
+      "vi": "Khoản ghi có được cộng vào sao kê phát hành vào tháng sau khi số đếm tại kho được xác nhận."
+    },
+    "why": "Confirmed count là mốc xác nhận số kho đếm. Tiền được ghi có trong sao kê tháng kế tiếp, nên không thể tính theo ngày mang thùng đến.",
+    "sentenceVi": "Khi nào Ludgate ghi tiền cọc hoàn lại vào tài khoản?",
+    "optVi": {
+      "A": "Ngay khi giao thùng tại kho",
+      "B": "Ngay khi đợt trả đạt số lượng tối thiểu",
+      "C": "Vào tháng sau khi xác nhận số kho đã đếm",
+      "D": "Khi bản đầu của phiếu đến trụ sở"
+    },
+    "trap": {
+      "A": "Bàn giao thùng chưa đủ để ghi có.",
+      "B": "Đủ 25 chỉ là điều kiện nhận hồ sơ.",
+      "D": "Bản gửi văn phòng để xử lý; mốc ghi có vẫn là sao kê tháng sau khi xác nhận."
+    },
+    "memo": ""
+  },
+  "174": {
+    "cue": {
+      "en": "attach the signed delivery receipt from the shipment on which the crates were issued.",
+      "vi": "Đính kèm phiếu giao hàng có chữ ký của chuyến đã cấp các thùng này."
+    },
+    "why": "Signed delivery receipt là phiếu giao hàng có chữ ký của chuyến cấp thùng. Attach cho biết loại giấy này phải đính kèm hồ sơ.",
+    "sentenceVi": "Chủ tài khoản phải đính kèm gì vào phiếu đã điền?",
+    "optVi": {
+      "A": "Danh sách thùng hư khi vận chuyển",
+      "B": "Phiếu giao có chữ ký của chuyến cấp thùng",
+      "C": "Số tham chiếu phiếu đếm của kho",
+      "D": "Mã lớp lót cho tất cả loại thùng"
+    },
+    "trap": {
+      "A": "Ghi chú hư hỏng là mục có thể thêm.",
+      "C": "Kho lập phiếu đếm khi nhận, khách không đính kèm nó lúc nộp.",
+      "D": "Mã lớp lót chỉ điền cho thùng cách nhiệt."
+    },
+    "memo": ""
+  },
+  "175": {
+    "cue": {
+      "en": "the top copy of the form is forwarded to the head office to have the credit recorded, while the duplicate remains at the warehouse.",
+      "vi": "Bản đầu của phiếu được gửi về trụ sở để ghi khoản có, còn bản sao lưu ở kho."
+    },
+    "why": "Chứng từ được chuyển cho trụ sở để ghi có, còn khách chỉ trả thùng tại kho Hetherton. Hai việc được giao cho hai địa điểm.",
+    "sentenceVi": "Có thể suy ra gì về Ludgate?",
+    "optVi": {
+      "A": "Nhận thùng và ghi có ở hai nơi khác nhau",
+      "B": "Hoàn tiền cọc theo số thùng khách khai",
+      "C": "Nhận thùng ở mọi quầy chi nhánh",
+      "D": "Yêu cầu mỗi tài khoản trả 25 thùng mỗi tháng"
+    },
+    "trap": {
+      "B": "Nếu hai số khác nhau, dùng số do kho đếm.",
+      "C": "Quầy bán hàng chi nhánh không nhận thùng trả.",
+      "D": "Có thể gộp đợt nhỏ cho đủ 25, không bắt buộc đủ 25 mỗi tháng."
+    },
+    "memo": ""
+  },
+  "176": {
+    "cue": {
+      "en": "This notice explains how documents received between April 1 and September 30 are assigned a service level and charged.",
+      "vi": "Thông báo giải thích cách xếp cấp và tính phí tài liệu nhận từ ngày 1/4 đến ngày 30/9."
+    },
+    "why": "Assigned a service level and charged nêu hai việc chính: xếp loại tài liệu và tính giá theo cấp. Thông báo hướng dẫn quy trình cho các đơn nhận trong khoảng thời gian nhất định.",
+    "sentenceVi": "Tài liệu của Eastcote được ban hành để làm gì?",
+    "optVi": {
+      "A": "Giải thích cách xếp cấp và tính phí từng đơn",
+      "B": "Kê số tiền phải trả cho một đơn đã xong",
+      "C": "Thông báo rút ngắn thời hạn giao",
+      "D": "Liệt kê các ngôn ngữ có thể xử lý"
+    },
+    "trap": {
+      "B": "Không có số trang và tiền nợ của một đơn cụ thể.",
+      "C": "Không có thời hạn cũ để chứng minh dịch vụ nhanh hơn.",
+      "D": "Bài chỉ nhắc danh sách ngôn ngữ, không đưa danh sách."
+    },
+    "memo": ""
+  },
+  "177": {
+    "cue": {
+      "en": "Material outside the four levels, such as a document in a language not shown on our language list, is accepted only if written notice reaches us",
+      "vi": "Tài liệu ngoài bốn cấp, chẳng hạn tài liệu bằng ngôn ngữ không có trong danh sách, chỉ được nhận nếu chúng tôi nhận thông báo bằng văn bản."
+    },
+    "why": "Outside the four levels là phạm vi áp dụng của yêu cầu báo trước. Tài liệu bằng ngôn ngữ chưa có trong danh sách là một ví dụ được nêu.",
+    "sentenceVi": "Khi nào phải báo trước cho Eastcote bằng văn bản?",
+    "optVi": {
+      "A": "Tài liệu gửi tới thiếu đơn đặt dịch vụ",
+      "B": "Cấp dịch vụ được xếp khác cấp đã yêu cầu",
+      "C": "Ngôn ngữ nằm trong danh sách",
+      "D": "Sắp gửi tài liệu ngoài phạm vi các cấp dịch vụ"
+    },
+    "trap": {
+      "A": "Vẫn phải nộp đơn đầy đủ; báo trước không thay thế đơn.",
+      "B": "Đổi cấp theo nội dung là quyết định của biên tập sau khi đọc.",
+      "C": "Quy định nêu ngôn ngữ không có trong danh sách."
+    },
+    "memo": ""
+  },
+  "178": {
+    "cue": {
+      "en": "Level SR-3 therefore applies to the whole manual.",
+      "vi": "Vì vậy cấp SR-3 áp dụng cho toàn bộ sổ tay."
+    },
+    "why": "Email xếp toàn bộ sổ tay vào SR-3. Hàng tương ứng trong bảng quyền lợi ghi bound printed copy, tức bản in đóng quyển gửi cùng tệp.",
+    "sentenceVi": "Meadowbank sẽ nhận gì kèm bản dịch sổ tay?",
+    "optVi": {
+      "A": "Bản dàn trang giống tệp đã gửi",
+      "B": "Bản in đóng quyển của bản dịch",
+      "C": "Cam kết có chữ ký về độ chính xác",
+      "D": "Dịch vụ chuyển phát miễn phí"
+    },
+    "trap": {
+      "A": "Giữ nguyên bố cục theo bản gửi là quyền lợi SR-2.",
+      "C": "Bản xác nhận có chữ ký thuộc SR-4.",
+      "D": "Chuyển phát nhanh chỉ thu xếp khi có yêu cầu và tính riêng."
+    },
+    "memo": ""
+  },
+  "179": {
+    "cue": {
+      "en": "Your order form requested level SR-2. … Level SR-3 therefore applies to the whole manual.",
+      "vi": "Đơn của quý công ty yêu cầu cấp SR-2. … Vì vậy cấp SR-3 áp dụng cho toàn bộ sổ tay."
+    },
+    "why": "Email nói cả cuốn dùng SR-3 dù đơn ban đầu xin SR-2. Bảng ghi SR-3 tính 26 đô la mỗi trang, cao hơn mức 19 đô la của SR-2.",
+    "sentenceVi": "Có thể suy ra gì về sổ tay Kirkwood gửi?",
+    "optVi": {
+      "A": "Đổi cấp dịch vụ theo yêu cầu của khách",
+      "B": "Tính phí mỗi trang cao hơn cấp đã yêu cầu",
+      "C": "Phải báo trước bằng văn bản",
+      "D": "Tính giá theo cấp ghi trên đơn cũ"
+    },
+    "trap": {
+      "A": "Yêu cầu ban đầu không quyết định cấp cuối cùng.",
+      "C": "Không có căn cứ xem tài liệu dùng ngôn ngữ ngoài danh sách.",
+      "D": "Bảng phí áp dụng theo cấp được xếp, không theo cấp trên đơn cũ."
+    },
+    "memo": ""
+  },
+  "180": {
+    "cue": {
+      "en": "for translation into three languages for your distributors abroad",
+      "vi": "để dịch sang ba ngôn ngữ cho các nhà phân phối của quý công ty ở nước ngoài."
+    },
+    "why": "Distributors abroad chỉ xác nhận có nhà phân phối ở nước ngoài. Thông tin đó không chứng minh Meadowbank sở hữu hoặc vận hành văn phòng ở đó.",
+    "sentenceVi": "Thông tin nào không được nêu về Meadowbank Textiles?",
+    "optVi": {
+      "A": "Có văn phòng ở nước khác",
+      "B": "Từng đặt dịch vụ của Eastcote",
+      "C": "Được yêu cầu sửa đơn đặt dịch vụ",
+      "D": "Gửi tài liệu có điều khoản dành cho đại lý"
+    },
+    "trap": {
+      "B": "Email nhắc các danh mục đã làm từ đơn đầu mùa xuân năm ngoái.",
+      "C": "Email yêu cầu gửi lại đơn đã đổi sang SR-3.",
+      "D": "Điều khoản bảo hành và nghĩa vụ đại lý nằm ở phần cuối."
+    },
+    "memo": ""
+  },
+  "181": {
+    "cue": {
+      "en": "For staff not based at one fixed office.",
+      "vi": "Dành cho nhân viên không làm việc tại một văn phòng cố định."
+    },
+    "why": "Not based at one fixed office xác định đối tượng là người không làm tại một văn phòng cố định. Bàn làm việc, buồng yên tĩnh và chỗ cất đồ phục vụ nhóm này.",
+    "sentenceVi": "Theo tờ thông tin, các điểm làm việc có mục đích chính là gì?",
+    "optVi": {
+      "A": "Cung cấp chỗ làm cho nhân viên không có văn phòng cố định",
+      "B": "Đào tạo người mới làm quản lý",
+      "C": "Họp với nhân viên công ty khác",
+      "D": "Cho nhân viên đỗ xe qua đêm"
+    },
+    "trap": {
+      "B": "Không có nội dung đào tạo quản lý.",
+      "C": "Phòng họp chỉ là tiện ích có thể đặt trước.",
+      "D": "Chỗ đỗ xe là tiện ích phụ, không xác định đối tượng sử dụng."
+    },
+    "memo": ""
+  },
+  "182": {
+    "cue": {
+      "en": "It is open to Merrivale staff for short visits only and cannot be recorded as a home base.",
+      "vi": "Nhân viên Merrivale chỉ được ghé ngắn ngày, không thể đăng ký đây là nơi làm việc chính."
+    },
+    "why": "Thư cho biết cô đang dùng Yarnton. Ghi chú về điểm đó giới hạn short visits only, nên nó không thể được đăng ký là nơi làm việc chính.",
+    "sentenceVi": "Điểm Okonkwo làm việc sau khi chuyển nhà có đặc điểm gì?",
+    "optVi": {
+      "A": "Có thể xin thêm tủ",
+      "B": "Phải có quản lý duyệt mới giữ được bàn",
+      "C": "Chỉ được sử dụng trong thời gian ngắn",
+      "D": "Mở cửa đủ bảy ngày mỗi tuần"
+    },
+    "trap": {
+      "A": "Có thể xin thêm tủ tại Halstead, không phải Yarnton.",
+      "B": "Lượt ghé ngắn cần điều phối viên xác nhận, không cần quản lý duyệt.",
+      "D": "Yarnton mở đến thứ Bảy; không nêu mở Chủ nhật."
+    },
+    "memo": ""
+  },
+  "183": {
+    "cue": {
+      "en": "I am writing to have that entry changed and to release the storage cabinet held in my name there.",
+      "vi": "Tôi viết thư để yêu cầu đổi mục đó và trả lại tủ lưu trữ đang đứng tên tôi tại đó."
+    },
+    "why": "That entry trỏ tới hồ sơ vẫn ghi Dorwich. Cô muốn đổi nơi làm việc chính và trả lại tủ đứng tên mình ở cơ sở cũ.",
+    "sentenceVi": "Vì sao Okonkwo gửi email?",
+    "optVi": {
+      "A": "Xin ở lâu dài tại điểm gần nhà hơn",
+      "B": "Giữ phòng cho buổi kiểm toán sắp tới",
+      "C": "Báo thay đổi địa chỉ nhân viên",
+      "D": "Xin đổi bố trí nơi làm việc"
+    },
+    "trap": {
+      "A": "Cô biết Yarnton không được dùng làm nơi chính lâu dài.",
+      "B": "Lịch gặp kiểm toán viên chỉ là tiêu chí chọn cơ sở, chưa phải yêu cầu đặt phòng.",
+      "C": "Địa chỉ nhà mới đã được cập nhật."
+    },
+    "memo": ""
+  },
+  "184": {
+    "cue": {
+      "en": "From April my work will keep me at a hub from Monday to Thursday. I meet visiting auditors in a bookable room",
+      "vi": "Từ tháng 4, công việc giữ tôi ở một cơ sở từ thứ Hai đến thứ Năm. Tôi gặp kiểm toán viên trong phòng có thể đặt trước."
+    },
+    "why": "Halstead mở suốt thứ Hai đến thứ Năm, có phòng đặt trước ba ngày làm việc và có tủ. Nơi này cũng cho phép đăng ký làm cơ sở chính.",
+    "sentenceVi": "Điểm làm việc nào nhiều khả năng được chọn làm cơ sở chính?",
+    "optVi": {
+      "A": "Dorwich",
+      "B": "Rushmere",
+      "C": "Halstead",
+      "D": "Yarnton"
+    },
+    "trap": {
+      "A": "Dorwich không có phòng đặt cho buổi gặp kiểm toán.",
+      "B": "Rushmere chỉ mở thứ Ba và thứ Tư.",
+      "D": "Yarnton chỉ nhận lượt ghé ngắn, không được ghi làm cơ sở chính."
+    },
+    "memo": ""
+  },
+  "185": {
+    "cue": {
+      "en": "Please make the change effective on 1 April.",
+      "vi": "Vui lòng cho thay đổi này có hiệu lực từ ngày 1/4."
+    },
+    "why": "Effective đi với ngày 1/4 nên chỉ thời điểm thay đổi bắt đầu có hiệu lực. Trong các lựa chọn, valid gần nhất với nghĩa chính thức áp dụng.",
+    "sentenceVi": "Từ effective trong thư gần nghĩa nhất với từ nào?",
+    "optVi": {
+      "A": "Thành công",
+      "B": "Có hiệu lực",
+      "C": "Có hiệu suất cao",
+      "D": "Thuận tiện"
+    },
+    "trap": {
+      "A": "Chưa có kết quả để đánh giá việc đổi cơ sở thành công.",
+      "C": "Không nói đến tốc độ hay nguồn lực sử dụng.",
+      "D": "Câu đặt mốc bắt đầu, không đánh giá mức độ tiện lợi."
+    },
+    "memo": ""
+  },
+  "186": {
+    "cue": {
+      "en": "figures were to be collected for two reporting periods only. The finance committee has now asked that a third period be recorded before any conclusions are drawn.",
+      "vi": "Ban đầu chỉ thu số liệu hai kỳ. Ban tài chính vừa yêu cầu ghi thêm kỳ thứ ba trước khi rút kết luận."
+    },
+    "why": "Kế hoạch ban đầu thu dữ liệu hai kỳ. Việc ban tài chính yêu cầu kỳ thứ ba khiến đợt rà soát kéo dài hơn dự kiến một kỳ.",
+    "sentenceVi": "Email cho biết gì về đợt rà soát việc dùng giấy?",
+    "optVi": {
+      "A": "Đã rút kết luận về thói quen in",
+      "B": "Sẽ kết thúc vào cuối tháng này",
+      "C": "Chỉ áp dụng với phòng chưa đạt mục tiêu",
+      "D": "Kéo dài thêm một kỳ so với dự kiến"
+    },
+    "trap": {
+      "A": "Email nói cần đủ kỳ thứ ba trước khi kết luận.",
+      "B": "Cuối tháng là lịch cũ nêu trong bài báo.",
+      "C": "Mã hành động khác nhau theo phòng, nhưng số liệu vẫn thu cho mọi phòng."
+    },
+    "memo": ""
+  },
+  "187": {
+    "cue": {
+      "en": "each department's change between the first two periods measured against the company-wide target of a fifteen percent reduction per staff member.",
+      "vi": "mức thay đổi của mỗi phòng giữa hai kỳ đầu được đối chiếu với mục tiêu toàn công ty là giảm 15% trên mỗi nhân viên."
+    },
+    "why": "Mã được xếp bằng cách đối chiếu tỷ lệ giảm giấy trên mỗi nhân viên với mục tiêu chung 15%. Cần so hai kỳ của cùng một phòng.",
+    "sentenceVi": "Hành động tiếp theo của mỗi phòng nhiều khả năng được quyết định thế nào?",
+    "optVi": {
+      "A": "So kết quả phòng này với phòng khác",
+      "B": "Đối chiếu mức giảm của từng phòng với một mục tiêu cố định",
+      "C": "Chỉ đếm số tờ gần đây của mỗi phòng",
+      "D": "Hỏi trưởng phòng về thói quen in"
+    },
+    "trap": {
+      "A": "Không xếp hạng phòng này so với phòng khác.",
+      "C": "Số tờ một kỳ không cho thấy thay đổi giữa hai kỳ.",
+      "D": "Thói quen được xem xét để đề xuất cải thiện, không dùng để xếp mã."
+    },
+    "memo": ""
+  },
+  "188": {
+    "cue": {
+      "en": "Doreen Vasquez, who directs the company's research work … Research 620 600 -3% Code 1",
+      "vi": "Doreen Vasquez, người phụ trách công tác nghiên cứu của công ty … Nghiên cứu: 620, 600, giảm 3%, Mã 1."
+    },
+    "why": "Bài báo xác định Vasquez phụ trách Nghiên cứu. Hàng Nghiên cứu giảm 3%, thấp hơn các mức 6%, 12% và 18% của ba phòng còn lại.",
+    "sentenceVi": "Có thể suy ra gì về Vasquez?",
+    "optVi": {
+      "A": "Phòng bà có mức giảm thấp nhất trong bốn phòng",
+      "B": "Phòng bà dùng tổng lượng giấy ít nhất",
+      "C": "Phòng bà gần đạt mục tiêu nhất",
+      "D": "Phòng bà giảm khoảng 12%"
+    },
+    "trap": {
+      "B": "Bảng tính trên đầu người, thiếu nhân sự để suy ra tổng giấy.",
+      "C": "Phòng Quản lý Hồ sơ giảm 12%, gần mục tiêu 15% hơn.",
+      "D": "Mức giảm 12% thuộc Quản lý Hồ sơ."
+    },
+    "memo": ""
+  },
+  "189": {
+    "cue": {
+      "en": "Requests must reach my office by November 7. … The desk printers are gone … Two shared printers arrived last week",
+      "vi": "Yêu cầu phải đến văn phòng tôi chậm nhất 7/11. … Máy in để bàn đã được bỏ đi. Hai máy in dùng chung đến tuần trước."
+    },
+    "why": "Bài báo xác nhận Tiếp thị đã đổi sang máy in dùng chung. Email yêu cầu gửi đề nghị đổi máy chậm nhất 7/11, nên có thể suy phòng đã xin đổi theo hạn.",
+    "sentenceVi": "Điều nào có khả năng đúng về Tolliver?",
+    "optVi": {
+      "A": "Đã gửi tên người dự buổi kéo dài hai giờ",
+      "B": "Đang chờ cố vấn tới",
+      "C": "Sắp bỏ máy in để bàn",
+      "D": "Đã gửi yêu cầu trước hạn"
+    },
+    "trap": {
+      "A": "Tiếp thị mang Mã 3, không có nghĩa vụ cử người của Mã 2.",
+      "B": "Cố vấn chỉ đến phòng mang Mã 1.",
+      "C": "Bài báo nói máy dùng chung đã đến tuần trước."
+    },
+    "memo": ""
+  },
+  "190": {
+    "cue": {
+      "en": "Each department marked Code 2 must instead put forward one staff member for a two-hour session on printer settings",
+      "vi": "Mỗi phòng mang Mã 2 phải cử một nhân viên dự buổi học hai giờ về cài đặt máy in."
+    },
+    "why": "Bảng xếp cả Nhân sự và Quản lý Hồ sơ vào Mã 2. Quy tắc của mã này là cử một nhân viên dự buổi học và gửi tên trước hạn.",
+    "sentenceVi": "Cả phòng Nhân sự và Quản lý Hồ sơ phải làm gì?",
+    "optVi": {
+      "A": "Đón cố vấn",
+      "B": "Đổi máy cá nhân lấy máy dùng chung",
+      "C": "Giữ hồ sơ các kỳ trước",
+      "D": "Gửi tên một nhân viên tham gia"
+    },
+    "trap": {
+      "A": "Cố vấn tới phòng mang Mã 1.",
+      "B": "Đổi máy dùng chung là quyền tự chọn của mọi phòng.",
+      "C": "Chỉ Quản lý Hồ sơ giữ số liệu hai kỳ trước."
+    },
+    "memo": ""
+  },
+  "191": {
+    "cue": {
+      "en": "Passes are sold only to people whose employer's address is within a ten-minute walk of the hotel.",
+      "vi": "Chỉ bán thẻ cho người có nơi làm việc cách khách sạn trong vòng mười phút đi bộ."
+    },
+    "why": "Employer's address dùng địa chỉ nơi làm việc để xét điều kiện mua thẻ. Nơi đó phải cách khách sạn tối đa mười phút đi bộ.",
+    "sentenceVi": "Thẻ sử dụng tiện ích theo tháng dành cho ai?",
+    "optVi": {
+      "A": "Nhân viên làm việc gần khách sạn",
+      "B": "Người sống gần khách sạn",
+      "C": "Khách đang lưu trú",
+      "D": "Nhân viên của khách sạn"
+    },
+    "trap": {
+      "B": "Địa chỉ nhà ở không quyết định quyền mua thẻ.",
+      "C": "Khách lưu trú đã có quyền dùng tiện ích mà không cần thẻ này.",
+      "D": "Nhân viên khách sạn thuộc chương trình riêng."
+    },
+    "memo": ""
+  },
+  "192": {
+    "cue": {
+      "en": "Hand this form to the front desk yourself. Mailed or e-mailed forms are not accepted.",
+      "vi": "Hãy tự mang mẫu đến quầy lễ tân. Chúng tôi không nhận mẫu gửi qua bưu điện hoặc email."
+    },
+    "why": "Yourself yêu cầu người xin tự giao mẫu tại quầy. Email có thể dùng để gửi xác nhận về sau, còn đơn ban đầu cần nộp trực tiếp.",
+    "sentenceVi": "Người xin thẻ phải làm gì với đơn đã điền?",
+    "optVi": {
+      "A": "Tự mang đơn đến quầy",
+      "B": "Gửi bản quét qua email",
+      "C": "Gửi qua bưu điện kèm thư của chủ lao động",
+      "D": "Nhờ chủ lao động nộp"
+    },
+    "trap": {
+      "B": "Thông báo cấm gửi mẫu qua thư điện tử.",
+      "C": "Thông báo cũng cấm nộp qua bưu điện.",
+      "D": "Người nộp phải là người xin thẻ, không nhờ chủ lao động tới thay."
+    },
+    "memo": ""
+  },
+  "193": {
+    "cue": {
+      "en": "At the first visit, show a letter from the employer named in Section A confirming the work address.",
+      "vi": "Lần đầu đến, hãy xuất trình thư của chủ lao động ghi ở mục A để xác nhận địa chỉ làm việc."
+    },
+    "why": "Email nhắc mang giấy có dấu sao ở mục B. Quy định của thẻ All-Hours có dấu sao yêu cầu thư của chủ lao động xác nhận địa chỉ làm việc.",
+    "sentenceVi": "Ibarra được yêu cầu làm gì trước khi nhận thẻ?",
+    "optVi": {
+      "A": "Ký tên mỗi lần đến",
+      "B": "Xin đổi loại thẻ bằng văn bản",
+      "C": "Trả phí tháng tại quầy",
+      "D": "Mang xác nhận bằng văn bản từ nơi làm việc"
+    },
+    "trap": {
+      "A": "Ký khi vào là quy định của thẻ Early có dấu dao găm.",
+      "B": "Email đã xác nhận loại thẻ, không yêu cầu đổi.",
+      "C": "Phí của Ibarra được cộng vào tài khoản doanh nghiệp."
+    },
+    "memo": ""
+  },
+  "194": {
+    "cue": {
+      "en": "the pool is a fair size for a hotel",
+      "vi": "Hồ bơi có kích thước khá ổn đối với một khách sạn."
+    },
+    "why": "Fair bổ nghĩa cho size, nên đánh giá kích thước hồ bơi là khá ổn so với một khách sạn. Decent giữ được sắc thái đánh giá đó.",
+    "sentenceVi": "Từ fair trong bài nhận xét gần nghĩa nhất với từ nào?",
+    "optVi": {
+      "A": "Công bằng",
+      "B": "Vàng óng (màu tóc)",
+      "C": "Nắng đẹp",
+      "D": "Khá ổn"
+    },
+    "trap": {
+      "A": "Nghĩa công bằng không dùng để nhận xét kích thước.",
+      "B": "Nghĩa chỉ màu tóc không liên quan đến hồ bơi.",
+      "C": "Nghĩa chỉ thời tiết không mô tả kích thước."
+    },
+    "memo": ""
+  },
+  "195": {
+    "cue": {
+      "en": "The desk staff sign visitors in, and the holder pays the visitor charge then.",
+      "vi": "Nhân viên quầy làm thủ tục cho khách đi cùng, khi đó người đứng tên thẻ trả phí khách."
+    },
+    "why": "Thẻ của Zanetti chỉ dùng cho một người. Ông dẫn chị hoặc em gái ghé quầy, đúng bước đăng ký khách đi kèm và đóng phí khách.",
+    "sentenceVi": "Điều nào có lẽ đúng về Zanetti?",
+    "optVi": {
+      "A": "Đã nộp đơn qua email",
+      "B": "Phí tháng được cộng vào tài khoản nơi làm việc",
+      "C": "Đã trả phí khách cho chị hoặc em gái",
+      "D": "Đã chọn thẻ chỉ dùng vào buổi trưa"
+    },
+    "trap": {
+      "A": "Mẫu không nhận qua email và bài đánh giá không nêu cách ông nộp.",
+      "B": "Tài khoản Oxley được xác nhận cho Ibarra, không phải Zanetti.",
+      "D": "Ông dùng tiện ích cả trước giờ làm và buổi tối, ngoài khung giờ Midday."
+    },
+    "memo": ""
+  },
+  "196": {
+    "cue": {
+      "en": "a temporary machine is placed on the floor only for a unit whose recorded monthly volume is above the allowance of 20,000 pages.",
+      "vi": "Máy dùng tạm chỉ được đặt trên tầng nếu lượng in tháng đã ghi của một thiết bị vượt ngưỡng 20.000 trang."
+    },
+    "why": "Phiếu đánh dấu có máy thay tạm cho máy ở phòng 2A. Quy định chỉ cấp máy tạm khi lượng in tháng vượt 20.000 trang, nên suy được máy này vượt ngưỡng.",
+    "sentenceVi": "Có thể suy ra gì về máy ở phòng 2A?",
+    "optVi": {
+      "A": "Lượng in hằng tháng vượt 20.000 trang",
+      "B": "Lượng in nằm trong định mức tháng",
+      "C": "Được lập báo cáo lượng in",
+      "D": "Sắp được thay bằng mẫu mới hơn"
+    },
+    "trap": {
+      "B": "Dấu có máy tạm đặt thiết bị trên ngưỡng 20.000.",
+      "C": "Báo cáo lượng in thuộc mã A3; máy này mang mã A2.",
+      "D": "Máy tạm chỉ thay trong thời gian bảo dưỡng."
+    },
+    "memo": ""
+  },
+  "197": {
+    "cue": {
+      "en": "the equipment coordinator for each floor must send us a meter reading for every machine on that floor",
+      "vi": "Điều phối viên thiết bị mỗi tầng phải gửi chỉ số bộ đếm của từng máy trên tầng đó."
+    },
+    "why": "Meter reading là số đọc được từ bộ đếm. Measurement gần nghĩa vì chỉ số này là kết quả đo lượng in được gửi cho bên bảo dưỡng.",
+    "sentenceVi": "Từ reading trong email gần nghĩa nhất với từ nào?",
+    "optVi": {
+      "A": "Số đo",
+      "B": "Cách diễn giải",
+      "C": "Cuộc kiểm tra",
+      "D": "Số ước tính"
+    },
+    "trap": {
+      "B": "Không có văn bản hoặc ý kiến nào cần diễn giải.",
+      "C": "Việc kiểm tra máy là bước khác, sau khi nhận chỉ số.",
+      "D": "Bộ đếm cho số thực tế, không phải số ước lượng."
+    },
+    "memo": ""
+  },
+  "198": {
+    "cue": {
+      "en": "Included in every visit Safety check of the power connection, interior cleaning, and a test run of ten pages using paper from the machine's own tray",
+      "vi": "Mỗi lượt đều gồm kiểm tra an toàn kết nối điện, vệ sinh bên trong và in thử mười trang bằng giấy từ khay của máy."
+    },
+    "why": "Included in every visit bao gồm kiểm tra nguồn điện, vệ sinh và in thử. Mã A1, A2, A3 chỉ xác định công việc bổ sung sau phần chung.",
+    "sentenceVi": "Phiếu công việc cho biết gì về việc bảo dưỡng các máy trong danh sách?",
+    "optVi": {
+      "A": "Mỗi máy có một mã riêng",
+      "B": "Mọi máy đều qua một nhóm kiểm tra cơ bản",
+      "C": "Mọi máy đều có báo cáo lượng in",
+      "D": "Mọi máy đều có phụ tùng được giao đến"
+    },
+    "trap": {
+      "A": "Máy EQ-232 và EQ-326 cùng mang mã A1.",
+      "C": "Báo cáo lượng in chỉ có ở mã A3.",
+      "D": "Chỉ A2 cần linh kiện thay thế được giao tới."
+    },
+    "memo": ""
+  },
+  "199": {
+    "cue": {
+      "en": "He says the machine in Room 3B is not on his listing, and there are three on this floor.",
+      "vi": "Anh ấy nói máy trong phòng 3B không có trên danh sách của anh, trong khi tầng này có ba máy."
+    },
+    "why": "Thợ thấy máy phòng 3B không có trên phiếu, trong khi Carol đã gửi chỉ số cả ba máy của tầng. Bên bảo dưỡng sau đó xác nhận bỏ sót khi in.",
+    "sentenceVi": "Nwosu nêu vấn đề gì?",
+    "optVi": {
+      "A": "Không thể vào một phòng",
+      "B": "Kỹ thuật viên bỏ qua tầng hai",
+      "C": "Một máy bị sót khỏi phiếu bảo dưỡng",
+      "D": "Khung giờ bảo dưỡng đã kết thúc"
+    },
+    "trap": {
+      "A": "Phòng 3B chỉ bận từ 1 giờ chiều, vẫn có thời gian vào trước đó.",
+      "B": "Thợ đã xong tầng hai.",
+      "D": "Cuộc trao đổi diễn ra trước giờ kết thúc bảo dưỡng 3 giờ 30 chiều."
+    },
+    "memo": ""
+  },
+  "200": {
+    "cue": {
+      "en": "I sent readings for all three machines on this floor last month, as I do every year.",
+      "vi": "Tháng trước tôi gửi chỉ số của cả ba máy trên tầng này, như mọi năm."
+    },
+    "why": "Thư giao điều phối viên từng tầng gửi chỉ số máy. Carol nói cô gửi số cả ba máy trên tầng mỗi năm, nên công việc của cô khớp vai trò này.",
+    "sentenceVi": "Nwosu nhiều khả năng giữ vai trò gì?",
+    "optVi": {
+      "A": "Điều phối viên thiết bị ở Danforth",
+      "B": "Kỹ thuật viên của Winslow",
+      "C": "Quản lý văn phòng ở Danforth",
+      "D": "Người giao phụ tùng của Winslow"
+    },
+    "trap": {
+      "B": "Carol đang nói chuyện với kỹ thuật viên, không phải tự nhận là kỹ thuật viên.",
+      "C": "Thư đầu nêu Lorraine Quintero là quản lý văn phòng.",
+      "D": "Carol gửi số và đề nghị thêm máy lên phiếu, không giao linh kiện."
+    },
+    "memo": ""
+  }
+}
