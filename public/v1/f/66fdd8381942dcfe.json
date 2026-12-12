@@ -1,0 +1,1856 @@
+{
+  "id": "enmi-p2-04",
+  "part": 2,
+  "items": [
+    {
+      "id": "enmi-p2-04-01",
+      "type": "yesno",
+      "level": 1,
+      "q": {
+        "en": "Have the new desk calendars arrived?",
+        "vi": "Lịch để bàn mới đã được giao đến chưa?",
+        "voice": "us",
+        "g": "m"
+      },
+      "options": [
+        {
+          "en": "Yes, a box came this morning.",
+          "vi": "Rồi, sáng nay có một thùng được giao tới.",
+          "voice": "uk",
+          "g": "f"
+        },
+        {
+          "en": "The desk faces the courtyard.",
+          "vi": "Bàn quay ra sân trong.",
+          "voice": "uk",
+          "g": "f"
+        },
+        {
+          "en": "I added the meeting to my calendar.",
+          "vi": "Tôi đã thêm cuộc họp vào lịch.",
+          "voice": "uk",
+          "g": "f"
+        }
+      ],
+      "answer": "A",
+      "why": "Một thùng được giao sáng nay xác nhận lịch đã tới.",
+      "trap": {
+        "B": "Hướng bàn không liên quan đơn lịch.",
+        "C": "Lịch cá nhân không cho biết đơn giao hàng."
+      }
+    },
+    {
+      "id": "enmi-p2-04-02",
+      "type": "where_when",
+      "level": 1,
+      "q": {
+        "en": "Where should I hang my wet coat?",
+        "vi": "Tôi nên treo áo khoác ướt ở đâu?",
+        "voice": "uk",
+        "g": "m"
+      },
+      "options": [
+        {
+          "en": "I bought this coat in October.",
+          "vi": "Tôi mua áo này hồi tháng Mười.",
+          "voice": "au",
+          "g": "f"
+        },
+        {
+          "en": "The forecast calls for more rain.",
+          "vi": "Dự báo trời còn mưa.",
+          "voice": "au",
+          "g": "f"
+        },
+        {
+          "en": "There's a hook beside the radiator.",
+          "vi": "Có móc treo cạnh lò sưởi.",
+          "voice": "au",
+          "g": "f"
+        }
+      ],
+      "answer": "C",
+      "why": "Móc cạnh lò sưởi là chỗ treo áo.",
+      "trap": {
+        "A": "Tháng mua áo không trả lời ở đâu.",
+        "B": "Dự báo mưa không chỉ nơi treo."
+      }
+    },
+    {
+      "id": "enmi-p2-04-03",
+      "type": "how",
+      "level": 1,
+      "q": {
+        "en": "How long does the pottery glaze take to dry?",
+        "vi": "Men gốm mất bao lâu mới khô?",
+        "voice": "au",
+        "g": "m"
+      },
+      "options": [
+        {
+          "en": "The glaze is a deep blue.",
+          "vi": "Men có màu xanh đậm.",
+          "voice": "ca",
+          "g": "f"
+        },
+        {
+          "en": "Usually a couple of hours.",
+          "vi": "Thường mất khoảng hai tiếng.",
+          "voice": "ca",
+          "g": "f"
+        },
+        {
+          "en": "The dry clay is in a sealed bag.",
+          "vi": "Đất sét khô nằm trong túi kín.",
+          "voice": "ca",
+          "g": "f"
+        }
+      ],
+      "answer": "B",
+      "why": "Khoảng hai tiếng là thời gian men khô.",
+      "trap": {
+        "A": "Màu men không nêu thời gian.",
+        "C": "Chỗ cất đất sét không nói về men."
+      }
+    },
+    {
+      "id": "enmi-p2-04-04",
+      "type": "who",
+      "level": 1,
+      "q": {
+        "en": "Who booked the practice court for Thursday?",
+        "vi": "Ai đặt sân tập cho thứ Năm?",
+        "voice": "ca",
+        "g": "m"
+      },
+      "options": [
+        {
+          "en": "Daniel from the tennis club.",
+          "vi": "Daniel của câu lạc bộ quần vợt.",
+          "voice": "us",
+          "g": "f"
+        },
+        {
+          "en": "A book of practice exercises.",
+          "vi": "Một cuốn sách bài tập thực hành.",
+          "voice": "us",
+          "g": "f"
+        },
+        {
+          "en": "The court is behind the school.",
+          "vi": "Sân nằm phía sau trường.",
+          "voice": "us",
+          "g": "f"
+        }
+      ],
+      "answer": "A",
+      "why": "Daniel là người đặt sân.",
+      "trap": {
+        "B": "“Book” ở câu đáp là cuốn sách, không phải đặt chỗ.",
+        "C": "Vị trí sân chỉ trả lời ở đâu."
+      }
+    },
+    {
+      "id": "enmi-p2-04-05",
+      "type": "what",
+      "level": 1,
+      "q": {
+        "en": "What do the conference folders contain?",
+        "vi": "Bìa tài liệu hội nghị có những gì?",
+        "voice": "us",
+        "g": "f"
+      },
+      "options": [
+        {
+          "en": "We folded the tables after lunch.",
+          "vi": "Chúng tôi gập bàn sau bữa trưa.",
+          "voice": "uk",
+          "g": "m"
+        },
+        {
+          "en": "It's in a conference centre downtown.",
+          "vi": "Sự kiện diễn ra ở trung tâm hội nghị trong thành phố.",
+          "voice": "uk",
+          "g": "m"
+        },
+        {
+          "en": "A programme and two meal tickets.",
+          "vi": "Lịch chương trình và hai phiếu ăn.",
+          "voice": "uk",
+          "g": "m"
+        }
+      ],
+      "answer": "C",
+      "why": "Lịch và phiếu ăn là đồ bên trong bìa.",
+      "trap": {
+        "A": "“Folded” là gập bàn, khác “folders”.",
+        "B": "Địa điểm không cho biết nội dung tài liệu."
+      }
+    },
+    {
+      "id": "enmi-p2-04-06",
+      "type": "request",
+      "level": 1,
+      "q": {
+        "en": "Could you wheel the bin out to the curb?",
+        "vi": "Bạn đẩy thùng rác ra mép đường giúp tôi nhé?",
+        "voice": "uk",
+        "g": "f"
+      },
+      "options": [
+        {
+          "en": "The wheel has a rubber rim.",
+          "vi": "Bánh xe có vành cao su.",
+          "voice": "au",
+          "g": "m"
+        },
+        {
+          "en": "The curtains have a curved edge.",
+          "vi": "Rèm có một đường viền cong.",
+          "voice": "au",
+          "g": "m"
+        },
+        {
+          "en": "Sure, I'll take it out now.",
+          "vi": "Được, tôi sẽ đẩy ra ngay.",
+          "voice": "au",
+          "g": "m"
+        }
+      ],
+      "answer": "C",
+      "why": "Người đáp nhận mang thùng ra ngay.",
+      "trap": {
+        "A": "Cấu tạo bánh xe không đáp lại yêu cầu.",
+        "B": "“Curved” gần âm “curb” nhưng nói viền rèm."
+      }
+    },
+    {
+      "id": "enmi-p2-04-07",
+      "type": "where_when",
+      "level": 1,
+      "q": {
+        "en": "When is the next shuttle to Fairwell Airport?",
+        "vi": "Xe trung chuyển kế tiếp đến sân bay Fairwell chạy khi nào?",
+        "voice": "au",
+        "g": "f"
+      },
+      "options": [
+        {
+          "en": "From the hotel entrance.",
+          "vi": "Từ lối vào khách sạn.",
+          "voice": "ca",
+          "g": "m"
+        },
+        {
+          "en": "At twenty past nine.",
+          "vi": "Lúc chín giờ hai mươi.",
+          "voice": "ca",
+          "g": "m"
+        },
+        {
+          "en": "One suitcase per passenger.",
+          "vi": "Mỗi khách được mang một va li.",
+          "voice": "ca",
+          "g": "m"
+        }
+      ],
+      "answer": "B",
+      "why": "Chín giờ hai mươi là giờ xe chạy.",
+      "trap": {
+        "A": "Lối vào khách sạn là nơi đón xe.",
+        "C": "Hạn mức va li không phải giờ xe."
+      }
+    },
+    {
+      "id": "enmi-p2-04-08",
+      "type": "yesno",
+      "level": 1,
+      "q": {
+        "en": "Is the trial membership valid at both branches?",
+        "vi": "Gói hội viên dùng thử có hiệu lực ở cả hai cơ sở không?",
+        "voice": "ca",
+        "g": "f"
+      },
+      "options": [
+        {
+          "en": "She joined our team in May.",
+          "vi": "Cô ấy vào nhóm chúng tôi hồi tháng Năm.",
+          "voice": "us",
+          "g": "m"
+        },
+        {
+          "en": "Yes, either gym will accept it.",
+          "vi": "Có, cả hai phòng tập đều chấp nhận gói này.",
+          "voice": "us",
+          "g": "m"
+        },
+        {
+          "en": "That tree branch needs trimming.",
+          "vi": "Cành cây đó cần được tỉa.",
+          "voice": "us",
+          "g": "m"
+        }
+      ],
+      "answer": "B",
+      "why": "“Either gym will accept it” xác nhận dùng được tại cả hai.",
+      "trap": {
+        "A": "Ngày vào nhóm không liên quan quyền hội viên.",
+        "C": "“Branch” ở đây là cành cây, không phải chi nhánh."
+      }
+    },
+    {
+      "id": "enmi-p2-04-09",
+      "type": "statement",
+      "level": 1,
+      "q": {
+        "en": "The toner light on the printer just came on.",
+        "vi": "Đèn báo mực trên máy in vừa sáng.",
+        "voice": "us",
+        "g": "m"
+      },
+      "options": [
+        {
+          "en": "Our printer is beside the copier.",
+          "vi": "Máy in bên tôi nằm cạnh máy photocopy.",
+          "voice": "au",
+          "g": "f"
+        },
+        {
+          "en": "There's a spare cartridge in the cabinet.",
+          "vi": "Có hộp mực dự phòng trong tủ.",
+          "voice": "au",
+          "g": "f"
+        },
+        {
+          "en": "I switched the hall lights off.",
+          "vi": "Tôi tắt đèn ở hành lang rồi.",
+          "voice": "au",
+          "g": "f"
+        }
+      ],
+      "answer": "B",
+      "why": "Hộp mực dự phòng là cách xử lý báo mực.",
+      "trap": {
+        "A": "Vị trí máy in không giúp thay mực.",
+        "C": "Đèn hành lang không phải đèn báo trên máy."
+      }
+    },
+    {
+      "id": "enmi-p2-04-10",
+      "type": "why",
+      "level": 1,
+      "q": {
+        "en": "Why is the deli counter closing early today?",
+        "vi": "Vì sao hôm nay quầy đồ ăn sẵn đóng cửa sớm?",
+        "voice": "uk",
+        "g": "m"
+      },
+      "options": [
+        {
+          "en": "The cheese is sold by weight.",
+          "vi": "Phô mai được bán theo cân.",
+          "voice": "ca",
+          "g": "f"
+        },
+        {
+          "en": "The staff have a food safety class.",
+          "vi": "Nhân viên có buổi học về an toàn thực phẩm.",
+          "voice": "ca",
+          "g": "f"
+        },
+        {
+          "en": "I counted the stock at noon.",
+          "vi": "Tôi đếm hàng tồn lúc trưa.",
+          "voice": "ca",
+          "g": "f"
+        }
+      ],
+      "answer": "B",
+      "why": "Buổi học của nhân viên là lý do quầy đóng sớm.",
+      "trap": {
+        "A": "Cách bán phô mai không giải thích giờ đóng cửa.",
+        "C": "“Counted” gợi “counter” nhưng kể việc kiểm hàng."
+      }
+    },
+    {
+      "id": "enmi-p2-04-11",
+      "type": "choice",
+      "level": 1,
+      "q": {
+        "en": "Would you prefer a paper receipt or a digital one?",
+        "vi": "Bạn muốn biên lai giấy hay biên lai điện tử?",
+        "voice": "au",
+        "g": "m"
+      },
+      "options": [
+        {
+          "en": "The printer has a paper tray.",
+          "vi": "Máy in có khay giấy.",
+          "voice": "us",
+          "g": "f"
+        },
+        {
+          "en": "I received the package yesterday.",
+          "vi": "Tôi nhận bưu kiện hôm qua.",
+          "voice": "us",
+          "g": "f"
+        },
+        {
+          "en": "Paper, please. It's for my expense folder.",
+          "vi": "Cho tôi bản giấy. Tôi cần lưu vào hồ sơ chi phí.",
+          "voice": "us",
+          "g": "f"
+        }
+      ],
+      "answer": "C",
+      "why": "Người đáp chọn bản giấy và nêu lý do.",
+      "trap": {
+        "A": "Nhắc khay giấy không phải chọn loại biên lai.",
+        "B": "“Received” gần “receipt” nhưng nói nhận bưu kiện."
+      }
+    },
+    {
+      "id": "enmi-p2-04-12",
+      "type": "yesno",
+      "level": 1,
+      "q": {
+        "en": "Did the crew paint the changing room doors?",
+        "vi": "Đội thi công đã sơn cửa phòng thay đồ chưa?",
+        "voice": "ca",
+        "g": "m"
+      },
+      "options": [
+        {
+          "en": "We changed the date of the match.",
+          "vi": "Chúng tôi đổi ngày thi đấu.",
+          "voice": "uk",
+          "g": "f"
+        },
+        {
+          "en": "I left my coat in the changing room.",
+          "vi": "Tôi để áo khoác trong phòng thay đồ.",
+          "voice": "uk",
+          "g": "f"
+        },
+        {
+          "en": "Yes, the second coat went on yesterday.",
+          "vi": "Rồi, lớp sơn thứ hai được phủ hôm qua.",
+          "voice": "uk",
+          "g": "f"
+        }
+      ],
+      "answer": "C",
+      "why": "Lớp sơn thứ hai đã phủ, xác nhận việc sơn.",
+      "trap": {
+        "A": "“Changed” là đổi lịch, không phải phòng thay đồ.",
+        "B": "“Coat” là áo khoác trong câu đáp."
+      }
+    },
+    {
+      "id": "enmi-p2-04-13",
+      "type": "how",
+      "level": 1,
+      "q": {
+        "en": "How far apart should the floor markers go?",
+        "vi": "Nên dán các vạch trên sàn cách nhau bao xa?",
+        "voice": "us",
+        "g": "f"
+      },
+      "options": [
+        {
+          "en": "Use a blue marker on cardboard.",
+          "vi": "Dùng bút xanh đánh dấu trên bìa cứng nhé.",
+          "voice": "au",
+          "g": "m"
+        },
+        {
+          "en": "One metre between each pair.",
+          "vi": "Mỗi vạch cách vạch kế tiếp một mét.",
+          "voice": "au",
+          "g": "m"
+        },
+        {
+          "en": "On the floor near the ticket machine.",
+          "vi": "Trên sàn gần máy bán vé.",
+          "voice": "au",
+          "g": "m"
+        }
+      ],
+      "answer": "B",
+      "why": "Một mét là khoảng cách cần chừa giữa các vạch.",
+      "trap": {
+        "A": "Bút đánh dấu không phải vạch chỉ chỗ đứng.",
+        "C": "Vị trí trên sàn không nêu khoảng cách."
+      }
+    },
+    {
+      "id": "enmi-p2-04-14",
+      "type": "where_when",
+      "level": 1,
+      "q": {
+        "en": "Where are the spare headsets from the call centre?",
+        "vi": "Tai nghe dự phòng của tổng đài để đâu?",
+        "voice": "uk",
+        "g": "f"
+      },
+      "options": [
+        {
+          "en": "They come with two cables each.",
+          "vi": "Mỗi bộ đi kèm hai dây cáp.",
+          "voice": "ca",
+          "g": "m"
+        },
+        {
+          "en": "In the bottom drawer of Amir's desk.",
+          "vi": "Trong ngăn kéo dưới cùng của bàn Amir.",
+          "voice": "ca",
+          "g": "m"
+        },
+        {
+          "en": "I called the centre about an hour ago.",
+          "vi": "Tôi gọi cho trung tâm khoảng một tiếng trước.",
+          "voice": "ca",
+          "g": "m"
+        }
+      ],
+      "answer": "B",
+      "why": "Ngăn kéo dưới cùng là nơi cất tai nghe.",
+      "trap": {
+        "A": "Số dây cáp không nói tai nghe ở đâu.",
+        "C": "Thời điểm gọi điện không chỉ vị trí."
+      }
+    },
+    {
+      "id": "enmi-p2-04-15",
+      "type": "who",
+      "level": 1,
+      "q": {
+        "en": "Who approved this year's volunteer shirts?",
+        "vi": "Ai đã duyệt áo cho tình nguyện viên năm nay?",
+        "voice": "au",
+        "g": "f"
+      },
+      "options": [
+        {
+          "en": "The event coordinator.",
+          "vi": "Điều phối viên sự kiện.",
+          "voice": "us",
+          "g": "m"
+        },
+        {
+          "en": "They're available in four sizes.",
+          "vi": "Áo có bốn kích cỡ.",
+          "voice": "us",
+          "g": "m"
+        },
+        {
+          "en": "I volunteered at the spring festival.",
+          "vi": "Tôi làm tình nguyện ở lễ hội mùa xuân.",
+          "voice": "us",
+          "g": "m"
+        }
+      ],
+      "answer": "A",
+      "why": "Chức danh điều phối viên xác định người duyệt.",
+      "trap": {
+        "B": "Liệt kê kích cỡ không trả lời ai.",
+        "C": "Kể việc từng làm tình nguyện, không nêu người duyệt."
+      }
+    },
+    {
+      "id": "enmi-p2-04-16",
+      "type": "yesno",
+      "level": 1,
+      "q": {
+        "en": "Have you set a date for the team photograph?",
+        "vi": "Bạn đã chốt ngày chụp ảnh cả nhóm chưa?",
+        "voice": "ca",
+        "g": "f"
+      },
+      "options": [
+        {
+          "en": "I bought a set of photo frames.",
+          "vi": "Tôi mua một bộ khung ảnh.",
+          "voice": "uk",
+          "g": "m"
+        },
+        {
+          "en": "Yes, we're doing it next Wednesday.",
+          "vi": "Rồi, mình chụp vào thứ Tư tới.",
+          "voice": "uk",
+          "g": "m"
+        },
+        {
+          "en": "The dates are next to the dried figs.",
+          "vi": "Quả chà là để cạnh sung khô.",
+          "voice": "uk",
+          "g": "m"
+        }
+      ],
+      "answer": "B",
+      "why": "Thứ Tư tới là ngày chụp đã định.",
+      "trap": {
+        "A": "“Set” chỉ một bộ khung, không phải chọn ngày.",
+        "C": "“Dates” trong câu đáp là quả chà là."
+      }
+    },
+    {
+      "id": "enmi-p2-04-17",
+      "type": "what",
+      "level": 2,
+      "q": {
+        "en": "What did you use to remove the label residue?",
+        "vi": "Bạn dùng gì để làm sạch keo nhãn còn dính?",
+        "voice": "us",
+        "g": "m"
+      },
+      "options": [
+        {
+          "en": "A little oil on a soft cloth did the trick.",
+          "vi": "Chỉ cần chút dầu thấm vào khăn mềm là sạch.",
+          "voice": "ca",
+          "g": "f"
+        },
+        {
+          "en": "I moved the labels to the other drawer.",
+          "vi": "Tôi chuyển nhãn sang ngăn kéo kia.",
+          "voice": "ca",
+          "g": "f"
+        },
+        {
+          "en": "The label includes the ingredients.",
+          "vi": "Nhãn có ghi thành phần.",
+          "voice": "ca",
+          "g": "f"
+        }
+      ],
+      "answer": "A",
+      "why": "Dầu trên khăn mềm là vật dùng để tẩy keo.",
+      "trap": {
+        "B": "Chuyển nhãn đi chỗ khác không nói cách tẩy keo.",
+        "C": "Nội dung nhãn không liên quan phần keo sót."
+      }
+    },
+    {
+      "id": "enmi-p2-04-18",
+      "type": "yesno",
+      "level": 2,
+      "q": {
+        "en": "Have the shop awnings been secured for the storm?",
+        "vi": "Mái hiên cửa hàng đã được cố định để chống bão chưa?",
+        "voice": "uk",
+        "g": "m"
+      },
+      "options": [
+        {
+          "en": "The security guard checks the doors hourly.",
+          "vi": "Bảo vệ kiểm tra cửa mỗi giờ.",
+          "voice": "us",
+          "g": "f"
+        },
+        {
+          "en": "It stormed all through the night.",
+          "vi": "Bão kéo dài suốt đêm.",
+          "voice": "us",
+          "g": "f"
+        },
+        {
+          "en": "The last one is being tied down now.",
+          "vi": "Mái cuối cùng đang được buộc chặt rồi.",
+          "voice": "us",
+          "g": "f"
+        }
+      ],
+      "answer": "C",
+      "why": "Mái cuối vẫn đang buộc, nên công việc chưa xong hẳn.",
+      "trap": {
+        "A": "“Security” gợi “secured” nhưng nói việc kiểm tra cửa.",
+        "B": "Thời gian có bão không xác nhận tiến độ buộc mái."
+      }
+    },
+    {
+      "id": "enmi-p2-04-19",
+      "type": "request",
+      "level": 2,
+      "q": {
+        "en": "Can you leave a locker free for the new assistant?",
+        "vi": "Bạn để trống một tủ đồ cho trợ lý mới được không?",
+        "voice": "au",
+        "g": "m"
+      },
+      "options": [
+        {
+          "en": "The lock turned without a key.",
+          "vi": "Ổ khóa xoay được mà không cần chìa.",
+          "voice": "uk",
+          "g": "f"
+        },
+        {
+          "en": "I've put a reserved sign on number eight.",
+          "vi": "Tôi đã dán biển giữ chỗ lên tủ số tám.",
+          "voice": "uk",
+          "g": "f"
+        },
+        {
+          "en": "The assistant leaves at four.",
+          "vi": "Trợ lý tan làm lúc bốn giờ.",
+          "voice": "uk",
+          "g": "f"
+        }
+      ],
+      "answer": "B",
+      "why": "Tủ số tám đã được đánh dấu để giữ chỗ.",
+      "trap": {
+        "A": "Cách ổ khóa xoay không nói có giữ tủ không.",
+        "C": "Lặp “leaves” nhưng nghĩa là rời chỗ làm."
+      }
+    },
+    {
+      "id": "enmi-p2-04-20",
+      "type": "choice",
+      "level": 2,
+      "q": {
+        "en": "Should I ask for a window table or a booth?",
+        "vi": "Tôi nên xin bàn cạnh cửa sổ hay bàn có ghế băng?",
+        "voice": "ca",
+        "g": "m"
+      },
+      "options": [
+        {
+          "en": "The food booth opens at noon.",
+          "vi": "Gian bán đồ ăn mở vào buổi trưa.",
+          "voice": "au",
+          "g": "f"
+        },
+        {
+          "en": "The window cleaner comes on Fridays.",
+          "vi": "Thợ lau cửa kính đến vào thứ Sáu.",
+          "voice": "au",
+          "g": "f"
+        },
+        {
+          "en": "The booth has space for the children's high chairs.",
+          "vi": "Chỗ có ghế băng đủ rộng để kê ghế ăn của trẻ con.",
+          "voice": "au",
+          "g": "f"
+        }
+      ],
+      "answer": "C",
+      "why": "Chỗ ghế băng có ưu điểm phù hợp cho cả nhóm.",
+      "trap": {
+        "A": "“Booth” là gian bán hàng, không phải chỗ ngồi.",
+        "B": "Lịch lau cửa sổ không giúp chọn chỗ ngồi."
+      }
+    },
+    {
+      "id": "enmi-p2-04-21",
+      "type": "where_when",
+      "level": 2,
+      "q": {
+        "en": "When will the technician release the replacement laptop?",
+        "vi": "Khi nào kỹ thuật viên bàn giao máy tính thay thế?",
+        "voice": "us",
+        "g": "f"
+      },
+      "options": [
+        {
+          "en": "I drove to the branch yesterday.",
+          "vi": "Hôm qua tôi lái xe tới chi nhánh.",
+          "voice": "ca",
+          "g": "m"
+        },
+        {
+          "en": "The release button is underneath.",
+          "vi": "Nút nhả nằm ở bên dưới.",
+          "voice": "ca",
+          "g": "m"
+        },
+        {
+          "en": "Not until the drive has finished encrypting.",
+          "vi": "Phải chờ ổ đĩa mã hóa xong đã.",
+          "voice": "ca",
+          "g": "m"
+        }
+      ],
+      "answer": "C",
+      "why": "Hoàn tất mã hóa là điều kiện bàn giao máy.",
+      "trap": {
+        "A": "“Drove” nói lái xe, khác ổ đĩa.",
+        "B": "Nút nhả không xác định thời điểm bàn giao."
+      }
+    },
+    {
+      "id": "enmi-p2-04-22",
+      "type": "yesno",
+      "level": 2,
+      "q": {
+        "en": "Can we still order a set meal after two?",
+        "vi": "Sau hai giờ mình còn gọi suất ăn trọn gói được không?",
+        "voice": "uk",
+        "g": "f"
+      },
+      "options": [
+        {
+          "en": "I set the table for two people.",
+          "vi": "Tôi dọn bàn cho hai người.",
+          "voice": "us",
+          "g": "m"
+        },
+        {
+          "en": "They ran out of the soup of the day.",
+          "vi": "Họ bán hết món súp trong ngày.",
+          "voice": "us",
+          "g": "m"
+        },
+        {
+          "en": "The lunch menu comes off the tables at half past one.",
+          "vi": "Thực đơn trưa được cất khỏi bàn lúc một giờ rưỡi.",
+          "voice": "us",
+          "g": "m"
+        }
+      ],
+      "answer": "C",
+      "why": "Thực đơn trưa được cất trước hai giờ, hàm ý hết giờ gọi suất.",
+      "trap": {
+        "A": "“Set” nói dọn bàn, khác suất ăn theo bộ.",
+        "B": "Một món hết không cho biết giờ ngừng phục vụ suất."
+      }
+    },
+    {
+      "id": "enmi-p2-04-23",
+      "type": "how",
+      "level": 2,
+      "q": {
+        "en": "How soon could we get a second proof of the booklet?",
+        "vi": "Sớm nhất khi nào chúng ta nhận được bản in thử thứ hai của cuốn giới thiệu?",
+        "voice": "au",
+        "g": "f"
+      },
+      "options": [
+        {
+          "en": "The booking is in my name.",
+          "vi": "Chỗ đặt đứng tên tôi.",
+          "voice": "uk",
+          "g": "m"
+        },
+        {
+          "en": "The printer needs one working day after we send the corrections.",
+          "vi": "Bên in cần một ngày làm việc sau khi nhận nội dung sửa.",
+          "voice": "uk",
+          "g": "m"
+        },
+        {
+          "en": "The second page has a photograph.",
+          "vi": "Trang hai có một bức ảnh.",
+          "voice": "uk",
+          "g": "m"
+        }
+      ],
+      "answer": "B",
+      "why": "Tính một ngày làm việc kể từ lúc gửi phần chỉnh sửa.",
+      "trap": {
+        "A": "“Booking” là đặt chỗ, không phải “booklet”.",
+        "C": "Vị trí ảnh không cho thời gian nhận bản thử."
+      }
+    },
+    {
+      "id": "enmi-p2-04-24",
+      "type": "statement",
+      "level": 2,
+      "q": {
+        "en": "The office blinds are stuck halfway up.",
+        "vi": "Rèm văn phòng kẹt khi mới kéo lên được nửa chừng.",
+        "voice": "ca",
+        "g": "f"
+      },
+      "options": [
+        {
+          "en": "I took half a day off work.",
+          "vi": "Tôi nghỉ làm nửa ngày.",
+          "voice": "au",
+          "g": "m"
+        },
+        {
+          "en": "I'll ask maintenance to check the mechanism.",
+          "vi": "Tôi sẽ nhờ đội bảo trì kiểm tra bộ kéo.",
+          "voice": "au",
+          "g": "m"
+        },
+        {
+          "en": "The office is open until noon.",
+          "vi": "Văn phòng mở đến trưa.",
+          "voice": "au",
+          "g": "m"
+        }
+      ],
+      "answer": "B",
+      "why": "Kiểm tra bộ kéo là phản hồi phù hợp khi rèm bị kẹt.",
+      "trap": {
+        "A": "Nửa ngày nghỉ không liên quan độ cao của rèm.",
+        "C": "Giờ mở cửa văn phòng không xử lý rèm kẹt."
+      }
+    },
+    {
+      "id": "enmi-p2-04-25",
+      "type": "who",
+      "level": 2,
+      "q": {
+        "en": "Who can sign for the freezer if I'm out?",
+        "vi": "Nếu tôi ra ngoài thì ai có thể ký nhận tủ đông?",
+        "voice": "us",
+        "g": "m"
+      },
+      "options": [
+        {
+          "en": "The sign says the freezer is out of order.",
+          "vi": "Biển ghi tủ đông đang hỏng.",
+          "voice": "uk",
+          "g": "f"
+        },
+        {
+          "en": "I signed up for an evening class.",
+          "vi": "Tôi đăng ký một lớp buổi tối.",
+          "voice": "uk",
+          "g": "f"
+        },
+        {
+          "en": "Mei will be working by the delivery door.",
+          "vi": "Mei sẽ làm việc cạnh cửa nhận hàng.",
+          "voice": "uk",
+          "g": "f"
+        }
+      ],
+      "answer": "C",
+      "why": "Mei sẽ có mặt ngay chỗ nhận hàng để ký thay.",
+      "trap": {
+        "A": "“Sign” là biển báo, không phải ký nhận.",
+        "B": "“Signed up” là đăng ký lớp, khác “sign for”."
+      }
+    },
+    {
+      "id": "enmi-p2-04-26",
+      "type": "yesno",
+      "level": 2,
+      "q": {
+        "en": "Has the print room switched to recycled envelopes?",
+        "vi": "Phòng in chuyển sang phong bì giấy tái chế chưa?",
+        "voice": "uk",
+        "g": "m"
+      },
+      "options": [
+        {
+          "en": "We're using up the old stock before we change over.",
+          "vi": "Chúng tôi đang dùng nốt hàng cũ rồi mới chuyển.",
+          "voice": "au",
+          "g": "f"
+        },
+        {
+          "en": "The light switch is behind the printer.",
+          "vi": "Công tắc đèn ở sau máy in.",
+          "voice": "au",
+          "g": "f"
+        },
+        {
+          "en": "I took the cardboard to the recycling point.",
+          "vi": "Tôi mang bìa cứng tới chỗ thu gom tái chế.",
+          "voice": "au",
+          "g": "f"
+        }
+      ],
+      "answer": "A",
+      "why": "Họ dùng hết hàng cũ trước, nên chưa đổi sang loại mới.",
+      "trap": {
+        "B": "“Switch” ở câu đáp là công tắc.",
+        "C": "Việc mang bìa đi tái chế không nói loại phong bì đang dùng."
+      }
+    },
+    {
+      "id": "enmi-p2-04-27",
+      "type": "why",
+      "level": 2,
+      "q": {
+        "en": "Why did the rental company charge for a full tank?",
+        "vi": "Sao hãng cho thuê xe tính tiền cả bình nhiên liệu?",
+        "voice": "au",
+        "g": "m"
+      },
+      "options": [
+        {
+          "en": "The battery charger is in the van.",
+          "vi": "Bộ sạc nằm trong xe tải nhỏ.",
+          "voice": "ca",
+          "g": "f"
+        },
+        {
+          "en": "We brought the van back nearly empty.",
+          "vi": "Chúng ta trả xe với bình gần cạn.",
+          "voice": "ca",
+          "g": "f"
+        },
+        {
+          "en": "The tank was painted last week.",
+          "vi": "Bồn được sơn tuần trước.",
+          "voice": "ca",
+          "g": "f"
+        }
+      ],
+      "answer": "B",
+      "why": "Xe trả gần cạn nhiên liệu nên bên cho thuê tính phí đổ đầy.",
+      "trap": {
+        "A": "“Charger” là bộ sạc, khác “charge” là tính tiền.",
+        "C": "Lịch sơn bồn không giải thích khoản thu."
+      }
+    },
+    {
+      "id": "enmi-p2-04-28",
+      "type": "statement",
+      "level": 2,
+      "q": {
+        "en": "Our noticeboard is covered with expired announcements.",
+        "vi": "Bảng tin đầy thông báo đã quá hạn.",
+        "voice": "ca",
+        "g": "m"
+      },
+      "options": [
+        {
+          "en": "I noticed the cover was torn.",
+          "vi": "Tôi để ý thấy bìa bị rách.",
+          "voice": "us",
+          "g": "f"
+        },
+        {
+          "en": "The announcement is on the radio.",
+          "vi": "Thông báo được phát trên đài.",
+          "voice": "us",
+          "g": "f"
+        },
+        {
+          "en": "I'll take the old ones down before lunch.",
+          "vi": "Tôi sẽ gỡ tin cũ xuống trước giờ trưa.",
+          "voice": "us",
+          "g": "f"
+        }
+      ],
+      "answer": "C",
+      "why": "Gỡ thông báo cũ giải quyết vấn đề trên bảng.",
+      "trap": {
+        "A": "“Cover” là bìa, khác “covered” là bị phủ kín.",
+        "B": "Kênh phát tin không giúp dọn bảng."
+      }
+    },
+    {
+      "id": "enmi-p2-04-29",
+      "type": "tag",
+      "level": 2,
+      "q": {
+        "en": "You were able to lock the side gate, weren't you?",
+        "vi": "Bạn khóa được cổng hông rồi, đúng không?",
+        "voice": "us",
+        "g": "f"
+      },
+      "options": [
+        {
+          "en": "It's on the west side of the building.",
+          "vi": "Nó ở phía tây tòa nhà.",
+          "voice": "uk",
+          "g": "m"
+        },
+        {
+          "en": "I found an empty locker upstairs.",
+          "vi": "Tôi tìm thấy một tủ đồ trống ở trên lầu.",
+          "voice": "uk",
+          "g": "m"
+        },
+        {
+          "en": "The latch wouldn't line up with the hole.",
+          "vi": "Chốt không khớp với lỗ để cài.",
+          "voice": "uk",
+          "g": "m"
+        }
+      ],
+      "answer": "C",
+      "why": "Chốt lệch lỗ nên cổng chưa khóa được.",
+      "trap": {
+        "A": "Vị trí cổng không xác nhận có khóa được.",
+        "B": "“Locker” là tủ đồ, không phải động từ khóa."
+      }
+    },
+    {
+      "id": "enmi-p2-04-30",
+      "type": "request",
+      "level": 2,
+      "q": {
+        "en": "Would you ask the newsletter editor to call me?",
+        "vi": "Bạn nhắn biên tập viên bản tin gọi lại cho tôi được không?",
+        "voice": "uk",
+        "g": "f"
+      },
+      "options": [
+        {
+          "en": "She's away today, but I'll take your number.",
+          "vi": "Hôm nay cô ấy vắng, nhưng tôi sẽ ghi lại số của bạn.",
+          "voice": "au",
+          "g": "m"
+        },
+        {
+          "en": "The newsletter comes out every month.",
+          "vi": "Bản tin phát hành hằng tháng.",
+          "voice": "au",
+          "g": "m"
+        },
+        {
+          "en": "I edited the photograph on my phone.",
+          "vi": "Tôi chỉnh bức ảnh trên điện thoại.",
+          "voice": "au",
+          "g": "m"
+        }
+      ],
+      "answer": "A",
+      "why": "Ghi số để chuyển lời khi biên tập viên vắng mặt.",
+      "trap": {
+        "B": "Tần suất phát hành không giúp để lại lời nhắn.",
+        "C": "“Edited” là chỉnh ảnh, không đáp yêu cầu nhắn gọi."
+      }
+    },
+    {
+      "id": "enmi-p2-04-31",
+      "type": "yesno",
+      "level": 2,
+      "q": {
+        "en": "Are the side doors staying open during the ceremony?",
+        "vi": "Các cửa bên hông có mở suốt buổi lễ không?",
+        "voice": "au",
+        "g": "f"
+      },
+      "options": [
+        {
+          "en": "The ceremony took just under an hour.",
+          "vi": "Buổi lễ kéo dài chưa đến một tiếng.",
+          "voice": "ca",
+          "g": "m"
+        },
+        {
+          "en": "I'll take the seat by the aisle.",
+          "vi": "Tôi sẽ ngồi ghế cạnh lối đi.",
+          "voice": "ca",
+          "g": "m"
+        },
+        {
+          "en": "They'll be locked from the outside once everyone is seated.",
+          "vi": "Khi mọi người ngồi vào chỗ, cửa sẽ được khóa từ bên ngoài.",
+          "voice": "ca",
+          "g": "m"
+        }
+      ],
+      "answer": "C",
+      "why": "Cửa sẽ khóa khi khách đã ngồi, nên không mở suốt.",
+      "trap": {
+        "A": "Thời lượng buổi lễ không cho biết khi nào khóa cửa.",
+        "B": "Chọn ghế không xác nhận tình trạng cửa."
+      }
+    },
+    {
+      "id": "enmi-p2-04-32",
+      "type": "choice",
+      "level": 2,
+      "q": {
+        "en": "Are we serving tap water or opening the bottled water?",
+        "vi": "Ta phục vụ nước vòi hay mở nước đóng chai?",
+        "voice": "ca",
+        "g": "f"
+      },
+      "options": [
+        {
+          "en": "I tapped the wrong button on the screen.",
+          "vi": "Tôi chạm nhầm nút trên màn hình.",
+          "voice": "us",
+          "g": "m"
+        },
+        {
+          "en": "I keep a bottle opener behind the till.",
+          "vi": "Tôi để dụng cụ mở chai sau quầy tính tiền.",
+          "voice": "us",
+          "g": "m"
+        },
+        {
+          "en": "The kitchen taps are out of service today.",
+          "vi": "Hôm nay các vòi trong bếp không dùng được.",
+          "voice": "us",
+          "g": "m"
+        }
+      ],
+      "answer": "C",
+      "why": "Vòi bếp không dùng được, nên chọn nước đóng chai.",
+      "trap": {
+        "A": "“Tapped” là chạm màn hình, không phải vòi nước.",
+        "B": "Chỗ cất dụng cụ mở chai không quyết định loại nước."
+      }
+    },
+    {
+      "id": "enmi-p2-04-33",
+      "type": "where_when",
+      "level": 2,
+      "q": {
+        "en": "Where did they move the interpreter's booth?",
+        "vi": "Họ chuyển buồng phiên dịch tới đâu?",
+        "voice": "us",
+        "g": "m"
+      },
+      "options": [
+        {
+          "en": "They moved the briefing to Monday.",
+          "vi": "Họ dời buổi phổ biến công việc sang thứ Hai.",
+          "voice": "au",
+          "g": "f"
+        },
+        {
+          "en": "She'll be working behind the rear row this time.",
+          "vi": "Lần này cô ấy sẽ làm việc phía sau hàng ghế cuối.",
+          "voice": "au",
+          "g": "f"
+        },
+        {
+          "en": "The interpreter speaks four languages.",
+          "vi": "Phiên dịch viên nói được bốn ngôn ngữ.",
+          "voice": "au",
+          "g": "f"
+        }
+      ],
+      "answer": "B",
+      "why": "Vị trí làm việc mới là sau hàng ghế cuối.",
+      "trap": {
+        "A": "“Moved” là dời lịch, không phải chuyển vị trí buồng.",
+        "C": "Số ngôn ngữ không xác định nơi đặt buồng."
+      }
+    },
+    {
+      "id": "enmi-p2-04-34",
+      "type": "who",
+      "level": 3,
+      "q": {
+        "en": "Who can authorise overtime while the plant manager is travelling?",
+        "vi": "Khi quản đốc đi công tác, ai được duyệt làm thêm giờ?",
+        "voice": "uk",
+        "g": "m"
+      },
+      "options": [
+        {
+          "en": "I travelled home by train last night.",
+          "vi": "Tối qua tôi đi tàu về nhà.",
+          "voice": "ca",
+          "g": "f"
+        },
+        {
+          "en": "The plant ships flowers nationwide.",
+          "vi": "Cơ sở gửi hoa đi cả nước.",
+          "voice": "ca",
+          "g": "f"
+        },
+        {
+          "en": "It's been delegated to the shift supervisors this week.",
+          "vi": "Tuần này quyền đó được giao cho các trưởng ca.",
+          "voice": "ca",
+          "g": "f"
+        }
+      ],
+      "answer": "C",
+      "why": "Trưởng ca được ủy quyền duyệt làm thêm trong tuần này.",
+      "trap": {
+        "A": "Phương tiện đi về không liên quan quyền duyệt.",
+        "B": "Thông tin gửi hoa không xác định người duyệt."
+      }
+    },
+    {
+      "id": "enmi-p2-04-35",
+      "type": "statement",
+      "level": 3,
+      "q": {
+        "en": "The cake won't fit in our usual delivery boxes.",
+        "vi": "Bánh không vừa thùng giao hàng loại thường dùng.",
+        "voice": "au",
+        "g": "m"
+      },
+      "options": [
+        {
+          "en": "We still have the large ones from the wedding order.",
+          "vi": "Mình vẫn còn các thùng lớn từ đơn tiệc cưới.",
+          "voice": "us",
+          "g": "f"
+        },
+        {
+          "en": "The boxes were delivered on Tuesday.",
+          "vi": "Thùng được giao hôm thứ Ba.",
+          "voice": "us",
+          "g": "f"
+        },
+        {
+          "en": "I'm not fit enough to run a marathon.",
+          "vi": "Tôi không đủ khỏe để chạy ma-ra-tông.",
+          "voice": "us",
+          "g": "f"
+        }
+      ],
+      "answer": "A",
+      "why": "Thùng lớn còn lại là phương án thay thế.",
+      "trap": {
+        "B": "Ngày giao thùng không giải quyết kích thước.",
+        "C": "“Fit” nghĩa là đủ khỏe, khác vừa thùng."
+      }
+    },
+    {
+      "id": "enmi-p2-04-36",
+      "type": "how",
+      "level": 3,
+      "q": {
+        "en": "How do we verify that the scales are accurate?",
+        "vi": "Ta kiểm tra độ chính xác của cân bằng cách nào?",
+        "voice": "ca",
+        "g": "m"
+      },
+      "options": [
+        {
+          "en": "There's a certified weight in the red case.",
+          "vi": "Có quả cân chuẩn trong hộp màu đỏ.",
+          "voice": "uk",
+          "g": "f"
+        },
+        {
+          "en": "The waiting room is behind the lab.",
+          "vi": "Phòng chờ ở sau phòng thí nghiệm.",
+          "voice": "uk",
+          "g": "f"
+        },
+        {
+          "en": "We scaled back the project in June.",
+          "vi": "Chúng tôi thu hẹp dự án vào tháng Sáu.",
+          "voice": "uk",
+          "g": "f"
+        }
+      ],
+      "answer": "A",
+      "why": "Quả cân chuẩn dùng để đối chiếu số chỉ trên cân.",
+      "trap": {
+        "B": "“Waiting” gần âm “weight” nhưng chỉ việc chờ.",
+        "C": "“Scaled back” là thu hẹp, khác “scales” là cái cân."
+      }
+    },
+    {
+      "id": "enmi-p2-04-37",
+      "type": "yesno",
+      "level": 3,
+      "q": {
+        "en": "Does the storage lease include access on public holidays?",
+        "vi": "Hợp đồng thuê kho có cho ra vào ngày lễ không?",
+        "voice": "us",
+        "g": "f"
+      },
+      "options": [
+        {
+          "en": "The keypad works every day, even when reception is closed.",
+          "vi": "Bàn phím mở cửa hoạt động mỗi ngày, kể cả lúc lễ tân nghỉ.",
+          "voice": "au",
+          "g": "m"
+        },
+        {
+          "en": "The lease is clipped to my noticeboard.",
+          "vi": "Hợp đồng được kẹp trên bảng tin của tôi.",
+          "voice": "au",
+          "g": "m"
+        },
+        {
+          "en": "We spent the holiday at the coast.",
+          "vi": "Chúng tôi nghỉ lễ ở ven biển.",
+          "voice": "au",
+          "g": "m"
+        }
+      ],
+      "answer": "A",
+      "why": "Bàn phím hoạt động mỗi ngày, nên có thể vào cả dịp lễ.",
+      "trap": {
+        "B": "Chỗ cất hợp đồng không nêu điều khoản ra vào.",
+        "C": "Kỳ nghỉ ven biển không nói về quyền vào kho."
+      }
+    },
+    {
+      "id": "enmi-p2-04-38",
+      "type": "request",
+      "level": 3,
+      "q": {
+        "en": "Could you bring the new price cards out to the shop floor?",
+        "vi": "Bạn mang thẻ giá mới ra khu bán hàng giúp tôi được không?",
+        "voice": "uk",
+        "g": "f"
+      },
+      "options": [
+        {
+          "en": "The floor tiles were replaced yesterday.",
+          "vi": "Gạch sàn được thay hôm qua.",
+          "voice": "ca",
+          "g": "m"
+        },
+        {
+          "en": "The manager asked me to wait until the sale begins.",
+          "vi": "Quản lý dặn tôi chờ tới lúc đợt giảm giá bắt đầu.",
+          "voice": "ca",
+          "g": "m"
+        },
+        {
+          "en": "I paid by card at the other branch.",
+          "vi": "Tôi trả bằng thẻ tại chi nhánh kia.",
+          "voice": "ca",
+          "g": "m"
+        }
+      ],
+      "answer": "B",
+      "why": "Chỉ thị của quản lý giải thích vì sao chưa thể mang ra.",
+      "trap": {
+        "A": "Thay gạch không nói về thẻ giá.",
+        "C": "Thẻ thanh toán khác thẻ ghi giá."
+      }
+    },
+    {
+      "id": "enmi-p2-04-39",
+      "type": "where_when",
+      "level": 3,
+      "q": {
+        "en": "Where will the press interviews take place if it rains?",
+        "vi": "Nếu trời mưa, các buổi phỏng vấn báo chí sẽ tổ chức ở đâu?",
+        "voice": "au",
+        "g": "f"
+      },
+      "options": [
+        {
+          "en": "The media team has reserved the small auditorium.",
+          "vi": "Nhóm truyền thông đã đặt phòng khán thính nhỏ.",
+          "voice": "us",
+          "g": "m"
+        },
+        {
+          "en": "The rainfall was heavy overnight.",
+          "vi": "Suốt đêm mưa rất to.",
+          "voice": "us",
+          "g": "m"
+        },
+        {
+          "en": "Press that button to stop the recording.",
+          "vi": "Bấm nút đó để dừng ghi âm nhé.",
+          "voice": "us",
+          "g": "m"
+        }
+      ],
+      "answer": "A",
+      "why": "Phòng khán thính đã được giữ làm địa điểm trong nhà.",
+      "trap": {
+        "B": "Lượng mưa đêm qua không chỉ địa điểm.",
+        "C": "“Press” là bấm nút, không phải báo chí."
+      }
+    },
+    {
+      "id": "enmi-p2-04-40",
+      "type": "choice",
+      "level": 3,
+      "q": {
+        "en": "Would it be better to hire stools or buy them?",
+        "vi": "Thuê ghế đẩu hay mua thì tốt hơn?",
+        "voice": "ca",
+        "g": "f"
+      },
+      "options": [
+        {
+          "en": "We'll only need them for the product launch.",
+          "vi": "Ta chỉ cần ghế cho buổi ra mắt sản phẩm thôi.",
+          "voice": "uk",
+          "g": "m"
+        },
+        {
+          "en": "I'll launch the application after lunch.",
+          "vi": "Tôi sẽ mở ứng dụng sau bữa trưa.",
+          "voice": "uk",
+          "g": "m"
+        },
+        {
+          "en": "The new hire starts on Wednesday.",
+          "vi": "Nhân viên mới bắt đầu làm vào thứ Tư.",
+          "voice": "uk",
+          "g": "m"
+        }
+      ],
+      "answer": "A",
+      "why": "Chỉ dùng cho một buổi, nên thuê hợp lý hơn mua.",
+      "trap": {
+        "B": "“Launch” nghĩa là mở ứng dụng, không phải ra mắt sản phẩm.",
+        "C": "“Hire” trong câu đáp chỉ người mới được tuyển."
+      }
+    },
+    {
+      "id": "enmi-p2-04-41",
+      "type": "yesno",
+      "level": 3,
+      "q": {
+        "en": "Are the vans getting new tyres this month?",
+        "vi": "Tháng này đội xe tải nhỏ có được thay lốp không?",
+        "voice": "us",
+        "g": "m"
+      },
+      "options": [
+        {
+          "en": "The garage moved our tyre appointment to next quarter.",
+          "vi": "Xưởng đã dời lịch thay lốp của mình sang quý tới.",
+          "voice": "ca",
+          "g": "f"
+        },
+        {
+          "en": "The driver was tired after the trip.",
+          "vi": "Tài xế thấy mệt sau chuyến đi.",
+          "voice": "ca",
+          "g": "f"
+        },
+        {
+          "en": "The month ends on a Tuesday.",
+          "vi": "Ngày cuối tháng là thứ Ba.",
+          "voice": "ca",
+          "g": "f"
+        }
+      ],
+      "answer": "A",
+      "why": "Lịch thay lốp đã chuyển sang quý tới nên tháng này không thay.",
+      "trap": {
+        "B": "“Tired” gần âm “tyres” nhưng chỉ mệt mỏi.",
+        "C": "Thứ trong ngày cuối tháng không xác nhận lịch thay lốp."
+      }
+    },
+    {
+      "id": "enmi-p2-04-42",
+      "type": "why",
+      "level": 3,
+      "q": {
+        "en": "Why have these cartons been marked for hand delivery?",
+        "vi": "Sao các thùng này được đánh dấu phải giao tận tay?",
+        "voice": "uk",
+        "g": "m"
+      },
+      "options": [
+        {
+          "en": "The driver washed his hands before lunch.",
+          "vi": "Tài xế rửa tay trước bữa trưa.",
+          "voice": "us",
+          "g": "f"
+        },
+        {
+          "en": "The cart has a mark on one wheel.",
+          "vi": "Xe đẩy có vết trên một bánh.",
+          "voice": "us",
+          "g": "f"
+        },
+        {
+          "en": "Each recipient has to sign for the sample inside.",
+          "vi": "Mỗi người nhận phải ký nhận mẫu đựng bên trong.",
+          "voice": "us",
+          "g": "f"
+        }
+      ],
+      "answer": "C",
+      "why": "Cần chữ ký của từng người nhận nên không thể chỉ để thùng lại.",
+      "trap": {
+        "A": "“Hands” là bàn tay, khác “hand delivery”.",
+        "B": "“Mark” là vết trên bánh xe, không phải đánh dấu giao tận tay."
+      }
+    },
+    {
+      "id": "enmi-p2-04-43",
+      "type": "tag",
+      "level": 3,
+      "q": {
+        "en": "The ticket office takes cash, doesn't it?",
+        "vi": "Phòng vé có nhận tiền mặt chứ?",
+        "voice": "au",
+        "g": "m"
+      },
+      "options": [
+        {
+          "en": "They stopped doing that when the machines were installed.",
+          "vi": "Họ ngừng nhận tiền mặt khi lắp máy rồi.",
+          "voice": "uk",
+          "g": "f"
+        },
+        {
+          "en": "I took a photograph outside the office.",
+          "vi": "Tôi chụp ảnh bên ngoài văn phòng.",
+          "voice": "uk",
+          "g": "f"
+        },
+        {
+          "en": "The cashier works every Saturday.",
+          "vi": "Thu ngân làm việc thứ Bảy hằng tuần.",
+          "voice": "uk",
+          "g": "f"
+        }
+      ],
+      "answer": "A",
+      "why": "“Stopped doing that” chỉ việc đã ngừng nhận tiền mặt.",
+      "trap": {
+        "B": "“Took” nói chụp ảnh, không phải nhận tiền.",
+        "C": "Lịch làm của thu ngân không xác nhận nhận tiền mặt."
+      }
+    },
+    {
+      "id": "enmi-p2-04-44",
+      "type": "statement",
+      "level": 3,
+      "q": {
+        "en": "The tailor put the wrong lining in my coat.",
+        "vi": "Thợ may lót nhầm vải cho áo khoác của tôi.",
+        "voice": "ca",
+        "g": "m"
+      },
+      "options": [
+        {
+          "en": "You can take it back with the order slip.",
+          "vi": "Bạn có thể mang áo lại cùng phiếu đặt may.",
+          "voice": "au",
+          "g": "f"
+        },
+        {
+          "en": "The line moved faster after lunch.",
+          "vi": "Hàng chờ nhích nhanh hơn sau bữa trưa.",
+          "voice": "au",
+          "g": "f"
+        },
+        {
+          "en": "The coat hook is near the entrance.",
+          "vi": "Móc áo ở gần lối vào.",
+          "voice": "au",
+          "g": "f"
+        }
+      ],
+      "answer": "A",
+      "why": "Mang áo và phiếu đặt lại tiệm là cách yêu cầu sửa.",
+      "trap": {
+        "B": "“Line” là hàng chờ, khác “lining” là lớp lót.",
+        "C": "Vị trí móc áo không sửa được lớp lót."
+      }
+    },
+    {
+      "id": "enmi-p2-04-45",
+      "type": "yesno",
+      "level": 3,
+      "q": {
+        "en": "Have they finished paving the overflow parking area?",
+        "vi": "Họ lát xong bãi đỗ xe phụ chưa?",
+        "voice": "us",
+        "g": "f"
+      },
+      "options": [
+        {
+          "en": "The park gets busy around noon.",
+          "vi": "Công viên đông vào tầm trưa.",
+          "voice": "ca",
+          "g": "m"
+        },
+        {
+          "en": "The crew is still spreading gravel at the far end.",
+          "vi": "Đội thi công vẫn đang rải sỏi ở đầu bên kia.",
+          "voice": "ca",
+          "g": "m"
+        },
+        {
+          "en": "The water overflowed from the sink.",
+          "vi": "Nước tràn ra khỏi bồn rửa.",
+          "voice": "ca",
+          "g": "m"
+        }
+      ],
+      "answer": "B",
+      "why": "Còn đang rải sỏi ở cuối bãi nên việc lát chưa xong.",
+      "trap": {
+        "A": "“Park” là công viên, không phải bãi xe.",
+        "C": "“Overflowed” là nước tràn, khác khu dự phòng."
+      }
+    },
+    {
+      "id": "enmi-p2-04-46",
+      "type": "what",
+      "level": 3,
+      "q": {
+        "en": "What should our drivers do with the old fuel cards?",
+        "vi": "Tài xế nên làm gì với thẻ đổ nhiên liệu cũ?",
+        "voice": "uk",
+        "g": "f"
+      },
+      "options": [
+        {
+          "en": "The fuel gauge is getting low.",
+          "vi": "Kim báo nhiên liệu sắp xuống thấp.",
+          "voice": "us",
+          "g": "m"
+        },
+        {
+          "en": "Hand them in when you collect your replacements.",
+          "vi": "Nộp lại khi tới nhận thẻ thay thế nhé.",
+          "voice": "us",
+          "g": "m"
+        },
+        {
+          "en": "I sent a card to the retiring driver.",
+          "vi": "Tôi gửi thiệp cho người tài xế sắp nghỉ hưu.",
+          "voice": "us",
+          "g": "m"
+        }
+      ],
+      "answer": "B",
+      "why": "Thẻ cũ phải nộp khi nhận thẻ mới.",
+      "trap": {
+        "A": "Mức nhiên liệu không nói phải xử lý thẻ thế nào.",
+        "C": "“Card” trong câu đáp là thiệp."
+      }
+    },
+    {
+      "id": "enmi-p2-04-47",
+      "type": "request",
+      "level": 3,
+      "q": {
+        "en": "Could you transfer me to the returns desk?",
+        "vi": "Bạn chuyển máy cho tôi tới quầy trả hàng được không?",
+        "voice": "au",
+        "g": "f"
+      },
+      "options": [
+        {
+          "en": "The return train leaves at six.",
+          "vi": "Tàu lượt về rời ga lúc sáu giờ.",
+          "voice": "uk",
+          "g": "m"
+        },
+        {
+          "en": "She transferred the payment on Monday.",
+          "vi": "Cô ấy chuyển khoản hôm thứ Hai.",
+          "voice": "uk",
+          "g": "m"
+        },
+        {
+          "en": "They don't open until ten, but I can take a message.",
+          "vi": "Mười giờ quầy mới mở, nhưng tôi có thể ghi lời nhắn.",
+          "voice": "uk",
+          "g": "m"
+        }
+      ],
+      "answer": "C",
+      "why": "Quầy chưa mở, nên người đáp đề nghị ghi lại lời nhắn.",
+      "trap": {
+        "A": "“Return” chỉ lượt về, khác trả hàng.",
+        "B": "“Transferred” là chuyển tiền, không phải chuyển máy."
+      }
+    },
+    {
+      "id": "enmi-p2-04-48",
+      "type": "how",
+      "level": 3,
+      "q": {
+        "en": "How long will you need access to the file room?",
+        "vi": "Bạn cần vào phòng hồ sơ trong bao lâu?",
+        "voice": "ca",
+        "g": "f"
+      },
+      "options": [
+        {
+          "en": "Just until I've scanned the last two folders.",
+          "vi": "Chỉ tới khi tôi quét xong hai bìa hồ sơ cuối.",
+          "voice": "au",
+          "g": "m"
+        },
+        {
+          "en": "The hallway is about ten metres long.",
+          "vi": "Hành lang dài khoảng mười mét.",
+          "voice": "au",
+          "g": "m"
+        },
+        {
+          "en": "The access card is in its holder.",
+          "vi": "Thẻ ra vào nằm trong bao thẻ.",
+          "voice": "au",
+          "g": "m"
+        }
+      ],
+      "answer": "A",
+      "why": "Mốc kết thúc là lúc quét xong hai tập hồ sơ cuối.",
+      "trap": {
+        "B": "“Long” chỉ chiều dài hành lang, khác thời lượng.",
+        "C": "Nơi để thẻ không nêu thời gian."
+      }
+    },
+    {
+      "id": "enmi-p2-04-49",
+      "type": "what",
+      "level": 3,
+      "q": {
+        "en": "Which figures should I include in the weekly update?",
+        "vi": "Tôi nên đưa những số liệu nào vào báo cáo tuần?",
+        "voice": "us",
+        "g": "m"
+      },
+      "options": [
+        {
+          "en": "Only count orders that have actually been shipped.",
+          "vi": "Chỉ tính những đơn đã thực sự gửi đi nhé.",
+          "voice": "uk",
+          "g": "f"
+        },
+        {
+          "en": "The wooden figures are carved by hand.",
+          "vi": "Các tượng gỗ được chạm bằng tay.",
+          "voice": "uk",
+          "g": "f"
+        },
+        {
+          "en": "I updated the software on Friday.",
+          "vi": "Tôi cập nhật phần mềm hôm thứ Sáu.",
+          "voice": "uk",
+          "g": "f"
+        }
+      ],
+      "answer": "A",
+      "why": "Chỉ tính đơn đã gửi, theo hướng dẫn “actually been shipped”.",
+      "trap": {
+        "B": "“Figures” ở câu đáp là tượng, không phải số liệu.",
+        "C": "Ngày cập nhật phần mềm không liên quan thống kê."
+      }
+    },
+    {
+      "id": "enmi-p2-04-50",
+      "type": "yesno",
+      "level": 3,
+      "q": {
+        "en": "Did the hall manager agree to an earlier sound check?",
+        "vi": "Quản lý hội trường đã đồng ý cho thử âm thanh sớm hơn chưa?",
+        "voice": "uk",
+        "g": "m"
+      },
+      "options": [
+        {
+          "en": "The speakers sound clearer near the front.",
+          "vi": "Nghe loa rõ hơn ở gần phía trước.",
+          "voice": "au",
+          "g": "f"
+        },
+        {
+          "en": "I checked the hall lights before I left.",
+          "vi": "Tôi kiểm tra đèn hội trường trước khi về.",
+          "voice": "au",
+          "g": "f"
+        },
+        {
+          "en": "She moved our slot from three to eleven.",
+          "vi": "Cô ấy chuyển lịch của mình từ ba giờ chiều lên mười một giờ sáng.",
+          "voice": "au",
+          "g": "f"
+        }
+      ],
+      "answer": "C",
+      "why": "Giờ được đổi từ ba giờ chiều lên mười một giờ sáng, xác nhận quản lý đã cho thử sớm hơn.",
+      "trap": {
+        "A": "Chất lượng tiếng loa không xác nhận đã thống nhất lịch.",
+        "B": "Kiểm tra đèn không phải thử âm thanh."
+      }
+    }
+  ]
+}

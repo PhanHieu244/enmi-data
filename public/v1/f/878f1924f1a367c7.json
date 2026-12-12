@@ -1,0 +1,1435 @@
+{
+  "id": "enmi-p4-01",
+  "part": 4,
+  "items": [
+    {
+      "id": "enmi-p4-01-01",
+      "level": 1,
+      "topic": "Đổi lối lên tàu",
+      "speakers": [
+        {
+          "id": "A",
+          "voice": "us",
+          "g": "f"
+        }
+      ],
+      "talk": "announcement",
+      "lines": [
+        {
+          "s": "A",
+          "en": "Passengers for the one twenty service to Meaders Bay, your train will depart from platform five today.",
+          "vi": "Quý khách đi chuyến một giờ hai mươi tới vịnh Meaders, hôm nay tàu sẽ khởi hành từ sân ga số năm."
+        },
+        {
+          "s": "A",
+          "en": "The lift at platform two is being inspected, so we're keeping that platform clear for the maintenance crew.",
+          "vi": "Thang máy ở sân ga số hai đang được kiểm tra, nên chúng tôi sẽ giữ khu vực đó thông thoáng cho đội bảo trì."
+        },
+        {
+          "s": "A",
+          "en": "To get to platform five, use the pedestrian tunnel beside the ticket office.",
+          "vi": "Để tới sân ga số năm, quý khách đi qua đường hầm dành cho người đi bộ cạnh phòng vé."
+        },
+        {
+          "s": "A",
+          "en": "An attendant will be there to assist anyone with heavy luggage.",
+          "vi": "Sẽ có nhân viên ở đó hỗ trợ khách có hành lý nặng."
+        },
+        {
+          "s": "A",
+          "en": "Your existing tickets are valid, and the departure time has not changed.",
+          "vi": "Quý khách vẫn dùng vé hiện có và giờ khởi hành giữ nguyên."
+        }
+      ],
+      "questions": [
+        {
+          "type": "gist",
+          "en": "Why is the station making this announcement?",
+          "vi": "Nhà ga phát thông báo này để làm gì?",
+          "options": [
+            {
+              "en": "To tell passengers about a platform change",
+              "vi": "Báo cho hành khách về việc đổi sân ga"
+            },
+            {
+              "en": "To explain new baggage limits",
+              "vi": "Giải thích giới hạn hành lý mới"
+            },
+            {
+              "en": "To remind passengers to buy tickets",
+              "vi": "Nhắc hành khách mua vé"
+            },
+            {
+              "en": "To advertise a new late train",
+              "vi": "Quảng cáo một chuyến tàu muộn mới"
+            }
+          ],
+          "answer": "A",
+          "why": "Thông báo chuyển điểm khởi hành của chuyến đi vịnh Meaders sang sân ga số năm."
+        },
+        {
+          "type": "detail",
+          "en": "What is happening at platform two?",
+          "vi": "Điều gì đang diễn ra ở sân ga số hai?",
+          "options": [
+            {
+              "en": "A lift is being checked.",
+              "vi": "Thang máy đang được kiểm tra."
+            },
+            {
+              "en": "A train is being cleaned.",
+              "vi": "Một chuyến tàu đang được vệ sinh."
+            },
+            {
+              "en": "A ticket office is closing.",
+              "vi": "Một phòng vé sắp đóng cửa."
+            },
+            {
+              "en": "A tunnel is being built.",
+              "vi": "Một đường hầm đang được xây."
+            }
+          ],
+          "answer": "A",
+          "why": "Loa nói thang máy ở sân ga số hai đang được kiểm tra."
+        },
+        {
+          "type": "suggest",
+          "en": "How should passengers reach their new platform?",
+          "vi": "Hành khách nên tới sân ga mới bằng cách nào?",
+          "options": [
+            {
+              "en": "Go up to a footbridge",
+              "vi": "Đi lên cầu vượt bộ hành"
+            },
+            {
+              "en": "Take a lift by the entrance",
+              "vi": "Đi thang máy cạnh lối vào"
+            },
+            {
+              "en": "Walk through a tunnel",
+              "vi": "Đi bộ qua đường hầm"
+            },
+            {
+              "en": "Cross the station car park",
+              "vi": "Đi qua bãi đỗ xe nhà ga"
+            }
+          ],
+          "answer": "C",
+          "why": "Lối được hướng dẫn là đường hầm cạnh phòng vé."
+        }
+      ]
+    },
+    {
+      "id": "enmi-p4-01-02",
+      "level": 1,
+      "topic": "Lịch thay ổ khóa cửa hàng",
+      "speakers": [
+        {
+          "id": "A",
+          "voice": "uk",
+          "g": "m"
+        }
+      ],
+      "talk": "voicemail",
+      "lines": [
+        {
+          "s": "A",
+          "en": "Hello, this is Owen at Riverton Lock Service, calling for Ms. Imani.",
+          "vi": "Xin chào, tôi là Owen bên dịch vụ khóa Riverton, gọi cho cô Imani."
+        },
+        {
+          "s": "A",
+          "en": "You asked us to replace the stockroom lock on Monday morning.",
+          "vi": "Cô đã nhờ chúng tôi thay ổ khóa cửa kho vào sáng thứ Hai."
+        },
+        {
+          "s": "A",
+          "en": "Our technician has been assigned an emergency job, so the earliest we can come is Monday at two.",
+          "vi": "Kỹ thuật viên bên tôi vừa nhận một việc khẩn cấp, nên sớm nhất chúng tôi đến được là hai giờ chiều thứ Hai."
+        },
+        {
+          "s": "A",
+          "en": "We'll need access to the stockroom for about half an hour.",
+          "vi": "Chúng tôi sẽ cần vào kho khoảng nửa tiếng."
+        },
+        {
+          "s": "A",
+          "en": "Please confirm the new time by replying to the appointment text we sent yesterday.",
+          "vi": "Cô vui lòng xác nhận giờ mới bằng cách trả lời tin nhắn hẹn lịch chúng tôi gửi hôm qua."
+        },
+        {
+          "s": "A",
+          "en": "If two o'clock is inconvenient, include a time that suits you.",
+          "vi": "Nếu hai giờ không tiện, cô cho chúng tôi biết giờ nào phù hợp nhé."
+        }
+      ],
+      "questions": [
+        {
+          "type": "gist",
+          "en": "What is Owen calling to change?",
+          "vi": "Owen gọi để thay đổi điều gì?",
+          "options": [
+            {
+              "en": "The location of a stockroom",
+              "vi": "Vị trí phòng kho"
+            },
+            {
+              "en": "The name on an invoice",
+              "vi": "Tên trên hóa đơn"
+            },
+            {
+              "en": "The time of a service visit",
+              "vi": "Giờ hẹn thợ tới"
+            },
+            {
+              "en": "The price of a replacement lock",
+              "vi": "Giá của ổ khóa thay thế"
+            }
+          ],
+          "answer": "C",
+          "why": "Lịch thay khóa từ sáng thứ Hai phải chuyển sang hai giờ chiều."
+        },
+        {
+          "type": "detail",
+          "en": "Why has the original appointment changed?",
+          "vi": "Vì sao lịch hẹn ban đầu thay đổi?",
+          "options": [
+            {
+              "en": "The shop will not open in the morning.",
+              "vi": "Cửa hàng không mở vào buổi sáng."
+            },
+            {
+              "en": "The customer requested a different lock.",
+              "vi": "Khách yêu cầu loại khóa khác."
+            },
+            {
+              "en": "A replacement part is out of stock.",
+              "vi": "Phụ tùng thay thế đã hết hàng."
+            },
+            {
+              "en": "A technician has urgent work elsewhere.",
+              "vi": "Kỹ thuật viên có việc khẩn ở chỗ khác."
+            }
+          ],
+          "answer": "D",
+          "why": "Kỹ thuật viên được giao một việc khẩn cấp."
+        },
+        {
+          "type": "next",
+          "en": "What should Ms. Imani do to confirm the appointment?",
+          "vi": "Cô Imani nên làm gì để xác nhận lịch hẹn?",
+          "options": [
+            {
+              "en": "Call the building manager",
+              "vi": "Gọi người quản lý tòa nhà"
+            },
+            {
+              "en": "Sign a form in the stockroom",
+              "vi": "Ký phiếu trong kho"
+            },
+            {
+              "en": "Reply to a text message",
+              "vi": "Trả lời tin nhắn"
+            },
+            {
+              "en": "Leave a voicemail for the technician",
+              "vi": "Để lại thư thoại cho kỹ thuật viên"
+            }
+          ],
+          "answer": "C",
+          "why": "Owen yêu cầu trả lời tin nhắn hẹn đã gửi hôm qua."
+        }
+      ]
+    },
+    {
+      "id": "enmi-p4-01-03",
+      "level": 1,
+      "topic": "Thuê dụng cụ làm vườn",
+      "speakers": [
+        {
+          "id": "A",
+          "voice": "au",
+          "g": "m"
+        }
+      ],
+      "talk": "advertisement",
+      "lines": [
+        {
+          "s": "A",
+          "en": "Planning to tidy up your garden this weekend?",
+          "vi": "Bạn định dọn lại vườn cuối tuần này?"
+        },
+        {
+          "s": "A",
+          "en": "At Halloway Tool Hire, you can rent hedge trimmers, leaf blowers and garden carts by the day.",
+          "vi": "Tại Halloway Tool Hire, bạn có thể thuê máy tỉa hàng rào, máy thổi lá và xe đẩy làm vườn theo ngày."
+        },
+        {
+          "s": "A",
+          "en": "This month, anyone renting a powered tool gets a pair of safety goggles to keep.",
+          "vi": "Trong tháng này, ai thuê dụng cụ chạy điện cũng được tặng một chiếc kính bảo hộ."
+        },
+        {
+          "s": "A",
+          "en": "Our staff will show you how the equipment works before you take it home.",
+          "vi": "Nhân viên sẽ chỉ cách vận hành thiết bị trước khi bạn mang về."
+        },
+        {
+          "s": "A",
+          "en": "Reserve on our website by Friday evening, and your tool will be ready at our Saturday collection counter.",
+          "vi": "Đặt trước trên trang web trước tối thứ Sáu, dụng cụ sẽ chờ sẵn tại quầy nhận đồ thứ Bảy."
+        }
+      ],
+      "questions": [
+        {
+          "type": "gist",
+          "en": "What service is being advertised?",
+          "vi": "Quảng cáo giới thiệu dịch vụ gì?",
+          "options": [
+            {
+              "en": "Design of garden paths",
+              "vi": "Thiết kế lối đi trong vườn"
+            },
+            {
+              "en": "Repair of outdoor lighting",
+              "vi": "Sửa đèn ngoài trời"
+            },
+            {
+              "en": "Delivery of plants to homes",
+              "vi": "Giao cây tới tận nhà"
+            },
+            {
+              "en": "Rental of gardening equipment",
+              "vi": "Cho thuê thiết bị làm vườn"
+            }
+          ],
+          "answer": "D",
+          "why": "Halloway cho thuê máy tỉa, máy thổi lá và xe đẩy theo ngày."
+        },
+        {
+          "type": "detail",
+          "en": "What can some customers keep for free?",
+          "vi": "Một số khách được tặng món đồ gì?",
+          "options": [
+            {
+              "en": "A garden cart",
+              "vi": "Xe đẩy làm vườn"
+            },
+            {
+              "en": "Safety goggles",
+              "vi": "Kính bảo hộ"
+            },
+            {
+              "en": "A leaf blower",
+              "vi": "Máy thổi lá"
+            },
+            {
+              "en": "A pair of gloves",
+              "vi": "Một đôi găng tay"
+            }
+          ],
+          "answer": "B",
+          "why": "Người thuê dụng cụ chạy điện được giữ lại kính bảo hộ."
+        },
+        {
+          "type": "suggest",
+          "en": "How can listeners reserve a tool for Saturday pickup?",
+          "vi": "Người nghe có thể đặt trước để thứ Bảy lấy dụng cụ bằng cách nào?",
+          "options": [
+            {
+              "en": "Visit the collection counter on Friday",
+              "vi": "Tới quầy nhận đồ vào thứ Sáu"
+            },
+            {
+              "en": "Book through the website",
+              "vi": "Đặt qua trang web"
+            },
+            {
+              "en": "Ask a member of staff to deliver it",
+              "vi": "Nhờ một nhân viên giao tới nhà"
+            },
+            {
+              "en": "Phone after the shop closes",
+              "vi": "Gọi điện sau giờ đóng cửa"
+            }
+          ],
+          "answer": "B",
+          "why": "Quảng cáo dặn đặt trên trang web trước tối thứ Sáu để thứ Bảy có đồ sẵn."
+        }
+      ]
+    },
+    {
+      "id": "enmi-p4-01-04",
+      "level": 1,
+      "topic": "Đường ven kênh mở lại",
+      "speakers": [
+        {
+          "id": "A",
+          "voice": "ca",
+          "g": "f"
+        }
+      ],
+      "talk": "broadcast",
+      "lines": [
+        {
+          "s": "A",
+          "en": "Here's a travel update from West Mere Radio.",
+          "vi": "Sau đây là tin giao thông từ đài West Mere."
+        },
+        {
+          "s": "A",
+          "en": "The canal path between Tanner Bridge and Mill Road has reopened after two weeks of drainage work.",
+          "vi": "Đường ven kênh từ cầu Tanner tới đường Mill đã mở lại sau hai tuần sửa hệ thống thoát nước."
+        },
+        {
+          "s": "A",
+          "en": "The town has added lights along the path, so it's easier to use after dark.",
+          "vi": "Thị trấn đã lắp thêm đèn dọc đường để mọi người đi lại dễ hơn khi trời tối."
+        },
+        {
+          "s": "A",
+          "en": "Cyclists should still walk their bikes past the boat shed, where the path is particularly narrow.",
+          "vi": "Người đi xe đạp vẫn nên dắt xe qua nhà để thuyền, nơi lối đi đặc biệt hẹp."
+        },
+        {
+          "s": "A",
+          "en": "After the local weather, we'll hear from the engineer who led the project.",
+          "vi": "Sau bản tin thời tiết địa phương, chúng ta sẽ nghe ý kiến của kỹ sư phụ trách công trình."
+        }
+      ],
+      "questions": [
+        {
+          "type": "gist",
+          "en": "What is the main news in this update?",
+          "vi": "Tin chính của bản tin là gì?",
+          "options": [
+            {
+              "en": "A canal path is open again.",
+              "vi": "Một lối đi ven kênh đã mở lại."
+            },
+            {
+              "en": "A cycling event has been postponed.",
+              "vi": "Một sự kiện xe đạp bị hoãn."
+            },
+            {
+              "en": "A bridge will be replaced.",
+              "vi": "Một cây cầu sẽ được thay mới."
+            },
+            {
+              "en": "A boat service is starting.",
+              "vi": "Một tuyến thuyền sắp hoạt động."
+            }
+          ],
+          "answer": "A",
+          "why": "Câu đầu của bản tin giao thông báo đường ven kênh đã mở lại."
+        },
+        {
+          "type": "detail",
+          "en": "What has the town added to the path?",
+          "vi": "Thị trấn bổ sung gì dọc lối đi?",
+          "options": [
+            {
+              "en": "Lighting",
+              "vi": "Đèn chiếu sáng"
+            },
+            {
+              "en": "A second lane",
+              "vi": "Làn đường thứ hai"
+            },
+            {
+              "en": "Bicycle racks",
+              "vi": "Giá để xe đạp"
+            },
+            {
+              "en": "Some benches",
+              "vi": "Một số ghế dài"
+            }
+          ],
+          "answer": "A",
+          "why": "Đèn được lắp dọc đường để đi lại dễ hơn vào buổi tối."
+        },
+        {
+          "type": "next",
+          "en": "Who will listeners hear from after the weather report?",
+          "vi": "Sau bản tin thời tiết, thính giả sẽ nghe ai nói?",
+          "options": [
+            {
+              "en": "A boat owner",
+              "vi": "Một chủ thuyền"
+            },
+            {
+              "en": "An engineer",
+              "vi": "Một kỹ sư"
+            },
+            {
+              "en": "A cycling instructor",
+              "vi": "Một huấn luyện viên xe đạp"
+            },
+            {
+              "en": "A bridge inspector",
+              "vi": "Một kiểm định viên cầu"
+            }
+          ],
+          "answer": "B",
+          "why": "Đài sẽ mời kỹ sư phụ trách công trình phát biểu sau phần thời tiết."
+        }
+      ]
+    },
+    {
+      "id": "enmi-p4-01-05",
+      "level": 2,
+      "topic": "Đổi cách trả khay ăn",
+      "speakers": [
+        {
+          "id": "A",
+          "voice": "au",
+          "g": "f"
+        }
+      ],
+      "talk": "meeting excerpt",
+      "lines": [
+        {
+          "s": "A",
+          "en": "Before we finish today's facilities meeting, I'd like to go over the new lunchroom layout.",
+          "vi": "Trước khi kết thúc cuộc họp quản lý cơ sở vật chất hôm nay, tôi muốn nói qua cách bố trí mới ở phòng ăn."
+        },
+        {
+          "s": "A",
+          "en": "Starting Monday, the tray return will be beside the exit instead of next to the soup counter.",
+          "vi": "Từ thứ Hai, chỗ trả khay sẽ ở cạnh lối ra thay vì cạnh quầy súp."
+        },
+        {
+          "s": "A",
+          "en": "At the moment, people returning trays cross the line of customers waiting for soup.",
+          "vi": "Hiện giờ người trả khay phải cắt qua hàng khách đang chờ lấy súp."
+        },
+        {
+          "s": "A",
+          "en": "We saw several spills there last week.",
+          "vi": "Tuần trước đã có mấy lần đồ ăn bị đổ ở đó."
+        },
+        {
+          "s": "A",
+          "en": "The signs for the new return point have arrived.",
+          "vi": "Biển chỉ chỗ trả khay mới đã được giao tới."
+        },
+        {
+          "s": "A",
+          "en": "Martin, could you put them up after lunch on Friday so the weekend team sees them?",
+          "vi": "Martin, anh treo biển sau bữa trưa thứ Sáu để đội trực cuối tuần nhìn thấy nhé?"
+        }
+      ],
+      "questions": [
+        {
+          "type": "gist",
+          "en": "What change is being discussed at the meeting?",
+          "vi": "Cuộc họp bàn về thay đổi nào?",
+          "options": [
+            {
+              "en": "The menu at a soup counter",
+              "vi": "Thực đơn ở quầy súp"
+            },
+            {
+              "en": "The location of a tray return",
+              "vi": "Vị trí chỗ trả khay"
+            },
+            {
+              "en": "The length of lunch breaks",
+              "vi": "Thời lượng nghỉ trưa"
+            },
+            {
+              "en": "The size of a weekend team",
+              "vi": "Quy mô đội trực cuối tuần"
+            }
+          ],
+          "answer": "B",
+          "why": "Từ thứ Hai, chỗ trả khay chuyển từ quầy súp sang cạnh lối ra."
+        },
+        {
+          "type": "detail",
+          "en": "What problem led to the change?",
+          "vi": "Vấn đề nào dẫn đến thay đổi này?",
+          "options": [
+            {
+              "en": "Too few trays are available at lunch.",
+              "vi": "Giờ trưa không có đủ khay."
+            },
+            {
+              "en": "The signs are hard to clean.",
+              "vi": "Biển chỉ dẫn khó lau chùi."
+            },
+            {
+              "en": "People returning trays cross a queue.",
+              "vi": "Người trả khay cắt ngang hàng đang chờ."
+            },
+            {
+              "en": "The soup station closes too early.",
+              "vi": "Quầy súp đóng cửa quá sớm."
+            }
+          ],
+          "answer": "C",
+          "why": "Luồng người trả khay giao với hàng chờ súp, làm đổ đồ ăn."
+        },
+        {
+          "type": "next",
+          "en": "What is Martin asked to do?",
+          "vi": "Martin được nhờ làm gì?",
+          "options": [
+            {
+              "en": "Put up signs on Friday",
+              "vi": "Treo biển chỉ dẫn vào thứ Sáu"
+            },
+            {
+              "en": "Buy trays for the lunchroom",
+              "vi": "Mua khay cho phòng ăn"
+            },
+            {
+              "en": "Move a counter on Monday",
+              "vi": "Chuyển quầy vào thứ Hai"
+            },
+            {
+              "en": "Lead the weekend team",
+              "vi": "Phụ trách đội trực cuối tuần"
+            }
+          ],
+          "answer": "A",
+          "why": "Người nói nhờ Martin treo biển sau bữa trưa thứ Sáu."
+        }
+      ]
+    },
+    {
+      "id": "enmi-p4-01-06",
+      "level": 2,
+      "topic": "Khu lưu trữ nhạc cụ",
+      "speakers": [
+        {
+          "id": "A",
+          "voice": "ca",
+          "g": "m"
+        }
+      ],
+      "talk": "tour",
+      "lines": [
+        {
+          "s": "A",
+          "en": "Our first stop inside the Belland Museum is the instrument storage room.",
+          "vi": "Điểm dừng đầu tiên trong bảo tàng Belland là phòng lưu trữ nhạc cụ."
+        },
+        {
+          "s": "A",
+          "en": "We normally keep this door shut because wooden instruments can crack if the room gets too dry.",
+          "vi": "Bình thường chúng tôi đóng cửa vì nhạc cụ gỗ có thể nứt nếu phòng quá khô."
+        },
+        {
+          "s": "A",
+          "en": "We'll go in six at a time, and I'll close the door between groups.",
+          "vi": "Chúng ta sẽ vào từng nhóm sáu người, và tôi sẽ đóng cửa giữa các lượt."
+        },
+        {
+          "s": "A",
+          "en": "Once inside, look for the harp with a leaf carved into its base.",
+          "vi": "Khi vào trong, hãy tìm cây đàn hạc có hình chiếc lá khắc trên đế."
+        },
+        {
+          "s": "A",
+          "en": "It was made by a local cabinetmaker using wood left over from a furniture order.",
+          "vi": "Một thợ mộc địa phương làm cây đàn từ gỗ thừa của một đơn hàng nội thất."
+        }
+      ],
+      "questions": [
+        {
+          "type": "who_where",
+          "en": "Where is the tour taking place?",
+          "vi": "Chuyến tham quan diễn ra ở đâu?",
+          "options": [
+            {
+              "en": "At a furniture warehouse",
+              "vi": "Tại một kho đồ nội thất"
+            },
+            {
+              "en": "At a museum",
+              "vi": "Tại một bảo tàng"
+            },
+            {
+              "en": "At a music school",
+              "vi": "Tại một trường âm nhạc"
+            },
+            {
+              "en": "At a concert hall",
+              "vi": "Tại một phòng hòa nhạc"
+            }
+          ],
+          "answer": "B",
+          "why": "Người hướng dẫn giới thiệu điểm dừng đầu trong bảo tàng Belland."
+        },
+        {
+          "type": "detail",
+          "en": "Why is the storage room door usually shut?",
+          "vi": "Vì sao cửa phòng lưu trữ thường đóng?",
+          "options": [
+            {
+              "en": "To separate staff from a repair project",
+              "vi": "Để nhân viên tránh khu vực sửa chữa"
+            },
+            {
+              "en": "To keep visitors from hearing a rehearsal",
+              "vi": "Để khách không nghe buổi tập"
+            },
+            {
+              "en": "To keep dust off some new furniture",
+              "vi": "Để đồ nội thất mới không bám bụi"
+            },
+            {
+              "en": "To protect wooden instruments from dry air",
+              "vi": "Để bảo vệ nhạc cụ gỗ khỏi không khí khô"
+            }
+          ],
+          "answer": "D",
+          "why": "Người hướng dẫn nói đồ gỗ có thể nứt nếu không khí trong phòng quá khô."
+        },
+        {
+          "type": "suggest",
+          "en": "Which object are visitors told to look for?",
+          "vi": "Khách được nhắc tìm đồ vật nào?",
+          "options": [
+            {
+              "en": "A cabinet with a glass door",
+              "vi": "Một chiếc tủ có cửa kính"
+            },
+            {
+              "en": "A chair made from recycled wood",
+              "vi": "Một chiếc ghế làm từ gỗ tái sử dụng"
+            },
+            {
+              "en": "A door with a brass handle",
+              "vi": "Một cánh cửa có tay nắm bằng đồng"
+            },
+            {
+              "en": "A harp with a carved leaf",
+              "vi": "Cây đàn hạc có khắc hình lá"
+            }
+          ],
+          "answer": "D",
+          "why": "Chi tiết nhận ra là chiếc lá được khắc ở đế đàn hạc."
+        }
+      ]
+    },
+    {
+      "id": "enmi-p4-01-07",
+      "level": 2,
+      "topic": "Giới thiệu diễn giả về đổi bao bì",
+      "speakers": [
+        {
+          "id": "A",
+          "voice": "uk",
+          "g": "f"
+        }
+      ],
+      "talk": "introduction",
+      "lines": [
+        {
+          "s": "A",
+          "en": "Before the packaging forum begins, I'd like to introduce our first speaker, Lena Tyne.",
+          "vi": "Trước khi diễn đàn về bao bì bắt đầu, tôi xin giới thiệu diễn giả đầu tiên, Lena Tyne."
+        },
+        {
+          "s": "A",
+          "en": "Lena runs the distribution centre for Mallow Foods, which recently switched to reusable shipping crates for its local deliveries.",
+          "vi": "Lena quản lý trung tâm phân phối của Mallow Foods. Công ty gần đây chuyển sang thùng giao hàng dùng nhiều lần cho các chuyến giao trong vùng."
+        },
+        {
+          "s": "A",
+          "en": "She'll explain why the company asked stores to fold the crates before sending them back.",
+          "vi": "Cô ấy sẽ giải thích vì sao công ty yêu cầu cửa hàng gấp thùng trước khi gửi trả."
+        },
+        {
+          "s": "A",
+          "en": "You'll also see the space that change saved on a typical truck.",
+          "vi": "Quý vị cũng sẽ thấy thay đổi đó tiết kiệm được bao nhiêu chỗ trên một chiếc xe tải thông thường."
+        },
+        {
+          "s": "A",
+          "en": "We have a set of crates at the front for you to try folding during the break.",
+          "vi": "Trong giờ nghỉ, quý vị có thể thử gấp bộ thùng chúng tôi đặt ở phía trước."
+        }
+      ],
+      "questions": [
+        {
+          "type": "who_where",
+          "en": "What does Lena Tyne manage?",
+          "vi": "Lena Tyne quản lý nơi nào?",
+          "options": [
+            {
+              "en": "A truck repair garage",
+              "vi": "Một xưởng sửa xe tải"
+            },
+            {
+              "en": "A packaging forum",
+              "vi": "Một diễn đàn về bao bì"
+            },
+            {
+              "en": "A retail store",
+              "vi": "Một cửa hàng bán lẻ"
+            },
+            {
+              "en": "A distribution centre",
+              "vi": "Một trung tâm phân phối"
+            }
+          ],
+          "answer": "D",
+          "why": "Lời giới thiệu nêu cô ấy điều hành trung tâm phân phối của Mallow Foods."
+        },
+        {
+          "type": "detail",
+          "en": "What change did Mallow Foods make?",
+          "vi": "Mallow Foods đã thực hiện thay đổi gì?",
+          "options": [
+            {
+              "en": "It began using reusable crates for local deliveries.",
+              "vi": "Công ty bắt đầu dùng thùng tái sử dụng khi giao hàng trong vùng."
+            },
+            {
+              "en": "It stopped delivering to local stores.",
+              "vi": "Công ty ngừng giao hàng cho cửa hàng trong vùng."
+            },
+            {
+              "en": "It moved its distribution centre closer to stores.",
+              "vi": "Công ty chuyển trung tâm phân phối đến gần cửa hàng hơn."
+            },
+            {
+              "en": "It bought larger delivery trucks.",
+              "vi": "Công ty mua xe giao hàng lớn hơn."
+            }
+          ],
+          "answer": "A",
+          "why": "Bài giới thiệu nói công ty đã chuyển sang “reusable shipping crates”."
+        },
+        {
+          "type": "next",
+          "en": "What can attendees do during the break?",
+          "vi": "Trong giờ nghỉ, người tham dự có thể làm gì?",
+          "options": [
+            {
+              "en": "Visit a loading area",
+              "vi": "Tham quan khu bốc hàng"
+            },
+            {
+              "en": "Drive a delivery truck",
+              "vi": "Lái xe giao hàng"
+            },
+            {
+              "en": "Order boxes for their stores",
+              "vi": "Đặt thùng cho cửa hàng"
+            },
+            {
+              "en": "Practise folding a crate",
+              "vi": "Thử gấp thùng"
+            }
+          ],
+          "answer": "D",
+          "why": "Có bộ thùng ở phía trước để người tham dự thử gấp trong giờ nghỉ."
+        }
+      ]
+    },
+    {
+      "id": "enmi-p4-01-08",
+      "level": 2,
+      "topic": "Bãi xe trong ngày trải nhựa",
+      "speakers": [
+        {
+          "id": "A",
+          "voice": "us",
+          "g": "m"
+        }
+      ],
+      "talk": "announcement",
+      "lines": [
+        {
+          "s": "A",
+          "en": "A notice for visitors to Bracken Civic Centre this Thursday.",
+          "vi": "Xin thông báo cho khách đến trung tâm hành chính Bracken vào thứ Năm này."
+        },
+        {
+          "s": "A",
+          "en": "The main car park will be closed until five while a new surface is laid.",
+          "vi": "Bãi xe chính sẽ đóng đến năm giờ để trải mặt đường mới."
+        },
+        {
+          "s": "A",
+          "en": "If you have an appointment, use the free spaces behind the swimming pool across the road.",
+          "vi": "Nếu có lịch hẹn, quý khách hãy dùng chỗ đỗ miễn phí sau hồ bơi bên kia đường."
+        },
+        {
+          "s": "A",
+          "en": "The pool's front spaces are reserved for its members.",
+          "vi": "Chỗ đỗ phía trước hồ bơi dành riêng cho hội viên."
+        },
+        {
+          "s": "A",
+          "en": "We're putting a temporary sign on Wick Street to point visitors towards the correct entrance.",
+          "vi": "Chúng tôi sẽ đặt biển tạm trên đường Wick để chỉ khách tới đúng lối vào."
+        },
+        {
+          "s": "A",
+          "en": "Vehicles left in the main car park overnight must be moved before seven on Thursday morning.",
+          "vi": "Xe để qua đêm ở bãi chính phải được chuyển đi trước bảy giờ sáng thứ Năm."
+        }
+      ],
+      "questions": [
+        {
+          "type": "gist",
+          "en": "Why is this notice being issued?",
+          "vi": "Thông báo này được đưa ra vì lý do gì?",
+          "options": [
+            {
+              "en": "To report a change in appointment fees",
+              "vi": "Để báo thay đổi phí đặt lịch"
+            },
+            {
+              "en": "To announce a new swimming membership",
+              "vi": "Để thông báo gói hội viên bơi mới"
+            },
+            {
+              "en": "To explain a temporary parking change",
+              "vi": "Để thông báo chỗ đỗ xe tạm thời"
+            },
+            {
+              "en": "To advertise a road resurfacing company",
+              "vi": "Để quảng cáo công ty trải mặt đường"
+            }
+          ],
+          "answer": "C",
+          "why": "Bãi chính đóng để trải mặt đường, nên khách cần đỗ ở bãi khác."
+        },
+        {
+          "type": "detail",
+          "en": "Who may use the spaces in front of the swimming pool?",
+          "vi": "Ai được dùng chỗ đỗ phía trước hồ bơi?",
+          "options": [
+            {
+              "en": "Drivers leaving cars overnight",
+              "vi": "Tài xế gửi xe qua đêm"
+            },
+            {
+              "en": "Pool members",
+              "vi": "Hội viên hồ bơi"
+            },
+            {
+              "en": "All civic centre visitors",
+              "vi": "Mọi khách đến trung tâm hành chính"
+            },
+            {
+              "en": "The resurfacing crew",
+              "vi": "Đội trải mặt đường"
+            }
+          ],
+          "answer": "B",
+          "why": "Chỗ phía trước được dành riêng cho hội viên hồ bơi."
+        },
+        {
+          "type": "next",
+          "en": "What must overnight parkers do by seven on Thursday morning?",
+          "vi": "Người gửi xe qua đêm phải làm gì trước bảy giờ sáng thứ Năm?",
+          "options": [
+            {
+              "en": "Renew a pool membership",
+              "vi": "Gia hạn thẻ hội viên hồ bơi"
+            },
+            {
+              "en": "Remove their cars from the main lot",
+              "vi": "Đưa xe ra khỏi bãi chính"
+            },
+            {
+              "en": "Report to the appointment desk",
+              "vi": "Đến trình diện tại quầy hẹn"
+            },
+            {
+              "en": "Put a sign on Wick Street",
+              "vi": "Đặt biển báo trên đường Wick"
+            }
+          ],
+          "answer": "B",
+          "why": "Cuối thông báo yêu cầu dời xe để qua đêm trước bảy giờ."
+        }
+      ]
+    },
+    {
+      "id": "enmi-p4-01-09",
+      "level": 3,
+      "topic": "Bản mẫu bìa sách",
+      "speakers": [
+        {
+          "id": "A",
+          "voice": "ca",
+          "g": "f"
+        }
+      ],
+      "talk": "voicemail",
+      "lines": [
+        {
+          "s": "A",
+          "en": "Hi, Andre. It's Bea at Holburn Press, calling about the jacket for your cookbook.",
+          "vi": "Chào Andre. Bea ở nhà in Holburn đây, tôi gọi về bìa áo cho sách nấu ăn của anh."
+        },
+        {
+          "s": "A",
+          "en": "We've printed a sample using the textured stock you chose.",
+          "vi": "Chúng tôi đã in một bản mẫu bằng loại giấy có vân anh chọn."
+        },
+        {
+          "s": "A",
+          "en": "The dark green title is hard to read against the cover photo, especially near the top.",
+          "vi": "Tiêu đề xanh đậm khó đọc trên nền ảnh bìa, nhất là ở phía trên."
+        },
+        {
+          "s": "A",
+          "en": "We've only printed one, so we're not locked in yet.",
+          "vi": "Chúng tôi mới in một bản nên vẫn còn chỉnh được."
+        },
+        {
+          "s": "A",
+          "en": "I can send you two versions with lighter lettering before lunch.",
+          "vi": "Tôi có thể gửi anh hai phiên bản chữ sáng hơn trước giờ trưa."
+        },
+        {
+          "s": "A",
+          "en": "Call me once you've opened the files, and we'll choose which one goes on the sample for the book fair.",
+          "vi": "Khi mở được tệp, anh gọi lại để mình chọn bản đưa vào mẫu sách đem tới hội sách nhé."
+        }
+      ],
+      "questions": [
+        {
+          "type": "detail",
+          "en": "What problem does Bea report with the sample?",
+          "vi": "Bea báo bản mẫu có vấn đề gì?",
+          "options": [
+            {
+              "en": "The jacket does not fit the book.",
+              "vi": "Bìa áo không vừa cuốn sách."
+            },
+            {
+              "en": "The cover photograph is blurred.",
+              "vi": "Ảnh bìa bị nhòe."
+            },
+            {
+              "en": "The title is difficult to read.",
+              "vi": "Tiêu đề khó đọc."
+            },
+            {
+              "en": "The publisher's name is missing.",
+              "vi": "Tên nhà xuất bản bị thiếu."
+            }
+          ],
+          "answer": "C",
+          "why": "Bea nói tiêu đề xanh đậm chìm trên nền ảnh bìa."
+        },
+        {
+          "type": "intent",
+          "en": "What does Bea mean by \"we're not locked in yet\"?",
+          "vi": "Bea có ý gì khi nói “vẫn còn chỉnh được”?",
+          "options": [
+            {
+              "en": "The book fair has not opened yet.",
+              "vi": "Hội sách vẫn chưa mở cửa."
+            },
+            {
+              "en": "The jacket design can still be changed.",
+              "vi": "Thiết kế bìa vẫn có thể thay đổi."
+            },
+            {
+              "en": "The print shop has not closed yet.",
+              "vi": "Nhà in vẫn chưa đóng cửa."
+            },
+            {
+              "en": "The book has no confirmed retail price.",
+              "vi": "Cuốn sách chưa chốt giá bán lẻ."
+            }
+          ],
+          "answer": "B",
+          "why": "Mới in một bản thử nên vẫn có thể đổi chữ trước khi in bản đem đi hội sách."
+        },
+        {
+          "type": "next",
+          "en": "What is Andre asked to do after viewing the files?",
+          "vi": "Andre được nhờ làm gì sau khi xem tệp?",
+          "options": [
+            {
+              "en": "Print copies for the fair",
+              "vi": "In các bản để đem tới hội sách"
+            },
+            {
+              "en": "Order more of the textured paper",
+              "vi": "Đặt thêm giấy có vân"
+            },
+            {
+              "en": "Send photos of his recipes",
+              "vi": "Gửi ảnh các món trong sách"
+            },
+            {
+              "en": "Phone Bea to discuss a choice",
+              "vi": "Gọi Bea để bàn xem chọn bản nào"
+            }
+          ],
+          "answer": "D",
+          "why": "Bea yêu cầu gọi lại sau khi mở tệp để cùng chọn phiên bản."
+        }
+      ]
+    },
+    {
+      "id": "enmi-p4-01-10",
+      "level": 3,
+      "topic": "Khóa học sửa xe lưu động",
+      "speakers": [
+        {
+          "id": "A",
+          "voice": "au",
+          "g": "m"
+        }
+      ],
+      "talk": "advertisement",
+      "lines": [
+        {
+          "s": "A",
+          "en": "A flat tire needn't end your ride if you know how to change the inner tube.",
+          "vi": "Xẹp lốp không nhất thiết làm bạn phải dừng chuyến đi nếu biết cách thay săm."
+        },
+        {
+          "s": "A",
+          "en": "The instructors at Alder Cycle Lab bring repair classes to office parks and community centres.",
+          "vi": "Giảng viên của Alder Cycle Lab mang lớp sửa xe đến các khu văn phòng và trung tâm cộng đồng."
+        },
+        {
+          "s": "A",
+          "en": "For our next session at Flembley Hall, we'll provide practice wheels, so leave your own bicycle at home.",
+          "vi": "Buổi tới tại hội trường Flembley có bánh xe để thực hành, nên bạn cứ để xe đạp ở nhà."
+        },
+        {
+          "s": "A",
+          "en": "A local shop is lending us tools, which means you'll only need to bring clothes you don't mind getting dirty.",
+          "vi": "Một cửa hàng trong vùng cho chúng tôi mượn dụng cụ, nên bạn chỉ cần mặc đồ không ngại bị bẩn."
+        },
+        {
+          "s": "A",
+          "en": "The fee includes a spare inner tube to take away.",
+          "vi": "Học phí đã bao gồm một chiếc săm dự phòng để mang về."
+        }
+      ],
+      "questions": [
+        {
+          "type": "gist",
+          "en": "What is Alder Cycle Lab promoting?",
+          "vi": "Alder Cycle Lab đang quảng bá dịch vụ gì?",
+          "options": [
+            {
+              "en": "A service collecting bicycles for repairs",
+              "vi": "Dịch vụ đến lấy xe đạp đem sửa"
+            },
+            {
+              "en": "A practical bicycle repair lesson",
+              "vi": "Một buổi thực hành sửa xe đạp"
+            },
+            {
+              "en": "A sale of secondhand bicycles",
+              "vi": "Đợt bán xe đạp đã qua sử dụng"
+            },
+            {
+              "en": "A tour of office parks by bicycle",
+              "vi": "Chuyến đạp xe tham quan các khu văn phòng"
+            }
+          ],
+          "answer": "B",
+          "why": "Alder đưa các lớp thực hành sửa xe tới nhiều địa điểm, buổi kế tiếp ở Flembley."
+        },
+        {
+          "type": "detail",
+          "en": "Why are participants told to leave their bicycles at home?",
+          "vi": "Vì sao người tham dự được dặn để xe đạp ở nhà?",
+          "options": [
+            {
+              "en": "Wheels will be available for practice.",
+              "vi": "Sẽ có bánh xe để thực hành."
+            },
+            {
+              "en": "Bicycles must first be checked at a shop.",
+              "vi": "Xe đạp phải được kiểm tra ở cửa hàng trước."
+            },
+            {
+              "en": "Participants will travel by bus.",
+              "vi": "Người tham dự sẽ đi xe buýt."
+            },
+            {
+              "en": "The hall cannot store bicycles overnight.",
+              "vi": "Hội trường không giữ được xe qua đêm."
+            }
+          ],
+          "answer": "A",
+          "why": "Lớp cung cấp bánh xe tập thay săm nên học viên không cần mang xe."
+        },
+        {
+          "type": "detail",
+          "en": "What does the price of the class include?",
+          "vi": "Học phí bao gồm món gì?",
+          "options": [
+            {
+              "en": "A new bicycle wheel",
+              "vi": "Một bánh xe đạp mới"
+            },
+            {
+              "en": "A change of work clothes",
+              "vi": "Một bộ đồ lao động để thay"
+            },
+            {
+              "en": "An inner tube to take home",
+              "vi": "Một chiếc săm để mang về"
+            },
+            {
+              "en": "A toolkit to keep",
+              "vi": "Một bộ dụng cụ được mang về"
+            }
+          ],
+          "answer": "C",
+          "why": "Người nói cho biết học phí gồm một chiếc săm dự phòng mang về."
+        }
+      ]
+    },
+    {
+      "id": "enmi-p4-01-11",
+      "level": 3,
+      "topic": "Họp thử lịch nhận hàng",
+      "speakers": [
+        {
+          "id": "A",
+          "voice": "uk",
+          "g": "m"
+        }
+      ],
+      "talk": "meeting excerpt",
+      "lines": [
+        {
+          "s": "A",
+          "en": "Before we discuss next month's staffing, let's look at the results from the trial at the north loading bay.",
+          "vi": "Trước khi bàn lịch nhân sự tháng tới, ta xem kết quả thử nghiệm ở khu bốc hàng phía bắc."
+        },
+        {
+          "s": "A",
+          "en": "We offered suppliers specific arrival times rather than asking them to come any time before noon.",
+          "vi": "Chúng ta hẹn từng nhà cung cấp vào giờ cụ thể thay vì để họ đến lúc nào cũng được trước trưa."
+        },
+        {
+          "s": "A",
+          "en": "Drivers waited an average of eight minutes, compared with twenty under the old system.",
+          "vi": "Trung bình tài xế chờ tám phút, so với hai mươi phút theo cách cũ."
+        },
+        {
+          "s": "A",
+          "en": "That's worth building on.",
+          "vi": "Kết quả đó đáng để phát huy."
+        },
+        {
+          "s": "A",
+          "en": "We'll keep scheduled arrivals in the north bay and introduce them in the west bay next month.",
+          "vi": "Ta sẽ giữ lịch hẹn ở khu phía bắc và áp dụng thêm ở khu phía tây vào tháng tới."
+        },
+        {
+          "s": "A",
+          "en": "Tariq, please ask the west bay team what times would work around their breaks.",
+          "vi": "Tariq, anh hỏi đội khu phía tây xem khung giờ nào phù hợp với giờ nghỉ của họ nhé."
+        }
+      ],
+      "questions": [
+        {
+          "type": "detail",
+          "en": "What result was reported for the north bay?",
+          "vi": "Kết quả nào được báo cáo ở khu bốc hàng phía bắc?",
+          "options": [
+            {
+              "en": "More suppliers arrived before dawn.",
+              "vi": "Nhiều nhà cung cấp đến trước rạng sáng hơn."
+            },
+            {
+              "en": "Drivers spent less time waiting.",
+              "vi": "Tài xế mất ít thời gian chờ hơn."
+            },
+            {
+              "en": "Workers took shorter breaks.",
+              "vi": "Nhân viên nghỉ giải lao ngắn hơn."
+            },
+            {
+              "en": "The bay processed fewer orders.",
+              "vi": "Khu bốc hàng xử lý ít đơn hơn."
+            }
+          ],
+          "answer": "B",
+          "why": "Thời gian chờ trung bình giảm từ hai mươi xuống tám phút."
+        },
+        {
+          "type": "intent",
+          "en": "What does the speaker mean by \"That's worth building on\"?",
+          "vi": "Người nói có ý gì khi nói “Kết quả đó đáng để phát huy”?",
+          "options": [
+            {
+              "en": "The results need to be reviewed again.",
+              "vi": "Cần xem xét lại kết quả."
+            },
+            {
+              "en": "A new loading bay should be built.",
+              "vi": "Nên xây một khu bốc hàng mới."
+            },
+            {
+              "en": "The original delivery hours should return.",
+              "vi": "Nên quay về khung giờ giao hàng cũ."
+            },
+            {
+              "en": "The scheduling trial should be extended.",
+              "vi": "Nên mở rộng việc áp dụng lịch hẹn."
+            }
+          ],
+          "answer": "D",
+          "why": "Chờ ít hơn là kết quả tốt, nên người nói sẽ áp dụng lịch hẹn sang khu phía tây."
+        },
+        {
+          "type": "next",
+          "en": "What task does Tariq receive?",
+          "vi": "Tariq được giao việc gì?",
+          "options": [
+            {
+              "en": "Calculate the savings from the trial",
+              "vi": "Tính khoản tiết kiệm từ đợt thử nghiệm"
+            },
+            {
+              "en": "Write next month's staffing plan",
+              "vi": "Soạn kế hoạch nhân sự tháng tới"
+            },
+            {
+              "en": "Find suitable times with a team",
+              "vi": "Trao đổi với một nhóm để chọn giờ phù hợp"
+            },
+            {
+              "en": "Call every driver with a new time",
+              "vi": "Gọi từng tài xế để báo giờ mới"
+            }
+          ],
+          "answer": "C",
+          "why": "Tariq cần hỏi đội phía tây về các giờ phù hợp với lịch nghỉ."
+        }
+      ]
+    },
+    {
+      "id": "enmi-p4-01-12",
+      "level": 3,
+      "topic": "Chuyến tham quan xưởng rang",
+      "speakers": [
+        {
+          "id": "A",
+          "voice": "us",
+          "g": "f"
+        }
+      ],
+      "talk": "tour",
+      "lines": [
+        {
+          "s": "A",
+          "en": "We'll begin in the tasting room while the roaster warms up.",
+          "vi": "Chúng ta sẽ bắt đầu ở phòng thử cà phê trong lúc máy rang nóng lên."
+        },
+        {
+          "s": "A",
+          "en": "Each cup on the counter contains beans from the same farm, roasted for a different length of time.",
+          "vi": "Mỗi cốc trên quầy dùng hạt từ cùng một nông trại, nhưng thời gian rang khác nhau."
+        },
+        {
+          "s": "A",
+          "en": "Start with the cup beside the white card, so the strongest sample doesn't spoil your first impression of the others.",
+          "vi": "Hãy bắt đầu với cốc cạnh thẻ trắng để vị đậm nhất không lấn át cảm nhận ban đầu về các mẫu còn lại."
+        },
+        {
+          "s": "A",
+          "en": "You might want to pace yourselves.",
+          "vi": "Mọi người cứ từ từ nếm nhé."
+        },
+        {
+          "s": "A",
+          "en": "After the tasting, we'll go downstairs to see how the roasting drums are cleaned between batches.",
+          "vi": "Sau khi thử xong, ta sẽ xuống tầng dưới xem cách vệ sinh trống rang giữa các mẻ."
+        }
+      ],
+      "questions": [
+        {
+          "type": "detail",
+          "en": "How do the coffee samples differ?",
+          "vi": "Các mẫu cà phê khác nhau ở điểm nào?",
+          "options": [
+            {
+              "en": "They were roasted for different amounts of time.",
+              "vi": "Chúng được rang trong những khoảng thời gian khác nhau."
+            },
+            {
+              "en": "They came from different farms.",
+              "vi": "Chúng đến từ các nông trại khác nhau."
+            },
+            {
+              "en": "They contain different kinds of milk.",
+              "vi": "Chúng chứa các loại sữa khác nhau."
+            },
+            {
+              "en": "They were brewed in different rooms.",
+              "vi": "Chúng được pha ở những phòng khác nhau."
+            }
+          ],
+          "answer": "A",
+          "why": "Hạt cùng nông trại nhưng mỗi mẫu có thời gian rang khác nhau."
+        },
+        {
+          "type": "intent",
+          "en": "What does the guide mean by \"You might want to pace yourselves\"?",
+          "vi": "Hướng dẫn viên có ý gì khi nói “Mọi người cứ từ từ nếm nhé”?",
+          "options": [
+            {
+              "en": "Visitors need to walk faster downstairs.",
+              "vi": "Khách cần đi xuống cầu thang nhanh hơn."
+            },
+            {
+              "en": "Visitors should finish before the roaster heats up.",
+              "vi": "Khách nên nếm xong trước khi máy nóng."
+            },
+            {
+              "en": "Visitors need to join separate tasting groups.",
+              "vi": "Khách cần chia nhóm thử riêng."
+            },
+            {
+              "en": "Visitors should take their time sampling the coffee.",
+              "vi": "Khách nên thong thả nếm cà phê."
+            }
+          ],
+          "answer": "D",
+          "why": "“Pace yourselves” khuyên nếm từ tốn vì có nhiều mẫu khác nhau để phân biệt."
+        },
+        {
+          "type": "next",
+          "en": "What will visitors see after the tasting?",
+          "vi": "Sau khi thử cà phê, khách sẽ xem gì?",
+          "options": [
+            {
+              "en": "How the beans are picked",
+              "vi": "Cách hái hạt cà phê"
+            },
+            {
+              "en": "How the cups are labelled",
+              "vi": "Cách dán nhãn lên cốc"
+            },
+            {
+              "en": "How the coffee is sold online",
+              "vi": "Cách bán cà phê trực tuyến"
+            },
+            {
+              "en": "How the roasting equipment is cleaned",
+              "vi": "Cách vệ sinh thiết bị rang"
+            }
+          ],
+          "answer": "D",
+          "why": "Họ sẽ xuống tầng dưới xem cách vệ sinh trống rang giữa các mẻ."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2541 @@
+{
+  "testId": "study4-7008",
+  "audioSha256": "08a0b2b5fc795c2b35d66f4bee66f9a0c8df4beb09927d0e07a9d09760af1ddf",
+  "q": {
+    "1": {
+      "choices": {
+        "A": {
+          "start": 60.22,
+          "end": 62.82
+        },
+        "B": {
+          "start": 64.3,
+          "end": 66.42
+        },
+        "C": {
+          "start": 68,
+          "end": 70.62
+        },
+        "D": {
+          "start": 72.12,
+          "end": 74.89999999999999
+        }
+      }
+    },
+    "2": {
+      "choices": {
+        "A": {
+          "start": 84.64,
+          "end": 87.36
+        },
+        "B": {
+          "start": 88.8,
+          "end": 91.84
+        },
+        "C": {
+          "start": 93.44,
+          "end": 96.1
+        },
+        "D": {
+          "start": 97.75999999999999,
+          "end": 100.72
+        }
+      }
+    },
+    "3": {
+      "choices": {
+        "A": {
+          "start": 110.6,
+          "end": 114
+        },
+        "B": {
+          "start": 115.7,
+          "end": 118.38
+        },
+        "C": {
+          "start": 119.86,
+          "end": 122.86
+        },
+        "D": {
+          "start": 124.44,
+          "end": 126.82
+        }
+      }
+    },
+    "4": {
+      "choices": {
+        "A": {
+          "start": 136.46,
+          "end": 139.4
+        },
+        "B": {
+          "start": 140.85999999999999,
+          "end": 143.38
+        },
+        "C": {
+          "start": 144.9,
+          "end": 147.44
+        },
+        "D": {
+          "start": 148.8,
+          "end": 151.18
+        }
+      }
+    },
+    "5": {
+      "choices": {
+        "D": {
+          "start": 174.22,
+          "end": 177
+        }
+      }
+    },
+    "6": {
+      "choices": {
+        "A": {
+          "start": 186.67,
+          "end": 189.15
+        },
+        "B": {
+          "start": 190.69,
+          "end": 193.37
+        },
+        "C": {
+          "start": 194.85,
+          "end": 197.81
+        },
+        "D": {
+          "start": 199.37,
+          "end": 201.55
+        }
+      }
+    },
+    "7": {
+      "question": {
+        "start": 234.94,
+        "end": 238.44
+      },
+      "choices": {
+        "A": {
+          "start": 240,
+          "end": 241.88
+        },
+        "B": {
+          "start": 243.56,
+          "end": 246.5
+        },
+        "C": {
+          "start": 247.98,
+          "end": 250.18
+        }
+      }
+    },
+    "8": {
+      "question": {
+        "start": 256.18,
+        "end": 260.74
+      },
+      "choices": {
+        "A": {
+          "start": 261.68,
+          "end": 264.64000000000004
+        },
+        "B": {
+          "start": 265.4,
+          "end": 268.1
+        },
+        "C": {
+          "start": 268.84,
+          "end": 271.28000000000003
+        }
+      }
+    },
+    "9": {
+      "question": {
+        "start": 276.98,
+        "end": 280.02000000000004
+      },
+      "choices": {
+        "B": {
+          "start": 284.06,
+          "end": 286.88
+        },
+        "C": {
+          "start": 288.14,
+          "end": 289.90000000000003
+        }
+      }
+    },
+    "10": {
+      "question": {
+        "start": 295.71999999999997,
+        "end": 298.56
+      },
+      "choices": {
+        "A": {
+          "start": 300.26,
+          "end": 303.24
+        },
+        "B": {
+          "start": 304.96,
+          "end": 307.38
+        },
+        "C": {
+          "start": 309.16,
+          "end": 311
+        }
+      }
+    },
+    "11": {
+      "question": {
+        "start": 316.69,
+        "end": 319.55
+      },
+      "choices": {
+        "A": {
+          "start": 321.15,
+          "end": 323.47
+        },
+        "B": {
+          "start": 324.83,
+          "end": 326.81
+        },
+        "C": {
+          "start": 328.29,
+          "end": 330.85
+        }
+      }
+    },
+    "12": {
+      "question": {
+        "start": 336.985,
+        "end": 340.29
+      },
+      "choices": {
+        "A": {
+          "start": 341.95,
+          "end": 343.93
+        },
+        "B": {
+          "start": 345.57,
+          "end": 347.83000000000004
+        },
+        "C": {
+          "start": 349.17,
+          "end": 351.59000000000003
+        }
+      }
+    },
+    "13": {
+      "question": {
+        "start": 357.87,
+        "end": 360.59000000000003
+      },
+      "choices": {
+        "A": {
+          "start": 362.27,
+          "end": 364.41
+        },
+        "B": {
+          "start": 365.93,
+          "end": 367.85
+        },
+        "C": {
+          "start": 369.31,
+          "end": 371.99
+        }
+      }
+    },
+    "14": {
+      "question": {
+        "start": 377.7,
+        "end": 380.56
+      },
+      "choices": {
+        "A": {
+          "start": 382.38,
+          "end": 384.8
+        },
+        "B": {
+          "start": 386.54,
+          "end": 388.58000000000004
+        },
+        "C": {
+          "start": 390.04,
+          "end": 393.44
+        }
+      }
+    },
+    "15": {
+      "question": {
+        "start": 399.21999999999997,
+        "end": 401.94
+      },
+      "choices": {
+        "A": {
+          "start": 402.96,
+          "end": 406.72
+        },
+        "B": {
+          "start": 407.6,
+          "end": 410.48
+        },
+        "C": {
+          "start": 411.44,
+          "end": 413.86
+        }
+      }
+    },
+    "16": {
+      "question": {
+        "start": 419.58,
+        "end": 422.38
+      },
+      "choices": {
+        "A": {
+          "start": 423.52,
+          "end": 426.68
+        },
+        "B": {
+          "start": 427.62,
+          "end": 431.02000000000004
+        },
+        "C": {
+          "start": 432.46,
+          "end": 434.5
+        }
+      }
+    },
+    "17": {
+      "question": {
+        "start": 440.36,
+        "end": 442.84000000000003
+      },
+      "choices": {
+        "A": {
+          "start": 443.9,
+          "end": 446.96000000000004
+        },
+        "B": {
+          "start": 447.74,
+          "end": 450.56
+        },
+        "C": {
+          "start": 451.34,
+          "end": 454.20000000000005
+        }
+      }
+    },
+    "18": {
+      "question": {
+        "start": 460.06,
+        "end": 463.26000000000005
+      },
+      "choices": {
+        "A": {
+          "start": 464.62,
+          "end": 467.72
+        },
+        "B": {
+          "start": 469.2,
+          "end": 472.04
+        },
+        "C": {
+          "start": 473.62,
+          "end": 476.16
+        }
+      }
+    },
+    "19": {
+      "question": {
+        "start": 482.46,
+        "end": 485.71000000000004
+      },
+      "choices": {
+        "A": {
+          "start": 487.45,
+          "end": 489.87
+        },
+        "B": {
+          "start": 491.95,
+          "end": 494.03000000000003
+        },
+        "C": {
+          "start": 497.21,
+          "end": 499.81
+        }
+      }
+    },
+    "20": {
+      "question": {
+        "start": 505.58,
+        "end": 508.78000000000003
+      },
+      "choices": {
+        "A": {
+          "start": 510.3,
+          "end": 512.46
+        },
+        "B": {
+          "start": 514.0400000000001,
+          "end": 515.9200000000001
+        },
+        "C": {
+          "start": 517.4000000000001,
+          "end": 519.4
+        }
+      }
+    },
+    "21": {
+      "question": {
+        "start": 525.4200000000001,
+        "end": 528.4
+      },
+      "choices": {
+        "A": {
+          "start": 530.12,
+          "end": 532.0400000000001
+        },
+        "B": {
+          "start": 533.44,
+          "end": 535.48
+        },
+        "C": {
+          "start": 536.6,
+          "end": 539.26
+        }
+      }
+    },
+    "22": {
+      "question": {
+        "start": 545.81,
+        "end": 548.34
+      },
+      "choices": {
+        "A": {
+          "start": 550,
+          "end": 552.86
+        },
+        "B": {
+          "start": 554.32,
+          "end": 557.0600000000001
+        },
+        "C": {
+          "start": 558.5600000000001,
+          "end": 561.7
+        }
+      }
+    },
+    "23": {
+      "question": {
+        "start": 568.525,
+        "end": 570.65
+      },
+      "choices": {
+        "A": {
+          "start": 572.23,
+          "end": 575.1700000000001
+        },
+        "B": {
+          "start": 576.7700000000001,
+          "end": 579.39
+        },
+        "C": {
+          "start": 581.0500000000001,
+          "end": 583.19
+        }
+      }
+    },
+    "24": {
+      "question": {
+        "start": 589.5,
+        "end": 592.46
+      },
+      "choices": {
+        "A": {
+          "start": 594.12,
+          "end": 597.1
+        },
+        "B": {
+          "start": 598.5400000000001,
+          "end": 601.4
+        },
+        "C": {
+          "start": 603.34,
+          "end": 605.46
+        }
+      }
+    },
+    "25": {
+      "question": {
+        "start": 611.2800000000001,
+        "end": 614.82
+      },
+      "choices": {
+        "A": {
+          "start": 616.46,
+          "end": 618.2
+        },
+        "B": {
+          "start": 620.1400000000001,
+          "end": 622.1
+        },
+        "C": {
+          "start": 623.9000000000001,
+          "end": 626.16
+        }
+      }
+    },
+    "26": {
+      "question": {
+        "start": 633.065,
+        "end": 635.22
+      },
+      "choices": {
+        "A": {
+          "start": 637.08,
+          "end": 639.88
+        },
+        "B": {
+          "start": 641.34,
+          "end": 643.9
+        },
+        "C": {
+          "start": 645.4200000000001,
+          "end": 648
+        }
+      }
+    },
+    "27": {
+      "question": {
+        "start": 654.635,
+        "end": 656.6
+      },
+      "choices": {
+        "A": {
+          "start": 658.2800000000001,
+          "end": 660.46
+        },
+        "B": {
+          "start": 662,
+          "end": 663.76
+        },
+        "C": {
+          "start": 665,
+          "end": 666.9
+        }
+      }
+    },
+    "28": {
+      "question": {
+        "start": 673.07,
+        "end": 677.2900000000001
+      },
+      "choices": {
+        "A": {
+          "start": 678.85,
+          "end": 680.99
+        },
+        "B": {
+          "start": 682.8100000000001,
+          "end": 684.79
+        },
+        "C": {
+          "start": 686.61,
+          "end": 688.89
+        }
+      }
+    },
+    "29": {
+      "question": {
+        "start": 694.8800000000001,
+        "end": 697.24
+      },
+      "choices": {
+        "A": {
+          "start": 698.9200000000001,
+          "end": 700.5600000000001
+        },
+        "B": {
+          "start": 702.08,
+          "end": 704.12
+        },
+        "C": {
+          "start": 705.6400000000001,
+          "end": 707.8000000000001
+        }
+      }
+    },
+    "30": {
+      "question": {
+        "start": 713.62,
+        "end": 717.1
+      },
+      "choices": {
+        "A": {
+          "start": 719.1400000000001,
+          "end": 720.88
+        },
+        "B": {
+          "start": 722.5200000000001,
+          "end": 724.64
+        },
+        "C": {
+          "start": 726.08,
+          "end": 728.9
+        }
+      }
+    },
+    "31": {
+      "question": {
+        "start": 735.37,
+        "end": 737.58
+      },
+      "choices": {
+        "A": {
+          "start": 739.1,
+          "end": 741.64
+        },
+        "B": {
+          "start": 743.0400000000001,
+          "end": 745.66
+        },
+        "C": {
+          "start": 747.08,
+          "end": 749.02
+        }
+      }
+    },
+    "32": {
+      "content": {
+        "start": 787.7,
+        "end": 837.1800000000001
+      },
+      "lines": [
+        {
+          "en": "Two families with tents stopped me while I was opening the shower building.",
+          "start": 787.76,
+          "end": 792.06
+        },
+        {
+          "en": "They arrived after dark and circled the loop road looking for their spot.",
+          "start": 792.48,
+          "end": 797.12
+        },
+        {
+          "en": "The office closes at six, so anyone checking in later can't pick up a site number or a map.",
+          "start": 797.86,
+          "end": 803.98
+        },
+        {
+          "en": "It's happened three nights already, ever since bookings moved online.",
+          "start": 804.54,
+          "end": 808.84
+        },
+        {
+          "en": "Could we keep the front counter open until nine?",
+          "start": 809.6,
+          "end": 812.26
+        },
+        {
+          "en": "Nobody's free for evening hours, and the staffing budget won't cover it.",
+          "start": 813.12,
+          "end": 817.22
+        },
+        {
+          "en": "Then let's put a locking box by the entrance sign.",
+          "start": 817.76,
+          "end": 820.9
+        },
+        {
+          "en": "One envelope per late arrival, with the site number and a map inside.",
+          "start": 821.24,
+          "end": 825.72
+        },
+        {
+          "en": "That could work.",
+          "start": 825.72,
+          "end": 827.46
+        },
+        {
+          "en": "I'll find out what a box costs.",
+          "start": 827.74,
+          "end": 829.68
+        },
+        {
+          "en": "Oscar, can you make up tonight's envelopes before you finish?",
+          "start": 830.06,
+          "end": 833.14
+        },
+        {
+          "en": "Sure, I'll do those now and leave them at the counter.",
+          "start": 833.82,
+          "end": 837.08
+        }
+      ],
+      "question": {
+        "start": 839.82,
+        "end": 842.24
+      }
+    },
+    "33": {
+      "question": {
+        "start": 850.9100000000001,
+        "end": 853.45
+      }
+    },
+    "34": {
+      "question": {
+        "start": 862.1,
+        "end": 865.1
+      }
+    },
+    "35": {
+      "content": {
+        "start": 878.76,
+        "end": 918.88
+      },
+      "lines": [
+        {
+          "en": "Swimmers in the lap lanes keep asking me whether they have to reserve a lane, and I couldn't tell them.",
+          "start": 878.76,
+          "end": 884.68
+        },
+        {
+          "en": "Someone asked me that before I finished my shift this morning.",
+          "start": 884.68,
+          "end": 888.18
+        },
+        {
+          "en": "I said busy evenings only, but I was guessing.",
+          "start": 888.18,
+          "end": 891.88
+        },
+        {
+          "en": "An instructor ropes off half the pool each morning.",
+          "start": 891.88,
+          "end": 894.84
+        },
+        {
+          "en": "People probably think lanes have to be booked.",
+          "start": 894.84,
+          "end": 897.58
+        },
+        {
+          "en": "I don't want to send swimmers away with a wrong answer.",
+          "start": 897.58,
+          "end": 900.68
+        },
+        {
+          "en": "So when I finish my shift, I'll stop at the main office and get the rule in writing.",
+          "start": 900.68,
+          "end": 905.74
+        },
+        {
+          "en": "Meanwhile, should we print a sheet ourselves and tape it to the entrance doors?",
+          "start": 905.74,
+          "end": 909.76
+        },
+        {
+          "en": "Then have the office add it to the session schedules.",
+          "start": 914.36,
+          "end": 917.2
+        },
+        {
+          "en": "I'll ask about both.",
+          "start": 917.2,
+          "end": 918.88
+        }
+      ],
+      "question": {
+        "start": 921.34,
+        "end": 923.66
+      }
+    },
+    "36": {
+      "question": {
+        "start": 932.5600000000001,
+        "end": 935.2
+      }
+    },
+    "37": {
+      "question": {
+        "start": 944.09,
+        "end": 950.87
+      }
+    },
+    "38": {
+      "content": {
+        "start": 962.6600000000001,
+        "end": 1005.66
+      },
+      "lines": [
+        {
+          "en": "Customers keep asking whether a delivery is ours.",
+          "start": 962.72,
+          "end": 965.72
+        },
+        {
+          "en": "Our vans have nothing on them.",
+          "start": 966,
+          "end": 967.64
+        },
+        {
+          "en": "Talbot Signs sent an estimate for lettering the fleet, and I want to go ahead.",
+          "start": 968.4,
+          "end": 972.52
+        },
+        {
+          "en": "Newspaper ads didn't help.",
+          "start": 973.08,
+          "end": 974.68
+        },
+        {
+          "en": "Cost isn't the issue, but our vans are out on routes from morning until late afternoon every day, and Talbot keeps one a full working day.",
+          "start": 975.1,
+          "end": 983.04
+        },
+        {
+          "en": "I thought of the van in for break repairs, but it's back tomorrow.",
+          "start": 983.28,
+          "end": 986.62
+        },
+        {
+          "en": "Could we do one at a time, dropped off after our last route and collected in the morning?",
+          "start": 987.02,
+          "end": 992.08
+        },
+        {
+          "en": "Would Talbot take one after hours?",
+          "start": 992.36,
+          "end": 994.56
+        },
+        {
+          "en": "The larger vans may take longer.",
+          "start": 994.82,
+          "end": 997.04
+        },
+        {
+          "en": "One a week overnight, on our lightest day, could work.",
+          "start": 997.64,
+          "end": 1000.54
+        },
+        {
+          "en": "Before I tell the drivers, find out whether Talbot can finish one van in a single night.",
+          "start": 1000.78,
+          "end": 1005.56
+        }
+      ],
+      "question": {
+        "start": 1007.8000000000001,
+        "end": 1010.36
+      }
+    },
+    "39": {
+      "question": {
+        "start": 1019.07,
+        "end": 1020.95
+      }
+    },
+    "40": {
+      "question": {
+        "start": 1029.51,
+        "end": 1033.05
+      }
+    },
+    "41": {
+      "content": {
+        "start": 1044.96,
+        "end": 1094.08
+      },
+      "lines": [
+        {
+          "en": "Hi, I'm hoping someone here can take a look at this mixer.",
+          "start": 1044.96,
+          "end": 1048.68
+        },
+        {
+          "en": "It quit on me yesterday.",
+          "start": 1048.98,
+          "end": 1050.4
+        },
+        {
+          "en": "I've bought small parts at your counter before, so I started here.",
+          "start": 1050.8,
+          "end": 1054.78
+        },
+        {
+          "en": "Let me see.",
+          "start": 1055.1,
+          "end": 1056.28
+        },
+        {
+          "en": "This is a commercial unit, not a household model.",
+          "start": 1057.64,
+          "end": 1060.74
+        },
+        {
+          "en": "We only service household size machines, and we don't stock parts for commercial equipment.",
+          "start": 1061.04,
+          "end": 1066.34
+        },
+        {
+          "en": "That's a problem.",
+          "start": 1067.1,
+          "end": 1067.88
+        },
+        {
+          "en": "It's the only mixer in my bakery, and I have bread to get out every morning.",
+          "start": 1068.22,
+          "end": 1072.58
+        },
+        {
+          "en": "The coffee shops I supply expect their standing orders.",
+          "start": 1072.92,
+          "end": 1076.3
+        },
+        {
+          "en": "I understand.",
+          "start": 1076.72,
+          "end": 1077.6
+        },
+        {
+          "en": "Normally I'd send one of our technicians out, but none of them is trained on commercial machines.",
+          "start": 1078.2,
+          "end": 1083.24
+        },
+        {
+          "en": "Merrick Kitchen Equipment on the north side handles them.",
+          "start": 1083.92,
+          "end": 1086.68
+        },
+        {
+          "en": "Call them before you drive it across town.",
+          "start": 1087.1,
+          "end": 1089.26
+        },
+        {
+          "en": "They're often out on service calls.",
+          "start": 1089.56,
+          "end": 1091.52
+        },
+        {
+          "en": "Thanks.",
+          "start": 1092.22,
+          "end": 1092.62
+        },
+        {
+          "en": "I'll call first.",
+          "start": 1092.92,
+          "end": 1094.08
+        }
+      ],
+      "question": {
+        "start": 1096.54,
+        "end": 1098.98
+      }
+    },
+    "42": {
+      "question": {
+        "start": 1107.74,
+        "end": 1109.6599999999999
+      }
+    },
+    "43": {
+      "question": {
+        "start": 1118.41,
+        "end": 1121.11
+      }
+    },
+    "44": {
+      "content": {
+        "start": 1133.36,
+        "end": 1181.32
+      },
+      "lines": [
+        {
+          "en": "I'm calling about our store alarm.",
+          "start": 1133.36,
+          "end": 1135.46
+        },
+        {
+          "en": "It's gone off four nights in a row after closing.",
+          "start": 1135.64,
+          "end": 1138.08
+        },
+        {
+          "en": "Staff found nothing wrong, and your center calls me at home.",
+          "start": 1138.44,
+          "end": 1142.4
+        },
+        {
+          "en": "I have your account up, Ms. Aguilar.",
+          "start": 1142.62,
+          "end": 1144.56
+        },
+        {
+          "en": "Usually, it's a rear door that didn't latch.",
+          "start": 1145.24,
+          "end": 1147.5
+        },
+        {
+          "en": "Could that be it?",
+          "start": 1147.74,
+          "end": 1148.58
+        },
+        {
+          "en": "No, the doors were fine every morning.",
+          "start": 1148.94,
+          "end": 1151
+        },
+        {
+          "en": "The system arms itself at the same hour every night, and the cleaning crew is still inside then.",
+          "start": 1151.56,
+          "end": 1157.28
+        },
+        {
+          "en": "The simplest fix is moving that automatic start time later.",
+          "start": 1158.62,
+          "end": 1162.06
+        },
+        {
+          "en": "I can do it remotely.",
+          "start": 1162.42,
+          "end": 1163.62
+        },
+        {
+          "en": "A crew entry code means weeks of paperwork, and a technician visit won't help.",
+          "start": 1164,
+          "end": 1169.34
+        },
+        {
+          "en": "Nothing's broken.",
+          "start": 1169.78,
+          "end": 1170.78
+        },
+        {
+          "en": "Let's do that.",
+          "start": 1171.1,
+          "end": 1172.04
+        },
+        {
+          "en": "I'll tell the cleaning company myself.",
+          "start": 1172.24,
+          "end": 1174.16
+        },
+        {
+          "en": "When would it start?",
+          "start": 1174.56,
+          "end": 1175.86
+        },
+        {
+          "en": "Today.",
+          "start": 1176.36,
+          "end": 1176.66
+        },
+        {
+          "en": "Once you send a short written request, I'll confirm once it's done.",
+          "start": 1176.96,
+          "end": 1181.32
+        }
+      ],
+      "question": {
+        "start": 1183.38,
+        "end": 1185.52
+      }
+    },
+    "45": {
+      "question": {
+        "start": 1194.38,
+        "end": 1197.56
+      }
+    },
+    "46": {
+      "question": {
+        "start": 1206.3,
+        "end": 1208.7199999999998
+      }
+    },
+    "47": {
+      "content": {
+        "start": 1220.11,
+        "end": 1271.41
+      },
+      "lines": [
+        {
+          "en": "Hugo, yesterday's client review was awkward.",
+          "start": 1220.11,
+          "end": 1224.21
+        },
+        {
+          "en": "The scale model of the library arrived after the clients left, so we used printed floor plans.",
+          "start": 1224.75,
+          "end": 1231.15
+        },
+        {
+          "en": "They want construction starting next spring.",
+          "start": 1231.83,
+          "end": 1234.43
+        },
+        {
+          "en": "I know.",
+          "start": 1234.79,
+          "end": 1235.49
+        },
+        {
+          "en": "Our designers finished drawings in days, but every model goes out to a model shop that needs weeks.",
+          "start": 1235.77,
+          "end": 1241.31
+        },
+        {
+          "en": "Could we try another model shop?",
+          "start": 1241.67,
+          "end": 1243.85
+        },
+        {
+          "en": "We tried two others, same weight.",
+          "start": 1244.05,
+          "end": 1246.37
+        },
+        {
+          "en": "A rush order costs more.",
+          "start": 1246.79,
+          "end": 1248.69
+        },
+        {
+          "en": "I think we should make the models here, in our own workroom, with a machine that works from our design files.",
+          "start": 1250.25,
+          "end": 1257.15
+        },
+        {
+          "en": "The workroom is tight, and equipment needs the finance manager's approval, so you'd have to ask her.",
+          "start": 1257.37,
+          "end": 1263.59
+        },
+        {
+          "en": "I'll compare this year's model shop bills with the price of one machine.",
+          "start": 1263.81,
+          "end": 1268.17
+        },
+        {
+          "en": "If the numbers work, I'll take it to the budget meeting.",
+          "start": 1268.45,
+          "end": 1271.41
+        }
+      ],
+      "question": {
+        "start": 1273.93,
+        "end": 1277.77
+      }
+    },
+    "48": {
+      "question": {
+        "start": 1285.76,
+        "end": 1288.82
+      }
+    },
+    "49": {
+      "question": {
+        "start": 1296.77,
+        "end": 1300.27
+      }
+    },
+    "50": {
+      "content": {
+        "start": 1311.45,
+        "end": 1353.05
+      },
+      "lines": [
+        {
+          "en": "Good afternoon.",
+          "start": 1311.45,
+          "end": 1313.11
+        },
+        {
+          "en": "The rooms upstairs open in a few minutes and today there's a special display of portraits.",
+          "start": 1313.11,
+          "end": 1317.85
+        },
+        {
+          "en": "Here's a floor map.",
+          "start": 1317.85,
+          "end": 1319.25
+        },
+        {
+          "en": "You can also borrow a recorded guide at the desk.",
+          "start": 1319.25,
+          "end": 1322.33
+        },
+        {
+          "en": "A group is starting with one shortly.",
+          "start": 1322.33,
+          "end": 1324.53
+        },
+        {
+          "en": "Thanks.",
+          "start": 1324.53,
+          "end": 1325.49
+        },
+        {
+          "en": "The map's plenty.",
+          "start": 1325.49,
+          "end": 1326.37
+        },
+        {
+          "en": "I won't need the guide.",
+          "start": 1326.67,
+          "end": 1327.69
+        },
+        {
+          "en": "And I'm not taking photographs today.",
+          "start": 1328.19,
+          "end": 1330.09
+        },
+        {
+          "en": "Actually, I brought my sketchbook.",
+          "start": 1330.53,
+          "end": 1332.53
+        },
+        {
+          "en": "Could I sit in front of the portraits and draw them?",
+          "start": 1332.69,
+          "end": 1334.83
+        },
+        {
+          "en": "Of course.",
+          "start": 1335.21,
+          "end": 1335.95
+        },
+        {
+          "en": "Drawing in pencil is welcome in every room, but that folding chair can't go in.",
+          "start": 1336.27,
+          "end": 1340.81
+        },
+        {
+          "en": "The walkways between the paintings are too narrow.",
+          "start": 1340.99,
+          "end": 1343.53
+        },
+        {
+          "en": "There are benches you can use instead.",
+          "start": 1343.99,
+          "end": 1345.73
+        },
+        {
+          "en": "Just remember to put the chair and your bag in the lockers first.",
+          "start": 1346.41,
+          "end": 1349.69
+        },
+        {
+          "en": "That's fine.",
+          "start": 1350.01,
+          "end": 1350.63
+        },
+        {
+          "en": "I'll use a bench and leave them in a locker now.",
+          "start": 1350.89,
+          "end": 1353.05
+        }
+      ],
+      "question": {
+        "start": 1354.49,
+        "end": 1357.6499999999999
+      }
+    },
+    "51": {
+      "question": {
+        "start": 1365.8300000000002,
+        "end": 1369.8899999999999
+      }
+    },
+    "52": {
+      "question": {
+        "start": 1377.8300000000002,
+        "end": 1381.61
+      }
+    },
+    "53": {
+      "content": {
+        "start": 1397.9,
+        "end": 1445.64
+      },
+      "lines": [
+        {
+          "en": "Where do they go?",
+          "start": 1397.9,
+          "end": 1399.24
+        },
+        {
+          "en": "Workbooks?",
+          "start": 1399.24,
+          "end": 1401.04
+        },
+        {
+          "en": "Hmm.",
+          "start": 1401.04,
+          "end": 1401.78
+        },
+        {
+          "en": "Those aren't due until Thursday and the manager who ordered them is away until next week.",
+          "start": 1401.78,
+          "end": 1407.28
+        },
+        {
+          "en": "I can't take them back out and someone has to sign.",
+          "start": 1410.24,
+          "end": 1413.62
+        },
+        {
+          "en": "Let's stack them in the corner by the counter.",
+          "start": 1413.62,
+          "end": 1416.58
+        },
+        {
+          "en": "Oh, Helen, good timing.",
+          "start": 1416.58,
+          "end": 1419.24
+        },
+        {
+          "en": "Not there, Gloria.",
+          "start": 1420,
+          "end": 1421.32
+        },
+        {
+          "en": "That area has to stay clear.",
+          "start": 1421.32,
+          "end": 1423.62
+        },
+        {
+          "en": "Use the empty meeting room upstairs.",
+          "start": 1423.62,
+          "end": 1426.08
+        },
+        {
+          "en": "Maintenance will carry them up.",
+          "start": 1426.08,
+          "end": 1427.9
+        },
+        {
+          "en": "You can sign for him, and I'll scan the delivery note and email it to him this afternoon.",
+          "start": 1428.14,
+          "end": 1433.02
+        },
+        {
+          "en": "I'll be back tomorrow morning anyway to pick up your outgoing packages.",
+          "start": 1436.62,
+          "end": 1440.64
+        },
+        {
+          "en": "Should I bring some flat carts?",
+          "start": 1441.1,
+          "end": 1442.88
+        },
+        {
+          "en": "No, the building has its own.",
+          "start": 1443.58,
+          "end": 1445.64
+        }
+      ],
+      "question": {
+        "start": 1447.8200000000002,
+        "end": 1450.32
+      }
+    },
+    "54": {
+      "question": {
+        "start": 1459.4,
+        "end": 1462.26
+      }
+    },
+    "55": {
+      "question": {
+        "start": 1470.18,
+        "end": 1474.3
+      }
+    },
+    "56": {
+      "content": {
+        "start": 1490.44,
+        "end": 1540.46
+      },
+      "lines": [
+        {
+          "en": "So it's down to these two for the spring line.",
+          "start": 1490.44,
+          "end": 1493.44
+        },
+        {
+          "en": "Redbourne's fabric wastes less when it's cut, but the Pinehurst one was easier to sew.",
+          "start": 1495.5,
+          "end": 1501.6
+        },
+        {
+          "en": "And delivery?",
+          "start": 1501.6,
+          "end": 1503.4
+        },
+        {
+          "en": "Cutting starts March first, or the jackets won't reach Quinland stores in time.",
+          "start": 1503.4,
+          "end": 1509.2
+        },
+        {
+          "en": "Pinehurst delivers in February, but costs more per yard.",
+          "start": 1514.2,
+          "end": 1518.4
+        },
+        {
+          "en": "No, they've stopped making this fabric.",
+          "start": 1524.5,
+          "end": 1527.12
+        },
+        {
+          "en": "Before we order anything, get a few yards from Pinehurst and run our wash test on it.",
+          "start": 1527.96,
+          "end": 1533.86
+        },
+        {
+          "en": "I'll hold the paperwork until those results are in.",
+          "start": 1534.16,
+          "end": 1536.84
+        },
+        {
+          "en": "Can you set up a test run?",
+          "start": 1539.04,
+          "end": 1540.46
+        }
+      ],
+      "question": {
+        "start": 1542.92,
+        "end": 1544.8799999999999
+      }
+    },
+    "57": {
+      "question": {
+        "start": 1553.76,
+        "end": 1556.8
+      }
+    },
+    "58": {
+      "question": {
+        "start": 1565.38,
+        "end": 1568.36
+      }
+    },
+    "59": {
+      "content": {
+        "start": 1581.46,
+        "end": 1629.7199999999998
+      },
+      "lines": [
+        {
+          "en": "Teresa, our new Weybridge store opens next month, and its floor staff are all newly hired.",
+          "start": 1581.52,
+          "end": 1587.04
+        },
+        {
+          "en": "You set up the stock room ordering system here, so we'd like you there for the first two weeks, walking them through it.",
+          "start": 1587.6,
+          "end": 1594
+        },
+        {
+          "en": "My office covers travel and hotel.",
+          "start": 1594.62,
+          "end": 1596.78
+        },
+        {
+          "en": "Happy to.",
+          "start": 1597.42,
+          "end": 1598.28
+        },
+        {
+          "en": "My one worry is the seasonal supplier order here.",
+          "start": 1598.66,
+          "end": 1602.16
+        },
+        {
+          "en": "It falls inside those weeks, and I'm the only one who's ever prepared it.",
+          "start": 1602.56,
+          "end": 1607.2
+        },
+        {
+          "en": "Could your assistant do it?",
+          "start": 1607.54,
+          "end": 1609.04
+        },
+        {
+          "en": "He's on leave those weeks, and he's never been shown it.",
+          "start": 1609.36,
+          "end": 1613.08
+        },
+        {
+          "en": "Then submit it early.",
+          "start": 1613.66,
+          "end": 1614.84
+        },
+        {
+          "en": "The supplier takes it any time before the monthly deadline.",
+          "start": 1615.04,
+          "end": 1617.92
+        },
+        {
+          "en": "All right.",
+          "start": 1618.56,
+          "end": 1619.18
+        },
+        {
+          "en": "I'll prepare it next week.",
+          "start": 1619.44,
+          "end": 1620.88
+        },
+        {
+          "en": "And before I leave today, I'll write to the Weybridge supervisor about what the stock room needs.",
+          "start": 1621.1,
+          "end": 1626.5
+        },
+        {
+          "en": "Good.",
+          "start": 1626.88,
+          "end": 1627.52
+        },
+        {
+          "en": "I'll send the layout and dates.",
+          "start": 1627.94,
+          "end": 1629.62
+        }
+      ],
+      "question": {
+        "start": 1632.1000000000001,
+        "end": 1634.84
+      }
+    },
+    "60": {
+      "question": {
+        "start": 1643.3300000000002,
+        "end": 1645.53
+      }
+    },
+    "61": {
+      "question": {
+        "start": 1654.41,
+        "end": 1657.23
+      }
+    },
+    "62": {
+      "content": {
+        "start": 1669.84,
+        "end": 1711.82
+      },
+      "lines": [
+        {
+          "en": "Morning, what are you collecting?",
+          "start": 1669.84,
+          "end": 1671.58
+        },
+        {
+          "en": "The Stanton Builders order.",
+          "start": 1671.92,
+          "end": 1673.38
+        },
+        {
+          "en": "Martin Kessler placed it, but he's away this week.",
+          "start": 1673.72,
+          "end": 1676.16
+        },
+        {
+          "en": "Here it is, 30 cartons on two pallets.",
+          "start": 1676.4,
+          "end": 1679.46
+        },
+        {
+          "en": "One came from our other warehouse.",
+          "start": 1679.78,
+          "end": 1681.48
+        },
+        {
+          "en": "30?",
+          "start": 1681.86,
+          "end": 1682.34
+        },
+        {
+          "en": "That's a lot more than I expected.",
+          "start": 1682.6,
+          "end": 1684.32
+        },
+        {
+          "en": "I only brought my car.",
+          "start": 1684.56,
+          "end": 1685.74
+        },
+        {
+          "en": "We could add it to Thursday's delivery run for a charge.",
+          "start": 1685.98,
+          "end": 1689.08
+        },
+        {
+          "en": "Too late, my crew needs some in the morning.",
+          "start": 1689.3,
+          "end": 1691.28
+        },
+        {
+          "en": "I'll take two cartons now and come back tomorrow with our van.",
+          "start": 1691.5,
+          "end": 1694.42
+        },
+        {
+          "en": "I'll hold the rest.",
+          "start": 1694.58,
+          "end": 1695.48
+        },
+        {
+          "en": "The release slip needs Mr. Kessler's signature, so he can sign it when he's back.",
+          "start": 1695.48,
+          "end": 1700.22
+        },
+        {
+          "en": "Fine, where do I bring the van?",
+          "start": 1700.52,
+          "end": 1702.14
+        },
+        {
+          "en": "Small orders are hand loaded there.",
+          "start": 1703.76,
+          "end": 1705.68
+        },
+        {
+          "en": "Yours is still on a pallet, so it needs the forklift.",
+          "start": 1706.04,
+          "end": 1708.84
+        },
+        {
+          "en": "Come through the gate to that bay.",
+          "start": 1709.06,
+          "end": 1710.66
+        },
+        {
+          "en": "Got it.",
+          "start": 1710.96,
+          "end": 1711.34
+        },
+        {
+          "en": "Thanks.",
+          "start": 1711.5,
+          "end": 1711.82
+        }
+      ],
+      "question": {
+        "start": 1714.48,
+        "end": 1716.6999999999998
+      }
+    },
+    "63": {
+      "question": {
+        "start": 1725.74,
+        "end": 1728.54
+      }
+    },
+    "64": {
+      "question": {
+        "start": 1737.51,
+        "end": 1741.77
+      }
+    },
+    "65": {
+      "content": {
+        "start": 1757.5,
+        "end": 1809.52
+      },
+      "lines": [
+        {
+          "en": "Well, we made it.",
+          "start": 1757.56,
+          "end": 1759.4
+        },
+        {
+          "en": "After two years on the waiting list, we finally have a space at the handmade goods fair they hold in this park every August, right beside the food stalls.",
+          "start": 1759.74,
+          "end": 1769.16
+        },
+        {
+          "en": "It was worth applying again.",
+          "start": 1769.68,
+          "end": 1771.86
+        },
+        {
+          "en": "The display cases have to come out of the van first.",
+          "start": 1772.14,
+          "end": 1775.36
+        },
+        {
+          "en": "Careful with those.",
+          "start": 1775.98,
+          "end": 1776.92
+        },
+        {
+          "en": "Everything inside is what I made at my workbench all winter, and the small pieces take time to lay out.",
+          "start": 1777.3,
+          "end": 1784
+        },
+        {
+          "en": "Hmm, I see a problem.",
+          "start": 1784.48,
+          "end": 1786.42
+        },
+        {
+          "en": "This wide gap is the Sycamore Street Entrance, and the sign says visitors only, no vehicles.",
+          "start": 1786.72,
+          "end": 1793.8
+        },
+        {
+          "en": "So where do exhibitors with loaded vehicles go?",
+          "start": 1794.24,
+          "end": 1797.74
+        },
+        {
+          "en": "Our exhibitor pass says vehicles use Gate 4 on the far side.",
+          "start": 1798.12,
+          "end": 1803.24
+        },
+        {
+          "en": "All right.",
+          "start": 1803.24,
+          "end": 1804.28
+        },
+        {
+          "en": "I'll drive around and meet you there.",
+          "start": 1804.56,
+          "end": 1806.5
+        },
+        {
+          "en": "You take the paperwork over on foot.",
+          "start": 1806.88,
+          "end": 1809.42
+        }
+      ],
+      "question": {
+        "start": 1811.74,
+        "end": 1814.9199999999998
+      }
+    },
+    "66": {
+      "question": {
+        "start": 1823.67,
+        "end": 1827.1299999999999
+      }
+    },
+    "67": {
+      "question": {
+        "start": 1836.0800000000002,
+        "end": 1839.86
+      }
+    },
+    "68": {
+      "content": {
+        "start": 1861.12,
+        "end": 1897.18
+      },
+      "lines": [
+        {
+          "en": "Is it a stock problem?",
+          "start": 1861.12,
+          "end": 1862.24
+        },
+        {
+          "en": "Delivery dates have slipped this month.",
+          "start": 1862.58,
+          "end": 1864.58
+        },
+        {
+          "en": "No, stock is fine.",
+          "start": 1864.84,
+          "end": 1866.12
+        },
+        {
+          "en": "The discount they want is bigger than I can approve on my own.",
+          "start": 1866.36,
+          "end": 1869.58
+        },
+        {
+          "en": "It needs approval from above me.",
+          "start": 1869.74,
+          "end": 1871.64
+        },
+        {
+          "en": "All right, I can start the request.",
+          "start": 1871.98,
+          "end": 1873.86
+        },
+        {
+          "en": "Let me get the approval chart.",
+          "start": 1874.1,
+          "end": 1875.68
+        },
+        {
+          "en": "How big a discount?",
+          "start": 1876,
+          "end": 1877.08
+        },
+        {
+          "en": "I offered them 8% on Tuesday, but now they want 18%.",
+          "start": 1877.36,
+          "end": 1881.56
+        },
+        {
+          "en": "Hmm, 18 doesn't go to the manager I usually send these to.",
+          "start": 1882.2,
+          "end": 1886.02
+        },
+        {
+          "en": "That one's a level up, and it has to be filed today.",
+          "start": 1886.38,
+          "end": 1890.06
+        },
+        {
+          "en": "I'm leaving for a customer visit in 10 minutes.",
+          "start": 1890.46,
+          "end": 1892.9
+        },
+        {
+          "en": "Could you fill in the request form and send it for me?",
+          "start": 1893.1,
+          "end": 1895.6
+        },
+        {
+          "en": "I'll leave their account number.",
+          "start": 1895.8,
+          "end": 1897.18
+        }
+      ],
+      "question": {
+        "start": 1899.6200000000001,
+        "end": 1903.28
+      }
+    },
+    "69": {
+      "question": {
+        "start": 1912.18,
+        "end": 1917.1399999999999
+      }
+    },
+    "70": {
+      "question": {
+        "start": 1931.0800000000002,
+        "end": 1934.1
+      }
+    },
+    "71": {
+      "content": {
+        "start": 1974.8400000000001,
+        "end": 2024.76
+      },
+      "lines": [
+        {
+          "en": "Before we unlock the doors, one last thing.",
+          "start": 1974.9,
+          "end": 1978.24
+        },
+        {
+          "en": "I posted this week's floor schedule, and yesterday I called Mr. Abara at the manufacturer.",
+          "start": 1978.24,
+          "end": 1984.24
+        },
+        {
+          "en": "Shoppers keep asking about it, and I want us all saying the same thing instead of guessing.",
+          "start": 1987.2,
+          "end": 1992.64
+        },
+        {
+          "en": "Whatever's left stays at today's price until it sells out, and parts and repairs continue for years.",
+          "start": 1993.54,
+          "end": 1999.86
+        },
+        {
+          "en": "The replacement is wider, so measure the customer's space first.",
+          "start": 2000.28,
+          "end": 2004.5
+        },
+        {
+          "en": "I was going to have you phone past buyers, but headquarters is mailing them a letter.",
+          "start": 2004.96,
+          "end": 2009.78
+        },
+        {
+          "en": "So before we open, read the comparison sheet in the break room.",
+          "start": 2010.04,
+          "end": 2013.78
+        },
+        {
+          "en": "Anything beyond that, walk them to the service desk.",
+          "start": 2014.16,
+          "end": 2017.2
+        },
+        {
+          "en": "Mr. Abara runs a session Thursday, and the display crew moves the remaining units Wednesday for the new deliveries.",
+          "start": 2017.7,
+          "end": 2024.66
+        }
+      ],
+      "question": {
+        "start": 2027.56,
+        "end": 2030
+      }
+    },
+    "72": {
+      "question": {
+        "start": 2038.76,
+        "end": 2041.24
+      }
+    },
+    "73": {
+      "question": {
+        "start": 2050.13,
+        "end": 2054.39
+      }
+    },
+    "74": {
+      "content": {
+        "start": 2066.58,
+        "end": 2108.8199999999997
+      },
+      "lines": [
+        {
+          "en": "I spent Tuesday at our Bayside branch.",
+          "start": 2066.64,
+          "end": 2068.98
+        },
+        {
+          "en": "There's one idea we're borrowing, not the returns counter they moved up front, no room here.",
+          "start": 2069.2,
+          "end": 2074.34
+        },
+        {
+          "en": "They also tried delivering big orders to homes, but dropped that.",
+          "start": 2074.58,
+          "end": 2078.1
+        },
+        {
+          "en": "What we're copying is this: Someone buys something heavy, one of us carries it out to the parking lot and loads it into their car.",
+          "start": 2078.4,
+          "end": 2085.74
+        },
+        {
+          "en": "It starts the first of next month.",
+          "start": 2085.94,
+          "end": 2087.88
+        },
+        {
+          "en": "You'll assume this is about better service, and their shoppers liked it, but the real reason is sales.",
+          "start": 2087.88,
+          "end": 2093.46
+        },
+        {
+          "en": "Shoppers stopped avoiding the biggest sizes, and those sold far better.",
+          "start": 2093.84,
+          "end": 2097.56
+        },
+        {
+          "en": "At next Monday's meeting, I'll demonstrate the routine.",
+          "start": 2097.8,
+          "end": 2100.48
+        },
+        {
+          "en": "Before Friday, please walk your section's aisles and put orange stickers on anything too heavy to lift alone.",
+          "start": 2100.7,
+          "end": 2106.22
+        },
+        {
+          "en": "That tells the register staff to call for help.",
+          "start": 2106.4,
+          "end": 2108.72
+        }
+      ],
+      "question": {
+        "start": 2111.2000000000003,
+        "end": 2114.18
+      }
+    },
+    "75": {
+      "question": {
+        "start": 2122.88,
+        "end": 2126.8399999999997
+      }
+    },
+    "76": {
+      "question": {
+        "start": 2135.84,
+        "end": 2139.54
+      }
+    },
+    "77": {
+      "content": {
+        "start": 2151.32,
+        "end": 2193.36
+      },
+      "lines": [
+        {
+          "en": "Hi Arthur, it's Nadine.",
+          "start": 2151.38,
+          "end": 2153.14
+        },
+        {
+          "en": "I'm downtown at the branch.",
+          "start": 2153.32,
+          "end": 2154.8
+        },
+        {
+          "en": "I've been at the service counter all morning.",
+          "start": 2154.94,
+          "end": 2157.14
+        },
+        {
+          "en": "The representative at the new accounts window has our paperwork, and she's setting up the account that the Elwood Road site's deposits and payroll will run through.",
+          "start": 2157.34,
+          "end": 2165.3
+        },
+        {
+          "en": "She says the application can't be completed with one signature.",
+          "start": 2165.6,
+          "end": 2169.14
+        },
+        {
+          "en": "A second person on the authorized signer list has to sign in front of a staff member.",
+          "start": 2169.44,
+          "end": 2173.8
+        },
+        {
+          "en": "I brought the registration document myself, so that's handled.",
+          "start": 2174.06,
+          "end": 2177.52
+        },
+        {
+          "en": "She offered to mail the signature page for you to sign and return.",
+          "start": 2177.9,
+          "end": 2180.92
+        },
+        {
+          "en": "Our first payroll from this account goes out Monday.",
+          "start": 2181.24,
+          "end": 2184.06
+        },
+        {
+          "en": "Could you stop by this afternoon and take care of that second signature before four?",
+          "start": 2184.54,
+          "end": 2188.68
+        },
+        {
+          "en": "I don't want to move the payroll date.",
+          "start": 2188.68,
+          "end": 2190.88
+        },
+        {
+          "en": "I'll be here until closing.",
+          "start": 2191.12,
+          "end": 2192.5
+        },
+        {
+          "en": "Thanks.",
+          "start": 2192.84,
+          "end": 2193.26
+        }
+      ],
+      "question": {
+        "start": 2195.7200000000003,
+        "end": 2198.7799999999997
+      }
+    },
+    "78": {
+      "question": {
+        "start": 2207.55,
+        "end": 2213.5099999999998
+      }
+    },
+    "79": {
+      "question": {
+        "start": 2222.55,
+        "end": 2225.23
+      }
+    },
+    "80": {
+      "content": {
+        "start": 2236.56,
+        "end": 2280.62
+      },
+      "lines": [
+        {
+          "en": "Last on today's agenda, I'll keep it short since you have afternoon classes to prepare and papers to hand back.",
+          "start": 2236.62,
+          "end": 2243.48
+        },
+        {
+          "en": "This isn't the schedule revision; that settled.",
+          "start": 2243.86,
+          "end": 2246.82
+        },
+        {
+          "en": "I spent a day at the regional teaching materials exhibition, and I want to pass along what I saw.",
+          "start": 2247.06,
+          "end": 2252.38
+        },
+        {
+          "en": "Hartwell learning combines the workbook and the recorded listening practice in one package, for less per copy than the two books we use now, plus 10% off early orders.",
+          "start": 2253.12,
+          "end": 2264.28
+        },
+        {
+          "en": "Order forms are still at the front office.",
+          "start": 2264.95,
+          "end": 2266.92
+        },
+        {
+          "en": "I meant to hand the sample copies around here today, but the box arrived too late to unpack, so they're on the table in the staff lounge.",
+          "start": 2267.24,
+          "end": 2274.84
+        },
+        {
+          "en": "Please look through them this week and bring your opinions to next week's meeting, when we'll decide together.",
+          "start": 2275.3,
+          "end": 2280.52
+        }
+      ],
+      "question": {
+        "start": 2282.7000000000003,
+        "end": 2285.88
+      }
+    },
+    "81": {
+      "question": {
+        "start": 2294.71,
+        "end": 2297.23
+      }
+    },
+    "82": {
+      "question": {
+        "start": 2304.9900000000002,
+        "end": 2308.79
+      }
+    },
+    "83": {
+      "content": {
+        "start": 2320.26,
+        "end": 2369.56
+      },
+      "lines": [
+        {
+          "en": "And now, our city and community news.",
+          "start": 2320.32,
+          "end": 2323.24
+        },
+        {
+          "en": "There's news on the footbridge many of you have asked about.",
+          "start": 2323.58,
+          "end": 2326.54
+        },
+        {
+          "en": "The city planning office says a design has been chosen from over 90 entries for the crossing between downtown and Willow Bend Park.",
+          "start": 2327,
+          "end": 2335
+        },
+        {
+          "en": "The judges praised its gentle ramps, which let strollers and bicycles cross without steps.",
+          "start": 2335.72,
+          "end": 2341.58
+        },
+        {
+          "en": "The chosen entry came from Lorena Fisk, who is not a professional in the field.",
+          "start": 2341.96,
+          "end": 2347
+        },
+        {
+          "en": "She teaches evening design classes at Templeton Community College.",
+          "start": 2347.22,
+          "end": 2350.98
+        },
+        {
+          "en": "The office had planned to let residents vote, but with so many entries, a small panel made the choice instead.",
+          "start": 2351.44,
+          "end": 2358.16
+        },
+        {
+          "en": "Every design will go on view in the city hall lobby starting in March.",
+          "start": 2358.82,
+          "end": 2363.12
+        },
+        {
+          "en": "Construction won't begin until next year after a funding review.",
+          "start": 2364.04,
+          "end": 2367.68
+        },
+        {
+          "en": "Weather is next.",
+          "start": 2368.16,
+          "end": 2369.46
+        }
+      ],
+      "question": {
+        "start": 2372.2000000000003,
+        "end": 2374.4
+      }
+    },
+    "84": {
+      "question": {
+        "start": 2383.12,
+        "end": 2386.62
+      }
+    },
+    "85": {
+      "question": {
+        "start": 2395.69,
+        "end": 2399.27
+      }
+    },
+    "86": {
+      "content": {
+        "start": 2410.06,
+        "end": 2455.7599999999998
+      },
+      "lines": [
+        {
+          "en": "Good morning, and thanks for coming so early.",
+          "start": 2410.12,
+          "end": 2413.38
+        },
+        {
+          "en": "Once a year, Kestrel Packaging Supply sets aside a morning to serve breakfast to the businesses that order from us and say thank you.",
+          "start": 2413.38,
+          "end": 2421.72
+        },
+        {
+          "en": "We'd hope to show you our new ordering website at last year's breakfast, but it wasn't ready in time.",
+          "start": 2421.72,
+          "end": 2427.92
+        },
+        {
+          "en": "Back in March, eight of you agreed to try the site before anyone else and tell us what confused you.",
+          "start": 2427.92,
+          "end": 2434.82
+        },
+        {
+          "en": "Your comments simplified the reorder screen.",
+          "start": 2434.82,
+          "end": 2437.76
+        },
+        {
+          "en": "Since we open the site to everyone, orders are up, and the second packing line we added in the fall is busier than ever.",
+          "start": 2438.34,
+          "end": 2445.42
+        },
+        {
+          "en": "And yet the phones in the sales office have been very quiet.",
+          "start": 2445.82,
+          "end": 2449.24
+        },
+        {
+          "en": "Your login details are on your table, and a first online order this month ships free.",
+          "start": 2450.04,
+          "end": 2455.66
+        }
+      ],
+      "question": {
+        "start": 2458.02,
+        "end": 2460.42
+      }
+    },
+    "87": {
+      "question": {
+        "start": 2469.31,
+        "end": 2471.31
+      }
+    },
+    "88": {
+      "question": {
+        "start": 2479.73,
+        "end": 2485.85
+      }
+    },
+    "89": {
+      "content": {
+        "start": 2500.11,
+        "end": 2542.0899999999997
+      },
+      "lines": [
+        {
+          "en": "Time now for Community Notebook.",
+          "start": 2500.17,
+          "end": 2502.83
+        },
+        {
+          "en": "This Thursday evening, the Northgate Public Library sends its new lending van out to neighborhoods with no branch nearby.",
+          "start": 2502.83,
+          "end": 2509.61
+        },
+        {
+          "en": "Now, vans like this normally carry only books.",
+          "start": 2509.61,
+          "end": 2512.55
+        },
+        {
+          "en": "What makes this one different is that it also lends hand tools and small kitchen equipment.",
+          "start": 2512.55,
+          "end": 2517.47
+        },
+        {
+          "en": "A volunteer group paid for the van, though library staff will drive it.",
+          "start": 2517.47,
+          "end": 2521.73
+        },
+        {
+          "en": "There's a small yearly charge for the tool lending.",
+          "start": 2521.73,
+          "end": 2524.39
+        },
+        {
+          "en": "Starting next month, the van adds a second visit each week, since the Thursday stops filled up fast.",
+          "start": 2524.39,
+          "end": 2530.29
+        },
+        {
+          "en": "The season's final visit is in late October.",
+          "start": 2530.49,
+          "end": 2532.97
+        },
+        {
+          "en": "The complete stop list isn't on the library's website yet, so for now, pick up a printed schedule at the library's lobby desk.",
+          "start": 2533.25,
+          "end": 2539.81
+        },
+        {
+          "en": "More local news after the break.",
+          "start": 2540.07,
+          "end": 2541.99
+        }
+      ],
+      "question": {
+        "start": 2544.57,
+        "end": 2548.81
+      }
+    },
+    "90": {
+      "question": {
+        "start": 2557.31,
+        "end": 2559.61
+      }
+    },
+    "91": {
+      "question": {
+        "start": 2568.48,
+        "end": 2572.8199999999997
+      }
+    },
+    "92": {
+      "content": {
+        "start": 2584.61,
+        "end": 2632.77
+      },
+      "lines": [
+        {
+          "en": "Before we finish, thanks for getting through such a busy summer.",
+          "start": 2584.67,
+          "end": 2588.33
+        },
+        {
+          "en": "Now, about the comment cards from the drop-off point.",
+          "start": 2593.71,
+          "end": 2596.79
+        },
+        {
+          "en": "The most common remark was that visitors couldn't follow our commentary, since we give it in one language only.",
+          "start": 2597.19,
+          "end": 2603.49
+        },
+        {
+          "en": "Our first idea was printed booklets with translations.",
+          "start": 2604.21,
+          "end": 2607.47
+        },
+        {
+          "en": "We tried that briefly, but people don't read while they're walking, so we dropped it.",
+          "start": 2608.07,
+          "end": 2612.95
+        },
+        {
+          "en": "Instead, management has approved buying headsets with recorded commentary in several languages.",
+          "start": 2613.67,
+          "end": 2619.55
+        },
+        {
+          "en": "I know a few of you have been wondering about your own hours.",
+          "start": 2620.37,
+          "end": 2623.73
+        },
+        {
+          "en": "A recording can't answer a visitor's question.",
+          "start": 2624.23,
+          "end": 2627.07
+        },
+        {
+          "en": "We'll start on the riverside tour next month, and I'll set up a practice session before then.",
+          "start": 2627.92,
+          "end": 2632.67
+        }
+      ],
+      "question": {
+        "start": 2634.19,
+        "end": 2637.81
+      }
+    },
+    "93": {
+      "question": {
+        "start": 2645.77,
+        "end": 2648.5099999999998
+      }
+    },
+    "94": {
+      "question": {
+        "start": 2656.46,
+        "end": 2661.92
+      }
+    },
+    "95": {
+      "content": {
+        "start": 2673.8,
+        "end": 2721.02
+      },
+      "lines": [
+        {
+          "en": "Good evening.",
+          "start": 2673.86,
+          "end": 2675.14
+        },
+        {
+          "en": "This is Neil Vasquez, your adult program coordinator.",
+          "start": 2675.14,
+          "end": 2678.22
+        },
+        {
+          "en": "This notice is for adults in this term's evening and weekend class program.",
+          "start": 2678.76,
+          "end": 2683.48
+        },
+        {
+          "en": "It doesn't affect the youth training squad or visitors here for open swimming.",
+          "start": 2683.96,
+          "end": 2688.12
+        },
+        {
+          "en": "Starting next week, repair work on the main pool will run for two weeks.",
+          "start": 2689.04,
+          "end": 2693.42
+        },
+        {
+          "en": "Almost every class keeps its usual pool and time.",
+          "start": 2693.92,
+          "end": 2697.2
+        },
+        {
+          "en": "The Saturday morning group meets as normal.",
+          "start": 2697.58,
+          "end": 2699.76
+        },
+        {
+          "en": "However, the Tuesday seven o'clock class will use the smaller training pool for those two weeks.",
+          "start": 2700.34,
+          "end": 2706.04
+        },
+        {
+          "en": "We first considered canceling it, but decided against that.",
+          "start": 2706.04,
+          "end": 2709.82
+        },
+        {
+          "en": "If you'd rather not swim in the smaller pool, tell your instructor before you leave today, and we'll add a makeup lesson at the end of the term.",
+          "start": 2710.52,
+          "end": 2717.5
+        },
+        {
+          "en": "The repair schedule is posted at the front counter.",
+          "start": 2718.06,
+          "end": 2720.92
+        }
+      ],
+      "question": {
+        "start": 2723.6,
+        "end": 2726.1
+      }
+    },
+    "96": {
+      "question": {
+        "start": 2734.88,
+        "end": 2738.56
+      }
+    },
+    "98": {
+      "content": {
+        "start": 2765.11,
+        "end": 2807.39
+      },
+      "lines": [
+        {
+          "en": "Good morning runners and welcome to today's charity run at Torrance Park.",
+          "start": 2765.17,
+          "end": 2769.41
+        },
+        {
+          "en": "Check-in has closed so you should all have your race bib pinned on.",
+          "start": 2769.69,
+          "end": 2773.27
+        },
+        {
+          "en": "Please check the back of that bib.",
+          "start": 2773.51,
+          "end": 2775.21
+        },
+        {
+          "en": "If the small timing tag isn't attached, stop by the timing tent near the flagpole and a volunteer will attach one for you.",
+          "start": 2775.41,
+          "end": 2782.51
+        },
+        {
+          "en": "We aren't able to hold bags or jackets today, so please leave those behind.",
+          "start": 2782.51,
+          "end": 2787.31
+        },
+        {
+          "en": "Also, group 2 will now start at 9:30 because volunteers are still setting up water stations along the second half of the route.",
+          "start": 2787.83,
+          "end": 2795.11
+        },
+        {
+          "en": "Sorry for the short notice, the parking lot filled up quickly this morning.",
+          "start": 2795.59,
+          "end": 2799.33
+        },
+        {
+          "en": "Everything else on your card stays the same, including the awards ceremony.",
+          "start": 2799.77,
+          "end": 2803.89
+        },
+        {
+          "en": "Group 1, you'll set off in just a few minutes.",
+          "start": 2804.41,
+          "end": 2807.29
+        }
+      ],
+      "question": {
+        "start": 2809.91,
+        "end": 2813.93
+      }
+    },
+    "99": {
+      "question": {
+        "start": 2822.56,
+        "end": 2827.04
+      }
+    },
+    "100": {
+      "question": {
+        "start": 2838.05,
+        "end": 2841.91
+      }
+    }
+  }
+}

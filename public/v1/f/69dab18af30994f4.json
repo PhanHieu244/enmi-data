@@ -1,0 +1,6904 @@
+{
+ "v": 1,
+ "lang": "vi",
+ "note": "Giáo án luyện nghe TOEIC cho chế độ Nghe khi đi bộ — dựng bằng tools/toeic/listen-plan/build.js, sửa nội dung buổi ở SESSIONS trong file đó.",
+ "minutes": 30,
+ "est": {
+  "p2": 1.5,
+  "group": 5
+ },
+ "sessions": [
+  {
+   "id": "d01",
+   "day": 1,
+   "title": "Part 2 · Hỏi ở đâu, khi nào",
+   "goal": "Bắt đúng từ để hỏi ở 2–3 chữ đầu, nghe ra trả lời là nơi chốn hay thời gian.",
+   "tips": [
+    "Where → nơi chốn, người hoặc nguồn (“Ask Mr. Kim”, “On the website”).",
+    "When → mốc thời gian, cả câu né kiểu “Not until Friday”.",
+    "Bẫy hay gặp: lựa chọn lặp lại từ của câu hỏi nhưng trả lời sai ý."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 44,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.where_when",
+     "items": [
+      {
+       "uid": "ets2026-h1-vol18:ets2026-h1-vol18-q007",
+       "pack": "ets2026-h1-vol18",
+       "n": 7
+      },
+      {
+       "uid": "ets2026-test-01:zenlish-85552-1",
+       "pack": "ets2026-test-01",
+       "n": 7
+      },
+      {
+       "uid": "ets2026-test-02:zenlish-85351-1",
+       "pack": "ets2026-test-02",
+       "n": 15
+      },
+      {
+       "uid": "ets2026-test-03:zenlish-86528-1",
+       "pack": "ets2026-test-03",
+       "n": 7
+      },
+      {
+       "uid": "ets2026-test-04:zenlish-85753-1",
+       "pack": "ets2026-test-04",
+       "n": 12
+      },
+      {
+       "uid": "ets2026-test-05:zenlish-86580-1",
+       "pack": "ets2026-test-05",
+       "n": 7
+      },
+      {
+       "uid": "ets2026-test-06:zenlish-87234-1",
+       "pack": "ets2026-test-06",
+       "n": 17
+      },
+      {
+       "uid": "ets2026-test-07:zenlish-87474-1",
+       "pack": "ets2026-test-07",
+       "n": 7
+      },
+      {
+       "uid": "ets2026-test-08:zenlish-86271-1",
+       "pack": "ets2026-test-08",
+       "n": 9
+      },
+      {
+       "uid": "ets2026-test-09:zenlish-85918-1",
+       "pack": "ets2026-test-09",
+       "n": 11
+      },
+      {
+       "uid": "ets2026-test-10:zenlish-86420-1",
+       "pack": "ets2026-test-10",
+       "n": 10
+      },
+      {
+       "uid": "ets2020-test-01:zenlish-17487-1",
+       "pack": "ets2020-test-01",
+       "n": 17
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.easy",
+     "items": [
+      {
+       "uid": "ets2026-h1-vol18:ets2026-h1-vol18-q032",
+       "pack": "ets2026-h1-vol18",
+       "n": 32,
+       "last": 34
+      },
+      {
+       "uid": "ets2026-test-01:zenlish-85631-1",
+       "pack": "ets2026-test-01",
+       "n": 32,
+       "last": 34
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-01:enmi-p2-01-01",
+       "pack": "tts:enmi-p2-01"
+      },
+      {
+       "uid": "tts:enmi-p2-01:enmi-p2-01-08",
+       "pack": "tts:enmi-p2-01"
+      },
+      {
+       "uid": "tts:enmi-p2-01:enmi-p2-01-13",
+       "pack": "tts:enmi-p2-01"
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-01:enmi-p3-01-01",
+       "pack": "tts:enmi-p3-01",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d02",
+   "day": 2,
+   "title": "Part 2 · Ai, cái gì, cái nào",
+   "goal": "Nghe danh từ đi sau What/Which, trả lời Who bằng người hoặc phòng ban.",
+   "tips": [
+    "Who → tên người, chức danh, phòng ban (“The sales team”).",
+    "What/Which + danh từ: nhớ danh từ đó (What time, Which room…).",
+    "Trả lời gián tiếp kiểu “I’ll check the list” vẫn có thể đúng."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 44,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.who",
+     "items": [
+      {
+       "uid": "ets2026-h1-vol18:ets2026-h1-vol18-q008",
+       "pack": "ets2026-h1-vol18",
+       "n": 8
+      },
+      {
+       "uid": "ets2026-test-01:zenlish-85562-1",
+       "pack": "ets2026-test-01",
+       "n": 10
+      },
+      {
+       "uid": "ets2026-test-02:zenlish-85324-1",
+       "pack": "ets2026-test-02",
+       "n": 8
+      },
+      {
+       "uid": "ets2026-test-03:zenlish-86803-1",
+       "pack": "ets2026-test-03",
+       "n": 10
+      },
+      {
+       "uid": "ets2026-test-04:zenlish-85776-1",
+       "pack": "ets2026-test-04",
+       "n": 17
+      },
+      {
+       "uid": "ets2026-test-05:zenlish-86622-1",
+       "pack": "ets2026-test-05",
+       "n": 13
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "p2.what",
+     "items": [
+      {
+       "uid": "ets2026-h1-vol18:ets2026-h1-vol18-q029",
+       "pack": "ets2026-h1-vol18",
+       "n": 29
+      },
+      {
+       "uid": "ets2026-test-01:zenlish-85571-1",
+       "pack": "ets2026-test-01",
+       "n": 13
+      },
+      {
+       "uid": "ets2026-test-02:zenlish-85368-1",
+       "pack": "ets2026-test-02",
+       "n": 20
+      },
+      {
+       "uid": "ets2026-test-03:zenlish-86821-1",
+       "pack": "ets2026-test-03",
+       "n": 13
+      },
+      {
+       "uid": "ets2026-test-04:zenlish-85782-1",
+       "pack": "ets2026-test-04",
+       "n": 19
+      },
+      {
+       "uid": "ets2026-test-05:zenlish-86596-1",
+       "pack": "ets2026-test-05",
+       "n": 9
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.easy",
+     "items": [
+      {
+       "uid": "ets2026-h1-vol18:ets2026-h1-vol18-q035",
+       "pack": "ets2026-h1-vol18",
+       "n": 35,
+       "last": 37
+      },
+      {
+       "uid": "ets2026-test-01:zenlish-85635-1",
+       "pack": "ets2026-test-01",
+       "n": 35,
+       "last": 37
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-01:enmi-p2-01-03",
+       "pack": "tts:enmi-p2-01"
+      },
+      {
+       "uid": "tts:enmi-p2-01:enmi-p2-01-06",
+       "pack": "tts:enmi-p2-01"
+      },
+      {
+       "uid": "tts:enmi-p2-01:enmi-p2-01-16",
+       "pack": "tts:enmi-p2-01"
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-01:enmi-p3-01-02",
+       "pack": "tts:enmi-p3-01",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d03",
+   "day": 3,
+   "title": "Part 2 · How và Why",
+   "goal": "Phân biệt How (cách, mức độ, số lượng) và Why (lý do), quen với câu trả lời gián tiếp.",
+   "tips": [
+    "How long / How often / How much: chờ con số hoặc tần suất.",
+    "Why → “Because…” hiếm khi xuất hiện; thường là lý do nói thẳng hoặc gợi ý.",
+    "Lựa chọn có từ đồng âm với câu hỏi thường là bẫy."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 44,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.how",
+     "items": [
+      {
+       "uid": "ets2026-h1-vol18:ets2026-h1-vol18-q017",
+       "pack": "ets2026-h1-vol18",
+       "n": 17
+      },
+      {
+       "uid": "ets2026-test-01:zenlish-85601-1",
+       "pack": "ets2026-test-01",
+       "n": 23
+      },
+      {
+       "uid": "ets2026-test-02:zenlish-85342-1",
+       "pack": "ets2026-test-02",
+       "n": 11
+      },
+      {
+       "uid": "ets2026-test-03:zenlish-86851-1",
+       "pack": "ets2026-test-03",
+       "n": 14
+      },
+      {
+       "uid": "ets2026-test-04:zenlish-85766-1",
+       "pack": "ets2026-test-04",
+       "n": 14
+      },
+      {
+       "uid": "ets2026-test-05:zenlish-86633-1",
+       "pack": "ets2026-test-05",
+       "n": 15
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "p2.why",
+     "items": [
+      {
+       "uid": "ets2026-h1-vol18:ets2026-h1-vol18-q011",
+       "pack": "ets2026-h1-vol18",
+       "n": 11
+      },
+      {
+       "uid": "ets2026-test-01:zenlish-85592-1",
+       "pack": "ets2026-test-01",
+       "n": 20
+      },
+      {
+       "uid": "ets2026-test-02:zenlish-85361-1",
+       "pack": "ets2026-test-02",
+       "n": 18
+      },
+      {
+       "uid": "ets2026-test-03:zenlish-86547-1",
+       "pack": "ets2026-test-03",
+       "n": 8
+      },
+      {
+       "uid": "ets2026-test-04:zenlish-85738-1",
+       "pack": "ets2026-test-04",
+       "n": 8
+      },
+      {
+       "uid": "ets2026-test-05:zenlish-86689-1",
+       "pack": "ets2026-test-05",
+       "n": 23
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.easy",
+     "items": [
+      {
+       "uid": "ets2026-h1-vol18:ets2026-h1-vol18-q071",
+       "pack": "ets2026-h1-vol18",
+       "n": 71,
+       "last": 73
+      },
+      {
+       "uid": "ets2026-test-01:zenlish-86218-1",
+       "pack": "ets2026-test-01",
+       "n": 71,
+       "last": 73
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-01:enmi-p2-01-04",
+       "pack": "tts:enmi-p2-01"
+      },
+      {
+       "uid": "tts:enmi-p2-01:enmi-p2-01-09",
+       "pack": "tts:enmi-p2-01"
+      },
+      {
+       "uid": "tts:enmi-p2-01:enmi-p2-01-15",
+       "pack": "tts:enmi-p2-01"
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "tts.p4",
+     "items": [
+      {
+       "uid": "tts:enmi-p4-01:enmi-p4-01-01",
+       "pack": "tts:enmi-p4-01",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d04",
+   "day": 4,
+   "title": "Ôn · Dạng đã học + Part 3 dễ",
+   "goal": "Nghe lại các câu khó của 3 buổi trước, thêm hội thoại Part 3 tập bắt ý chính.",
+   "tips": [
+    "Câu hỏi đầu nhóm Part 3 thường hỏi chủ đề / nơi chốn: nghe kỹ 2 câu mở đầu.",
+    "Đọc lướt câu hỏi trước khi nghe (ở bước đáp án sẽ đọc lại)."
+   ],
+   "review": {
+    "max": 8
+   },
+   "minutes": 46,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.where_when",
+     "items": [
+      {
+       "uid": "ets2026-test-01:zenlish-85556-1",
+       "pack": "ets2026-test-01",
+       "n": 8
+      },
+      {
+       "uid": "ets2026-test-02:zenlish-85355-1",
+       "pack": "ets2026-test-02",
+       "n": 16
+      },
+      {
+       "uid": "ets2026-test-03:zenlish-86818-1",
+       "pack": "ets2026-test-03",
+       "n": 12
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "p2.what",
+     "items": [
+      {
+       "uid": "ets2026-test-01:zenlish-85586-1",
+       "pack": "ets2026-test-01",
+       "n": 18
+      },
+      {
+       "uid": "ets2026-test-03:zenlish-86890-1",
+       "pack": "ets2026-test-03",
+       "n": 25
+      },
+      {
+       "uid": "ets2026-test-06:zenlish-87135-1",
+       "pack": "ets2026-test-06",
+       "n": 8
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.easy",
+     "items": [
+      {
+       "uid": "ets2026-h1-vol18:ets2026-h1-vol18-q038",
+       "pack": "ets2026-h1-vol18",
+       "n": 38,
+       "last": 40
+      },
+      {
+       "uid": "ets2026-test-01:zenlish-85638-1",
+       "pack": "ets2026-test-01",
+       "n": 38,
+       "last": 40
+      },
+      {
+       "uid": "ets2026-test-02:zenlish-85412-1",
+       "pack": "ets2026-test-02",
+       "n": 32,
+       "last": 34
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-02:enmi-p2-02-01",
+       "pack": "tts:enmi-p2-02"
+      },
+      {
+       "uid": "tts:enmi-p2-02:enmi-p2-02-06",
+       "pack": "tts:enmi-p2-02"
+      },
+      {
+       "uid": "tts:enmi-p2-02:enmi-p2-02-08",
+       "pack": "tts:enmi-p2-02"
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-01:enmi-p3-01-03",
+       "pack": "tts:enmi-p3-01",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d05",
+   "day": 5,
+   "title": "Part 2 · Câu hỏi Có/Không",
+   "goal": "Câu Do/Is/Have…: đáp án hay bỏ Yes/No mà trả lời thẳng thông tin.",
+   "tips": [
+    "Đừng chọn theo Yes/No: nghe phần sau có khớp nghĩa không.",
+    "“I already did”, “It’s been postponed” là kiểu đúng hay gặp."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 44,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.yesno",
+     "items": [
+      {
+       "uid": "ets2026-h1-vol18:ets2026-h1-vol18-q009",
+       "pack": "ets2026-h1-vol18",
+       "n": 9
+      },
+      {
+       "uid": "ets2026-test-01:zenlish-85577-1",
+       "pack": "ets2026-test-01",
+       "n": 15
+      },
+      {
+       "uid": "ets2026-test-02:zenlish-85334-1",
+       "pack": "ets2026-test-02",
+       "n": 10
+      },
+      {
+       "uid": "ets2026-test-03:zenlish-86857-1",
+       "pack": "ets2026-test-03",
+       "n": 16
+      },
+      {
+       "uid": "ets2026-test-04:zenlish-85750-1",
+       "pack": "ets2026-test-04",
+       "n": 11
+      },
+      {
+       "uid": "ets2026-test-05:zenlish-86628-1",
+       "pack": "ets2026-test-05",
+       "n": 14
+      },
+      {
+       "uid": "ets2026-test-06:zenlish-87206-1",
+       "pack": "ets2026-test-06",
+       "n": 14
+      },
+      {
+       "uid": "ets2026-test-07:zenlish-87506-1",
+       "pack": "ets2026-test-07",
+       "n": 10
+      },
+      {
+       "uid": "ets2026-test-08:zenlish-86241-1",
+       "pack": "ets2026-test-08",
+       "n": 7
+      },
+      {
+       "uid": "ets2026-test-09:zenlish-85915-1",
+       "pack": "ets2026-test-09",
+       "n": 10
+      },
+      {
+       "uid": "ets2026-test-10:zenlish-86470-1",
+       "pack": "ets2026-test-10",
+       "n": 16
+      },
+      {
+       "uid": "ets2020-test-01:zenlish-17475-1",
+       "pack": "ets2020-test-01",
+       "n": 11
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.easy",
+     "items": [
+      {
+       "uid": "ets2026-h1-vol18:ets2026-h1-vol18-q077",
+       "pack": "ets2026-h1-vol18",
+       "n": 77,
+       "last": 79
+      },
+      {
+       "uid": "ets2026-test-01:zenlish-86221-1",
+       "pack": "ets2026-test-01",
+       "n": 74,
+       "last": 76
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-01:enmi-p2-01-02",
+       "pack": "tts:enmi-p2-01"
+      },
+      {
+       "uid": "tts:enmi-p2-01:enmi-p2-01-07",
+       "pack": "tts:enmi-p2-01"
+      },
+      {
+       "uid": "tts:enmi-p2-01:enmi-p2-01-11",
+       "pack": "tts:enmi-p2-01"
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "tts.p4",
+     "items": [
+      {
+       "uid": "tts:enmi-p4-01:enmi-p4-01-02",
+       "pack": "tts:enmi-p4-01",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d06",
+   "day": 6,
+   "title": "Part 2 · Đề nghị, nhờ vả, lựa chọn",
+   "goal": "Nhận ra câu đề nghị (Could you / Why don’t we) và câu hỏi lựa chọn A hay B.",
+   "tips": [
+    "Đề nghị → đồng ý / từ chối lịch sự (“Sure, I’d be happy to”, “I’m afraid I can’t”).",
+    "Hỏi A or B → có thể chọn A, B, cả hai, hoặc cái thứ ba."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 44,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.request",
+     "items": [
+      {
+       "uid": "ets2026-h1-vol18:ets2026-h1-vol18-q010",
+       "pack": "ets2026-h1-vol18",
+       "n": 10
+      },
+      {
+       "uid": "ets2026-test-01:zenlish-85580-1",
+       "pack": "ets2026-test-01",
+       "n": 16
+      },
+      {
+       "uid": "ets2026-test-03:zenlish-86555-1",
+       "pack": "ets2026-test-03",
+       "n": 9
+      },
+      {
+       "uid": "ets2026-test-04:zenlish-85734-1",
+       "pack": "ets2026-test-04",
+       "n": 7
+      },
+      {
+       "uid": "ets2026-test-05:zenlish-86674-1",
+       "pack": "ets2026-test-05",
+       "n": 20
+      },
+      {
+       "uid": "ets2026-test-06:zenlish-87201-1",
+       "pack": "ets2026-test-06",
+       "n": 12
+      },
+      {
+       "uid": "ets2026-test-07:zenlish-87497-1",
+       "pack": "ets2026-test-07",
+       "n": 8
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "p2.choice",
+     "items": [
+      {
+       "uid": "ets2026-h1-vol18:ets2026-h1-vol18-q015",
+       "pack": "ets2026-h1-vol18",
+       "n": 15
+      },
+      {
+       "uid": "ets2026-test-01:zenlish-85598-1",
+       "pack": "ets2026-test-01",
+       "n": 22
+      },
+      {
+       "uid": "ets2026-test-02:zenlish-85407-1",
+       "pack": "ets2026-test-02",
+       "n": 7
+      },
+      {
+       "uid": "ets2026-test-03:zenlish-86810-1",
+       "pack": "ets2026-test-03",
+       "n": 11
+      },
+      {
+       "uid": "ets2026-test-04:zenlish-85796-1",
+       "pack": "ets2026-test-04",
+       "n": 23
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.easy",
+     "items": [
+      {
+       "uid": "ets2026-h1-vol18:ets2026-h1-vol18-q041",
+       "pack": "ets2026-h1-vol18",
+       "n": 41,
+       "last": 43
+      },
+      {
+       "uid": "ets2026-test-01:zenlish-85641-1",
+       "pack": "ets2026-test-01",
+       "n": 41,
+       "last": 43
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-01:enmi-p2-01-05",
+       "pack": "tts:enmi-p2-01"
+      },
+      {
+       "uid": "tts:enmi-p2-01:enmi-p2-01-12",
+       "pack": "tts:enmi-p2-01"
+      },
+      {
+       "uid": "tts:enmi-p2-02:enmi-p2-02-05",
+       "pack": "tts:enmi-p2-02"
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-01:enmi-p3-01-04",
+       "pack": "tts:enmi-p3-01",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d07",
+   "day": 7,
+   "title": "Part 2 · Câu hỏi đuôi và phủ định",
+   "goal": "Không để dạng phủ định làm rối: hiểu như câu hỏi Có/Không rồi nghe thông tin đi kèm.",
+   "tips": [
+    "Câu hỏi đuôi / phủ định (…, right? / Isn’t…?) hiểu như câu hỏi Có/Không bình thường.",
+    "Đáp án hay xác nhận rồi thêm thông tin (“Yes, at 3 o’clock”)."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 44,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.tag",
+     "items": [
+      {
+       "uid": "ets2026-test-01:zenlish-85559-1",
+       "pack": "ets2026-test-01",
+       "n": 9
+      },
+      {
+       "uid": "ets2026-test-02:zenlish-85337-1",
+       "pack": "ets2026-test-02",
+       "n": 12
+      },
+      {
+       "uid": "ets2026-test-03:zenlish-86863-1",
+       "pack": "ets2026-test-03",
+       "n": 18
+      },
+      {
+       "uid": "ets2026-test-04:zenlish-85762-1",
+       "pack": "ets2026-test-04",
+       "n": 13
+      },
+      {
+       "uid": "ets2026-test-05:zenlish-86669-1",
+       "pack": "ets2026-test-05",
+       "n": 19
+      },
+      {
+       "uid": "ets2026-test-06:zenlish-87178-1",
+       "pack": "ets2026-test-06",
+       "n": 9
+      },
+      {
+       "uid": "ets2026-test-07:zenlish-87585-1",
+       "pack": "ets2026-test-07",
+       "n": 20
+      },
+      {
+       "uid": "ets2026-test-08:zenlish-86294-1",
+       "pack": "ets2026-test-08",
+       "n": 17
+      },
+      {
+       "uid": "ets2026-test-09:zenlish-85909-1",
+       "pack": "ets2026-test-09",
+       "n": 8
+      },
+      {
+       "uid": "ets2026-test-10:zenlish-86475-1",
+       "pack": "ets2026-test-10",
+       "n": 17
+      },
+      {
+       "uid": "ets2020-test-02:zenlish-17944-1",
+       "pack": "ets2020-test-02",
+       "n": 17
+      },
+      {
+       "uid": "ets2020-test-03:zenlish-18431-1",
+       "pack": "ets2020-test-03",
+       "n": 11
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.easy",
+     "items": [
+      {
+       "uid": "ets2026-h1-vol18:ets2026-h1-vol18-q080",
+       "pack": "ets2026-h1-vol18",
+       "n": 80,
+       "last": 82
+      },
+      {
+       "uid": "ets2026-test-01:zenlish-86224-1",
+       "pack": "ets2026-test-01",
+       "n": 77,
+       "last": 79
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-01:enmi-p2-01-29",
+       "pack": "tts:enmi-p2-01"
+      },
+      {
+       "uid": "tts:enmi-p2-02:enmi-p2-02-29",
+       "pack": "tts:enmi-p2-02"
+      },
+      {
+       "uid": "tts:enmi-p2-03:enmi-p2-03-29",
+       "pack": "tts:enmi-p2-03"
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "tts.p4",
+     "items": [
+      {
+       "uid": "tts:enmi-p4-01:enmi-p4-01-03",
+       "pack": "tts:enmi-p4-01",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d08",
+   "day": 8,
+   "title": "Ôn · Có/Không, đề nghị, câu đuôi",
+   "goal": "Ôn các câu sai, nghe lại 3 dạng khó nhất của Part 2.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 10
+   },
+   "minutes": 48,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.yesno",
+     "items": [
+      {
+       "uid": "ets2026-h1-vol18:ets2026-h1-vol18-q012",
+       "pack": "ets2026-h1-vol18",
+       "n": 12
+      },
+      {
+       "uid": "ets2026-test-01:zenlish-85589-1",
+       "pack": "ets2026-test-01",
+       "n": 19
+      },
+      {
+       "uid": "ets2026-test-03:zenlish-86905-1",
+       "pack": "ets2026-test-03",
+       "n": 28
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "p2.request",
+     "items": [
+      {
+       "uid": "ets2026-test-03:zenlish-86872-1",
+       "pack": "ets2026-test-03",
+       "n": 21
+      },
+      {
+       "uid": "ets2026-test-04:zenlish-85818-1",
+       "pack": "ets2026-test-04",
+       "n": 30
+      },
+      {
+       "uid": "ets2026-test-05:zenlish-86712-1",
+       "pack": "ets2026-test-05",
+       "n": 26
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "p2.tag",
+     "items": [
+      {
+       "uid": "ets2026-test-01:zenlish-85574-1",
+       "pack": "ets2026-test-01",
+       "n": 14
+      },
+      {
+       "uid": "ets2026-test-02:zenlish-85348-1",
+       "pack": "ets2026-test-02",
+       "n": 14
+      },
+      {
+       "uid": "ets2026-test-03:zenlish-86866-1",
+       "pack": "ets2026-test-03",
+       "n": 19
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.easy",
+     "items": [
+      {
+       "uid": "ets2026-h1-vol18:ets2026-h1-vol18-q047",
+       "pack": "ets2026-h1-vol18",
+       "n": 47,
+       "last": 49
+      },
+      {
+       "uid": "ets2026-test-01:zenlish-85652-1",
+       "pack": "ets2026-test-01",
+       "n": 44,
+       "last": 46
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-01:enmi-p2-01-14",
+       "pack": "tts:enmi-p2-01"
+      },
+      {
+       "uid": "tts:enmi-p2-03:enmi-p2-03-05",
+       "pack": "tts:enmi-p2-03"
+      },
+      {
+       "uid": "tts:enmi-p2-04:enmi-p2-04-29",
+       "pack": "tts:enmi-p2-04"
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-01:enmi-p3-01-05",
+       "pack": "tts:enmi-p3-01",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d09",
+   "day": 9,
+   "title": "Part 2 · Câu trần thuật",
+   "goal": "Câu nói không phải câu hỏi: chọn phản hồi tự nhiên nhất.",
+   "tips": [
+    "Câu trần thuật không có câu hỏi: đáp án là phản hồi tự nhiên (đề xuất, đồng tình, hỏi lại).",
+    "Loại lựa chọn chỉ lặp từ khoá của câu nói."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 44,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.statement",
+     "items": [
+      {
+       "uid": "ets2026-h1-vol18:ets2026-h1-vol18-q013",
+       "pack": "ets2026-h1-vol18",
+       "n": 13
+      },
+      {
+       "uid": "ets2026-test-01:zenlish-85565-1",
+       "pack": "ets2026-test-01",
+       "n": 11
+      },
+      {
+       "uid": "ets2026-test-02:zenlish-85345-1",
+       "pack": "ets2026-test-02",
+       "n": 13
+      },
+      {
+       "uid": "ets2026-test-03:zenlish-86854-1",
+       "pack": "ets2026-test-03",
+       "n": 15
+      },
+      {
+       "uid": "ets2026-test-04:zenlish-85743-1",
+       "pack": "ets2026-test-04",
+       "n": 9
+      },
+      {
+       "uid": "ets2026-test-05:zenlish-86606-1",
+       "pack": "ets2026-test-05",
+       "n": 11
+      },
+      {
+       "uid": "ets2026-test-06:zenlish-87219-1",
+       "pack": "ets2026-test-06",
+       "n": 15
+      },
+      {
+       "uid": "ets2026-test-07:zenlish-87508-1",
+       "pack": "ets2026-test-07",
+       "n": 11
+      },
+      {
+       "uid": "ets2026-test-08:zenlish-86273-1",
+       "pack": "ets2026-test-08",
+       "n": 10
+      },
+      {
+       "uid": "ets2026-test-09:zenlish-85921-1",
+       "pack": "ets2026-test-09",
+       "n": 12
+      },
+      {
+       "uid": "ets2026-test-10:zenlish-86410-1",
+       "pack": "ets2026-test-10",
+       "n": 8
+      },
+      {
+       "uid": "ets2020-test-01:zenlish-17472-1",
+       "pack": "ets2020-test-01",
+       "n": 10
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.easy",
+     "items": [
+      {
+       "uid": "ets2026-h1-vol18:ets2026-h1-vol18-q050",
+       "pack": "ets2026-h1-vol18",
+       "n": 50,
+       "last": 52
+      },
+      {
+       "uid": "ets2026-test-01:zenlish-85658-1",
+       "pack": "ets2026-test-01",
+       "n": 47,
+       "last": 49
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-01:enmi-p2-01-10",
+       "pack": "tts:enmi-p2-01"
+      },
+      {
+       "uid": "tts:enmi-p2-02:enmi-p2-02-10",
+       "pack": "tts:enmi-p2-02"
+      },
+      {
+       "uid": "tts:enmi-p2-03:enmi-p2-03-10",
+       "pack": "tts:enmi-p2-03"
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-02:enmi-p3-02-01",
+       "pack": "tts:enmi-p3-02",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d10",
+   "day": 10,
+   "title": "Part 2 · Tổng hợp như đề thật",
+   "goal": "Trộn đủ 10 dạng như Part 2 thật, nhận dạng câu thật nhanh.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 47,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "ets2026-test-01:zenlish-85628-1",
+       "pack": "ets2026-test-01",
+       "n": 31
+      },
+      {
+       "uid": "ets2026-test-02:zenlish-85387-1",
+       "pack": "ets2026-test-02",
+       "n": 26
+      },
+      {
+       "uid": "ets2026-test-01:zenlish-85595-1",
+       "pack": "ets2026-test-01",
+       "n": 21
+      },
+      {
+       "uid": "ets2026-h1-vol18:ets2026-h1-vol18-q022",
+       "pack": "ets2026-h1-vol18",
+       "n": 22
+      },
+      {
+       "uid": "ets2026-h1-vol18:ets2026-h1-vol18-q028",
+       "pack": "ets2026-h1-vol18",
+       "n": 28
+      },
+      {
+       "uid": "ets2026-h1-vol18:ets2026-h1-vol18-q021",
+       "pack": "ets2026-h1-vol18",
+       "n": 21
+      },
+      {
+       "uid": "ets2026-test-06:zenlish-87329-1",
+       "pack": "ets2026-test-06",
+       "n": 24
+      },
+      {
+       "uid": "ets2026-h1-vol18:ets2026-h1-vol18-q018",
+       "pack": "ets2026-h1-vol18",
+       "n": 18
+      },
+      {
+       "uid": "ets2026-test-01:zenlish-85609-1",
+       "pack": "ets2026-test-01",
+       "n": 25
+      },
+      {
+       "uid": "ets2026-h1-vol18:ets2026-h1-vol18-q014",
+       "pack": "ets2026-h1-vol18",
+       "n": 14
+      },
+      {
+       "uid": "ets2026-test-02:zenlish-85394-1",
+       "pack": "ets2026-test-02",
+       "n": 28
+      },
+      {
+       "uid": "ets2026-test-02:zenlish-85397-1",
+       "pack": "ets2026-test-02",
+       "n": 29
+      },
+      {
+       "uid": "ets2026-test-08:zenlish-86291-1",
+       "pack": "ets2026-test-08",
+       "n": 16
+      },
+      {
+       "uid": "ets2026-test-01:zenlish-85612-1",
+       "pack": "ets2026-test-01",
+       "n": 26
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.easy",
+     "items": [
+      {
+       "uid": "ets2026-h1-vol18:ets2026-h1-vol18-q083",
+       "pack": "ets2026-h1-vol18",
+       "n": 83,
+       "last": 85
+      },
+      {
+       "uid": "ets2026-test-01:zenlish-86227-1",
+       "pack": "ets2026-test-01",
+       "n": 80,
+       "last": 82
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-02:enmi-p2-02-13",
+       "pack": "tts:enmi-p2-02"
+      },
+      {
+       "uid": "tts:enmi-p2-02:enmi-p2-02-03",
+       "pack": "tts:enmi-p2-02"
+      },
+      {
+       "uid": "tts:enmi-p2-03:enmi-p2-03-06",
+       "pack": "tts:enmi-p2-03"
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "tts.p4",
+     "items": [
+      {
+       "uid": "tts:enmi-p4-01:enmi-p4-01-04",
+       "pack": "tts:enmi-p4-01",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d11",
+   "day": 11,
+   "title": "Part 3 · Ý chính, ai, ở đâu",
+   "goal": "Đoán bối cảnh (ai nói, ở đâu, chuyện gì) từ 2–3 lượt đầu.",
+   "tips": [
+    "Câu hỏi đầu nhóm hỏi chủ đề / nơi chốn: nghe kỹ 2–3 lượt đầu.",
+    "Thứ tự câu hỏi theo thứ tự thông tin trong hội thoại."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 47,
+   "blocks": [
+    {
+     "part": 3,
+     "focus": "p3.easy",
+     "items": [
+      {
+       "uid": "ets2026-h1-vol18:ets2026-h1-vol18-q056",
+       "pack": "ets2026-h1-vol18",
+       "n": 56,
+       "last": 58
+      },
+      {
+       "uid": "ets2026-test-01:zenlish-85666-1",
+       "pack": "ets2026-test-01",
+       "n": 50,
+       "last": 52
+      },
+      {
+       "uid": "ets2026-test-02:zenlish-85416-1",
+       "pack": "ets2026-test-02",
+       "n": 35,
+       "last": 37
+      },
+      {
+       "uid": "ets2026-test-03:zenlish-86948-1",
+       "pack": "ets2026-test-03",
+       "n": 32,
+       "last": 34
+      },
+      {
+       "uid": "ets2026-test-04:zenlish-85826-1",
+       "pack": "ets2026-test-04",
+       "n": 32,
+       "last": 34
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "ets2026-test-03:zenlish-86880-1",
+       "pack": "ets2026-test-03",
+       "n": 23
+      },
+      {
+       "uid": "ets2026-test-03:zenlish-86869-1",
+       "pack": "ets2026-test-03",
+       "n": 20
+      },
+      {
+       "uid": "ets2026-test-08:zenlish-86323-1",
+       "pack": "ets2026-test-08",
+       "n": 28
+      },
+      {
+       "uid": "ets2026-test-03:zenlish-86899-1",
+       "pack": "ets2026-test-03",
+       "n": 27
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-03:enmi-p2-03-01",
+       "pack": "tts:enmi-p2-03"
+      },
+      {
+       "uid": "tts:enmi-p2-02:enmi-p2-02-16",
+       "pack": "tts:enmi-p2-02"
+      },
+      {
+       "uid": "tts:enmi-p2-04:enmi-p2-04-05",
+       "pack": "tts:enmi-p2-04"
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-02:enmi-p3-02-02",
+       "pack": "tts:enmi-p3-02",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d12",
+   "day": 12,
+   "title": "Ôn · Part 2 trộn + Part 3",
+   "goal": "Ôn câu sai, giữ phản xạ Part 2.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 10
+   },
+   "minutes": 49,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "ets2026-test-03:zenlish-86925-1",
+       "pack": "ets2026-test-03",
+       "n": 29
+      },
+      {
+       "uid": "ets2026-test-04:zenlish-85785-1",
+       "pack": "ets2026-test-04",
+       "n": 21
+      },
+      {
+       "uid": "ets2026-test-09:zenlish-85932-1",
+       "pack": "ets2026-test-09",
+       "n": 15
+      },
+      {
+       "uid": "ets2026-test-03:zenlish-86932-1",
+       "pack": "ets2026-test-03",
+       "n": 31
+      },
+      {
+       "uid": "ets2026-test-02:zenlish-85377-1",
+       "pack": "ets2026-test-02",
+       "n": 23
+      },
+      {
+       "uid": "ets2026-h1-vol18:ets2026-h1-vol18-q027",
+       "pack": "ets2026-h1-vol18",
+       "n": 27
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.easy",
+     "items": [
+      {
+       "uid": "ets2026-h1-vol18:ets2026-h1-vol18-q059",
+       "pack": "ets2026-h1-vol18",
+       "n": 59,
+       "last": 61
+      },
+      {
+       "uid": "ets2026-test-02:zenlish-85419-1",
+       "pack": "ets2026-test-02",
+       "n": 38,
+       "last": 40
+      },
+      {
+       "uid": "ets2026-test-03:zenlish-86956-1",
+       "pack": "ets2026-test-03",
+       "n": 35,
+       "last": 37
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-03:enmi-p2-03-08",
+       "pack": "tts:enmi-p2-03"
+      },
+      {
+       "uid": "tts:enmi-p2-03:enmi-p2-03-03",
+       "pack": "tts:enmi-p2-03"
+      },
+      {
+       "uid": "tts:enmi-p2-05:enmi-p2-05-06",
+       "pack": "tts:enmi-p2-05"
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-02:enmi-p3-02-03",
+       "pack": "tts:enmi-p3-02",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d13",
+   "day": 13,
+   "title": "Part 3 · Chi tiết và việc tiếp theo",
+   "goal": "Nghe chi tiết theo thứ tự câu hỏi, chú ý câu cuối hội thoại cho câu “việc tiếp theo”.",
+   "tips": [
+    "Câu hỏi đầu nhóm hỏi chủ đề / nơi chốn: nghe kỹ 2–3 lượt đầu.",
+    "Thứ tự câu hỏi theo thứ tự thông tin trong hội thoại."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 41,
+   "blocks": [
+    {
+     "part": 3,
+     "focus": "p3.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-02:zenlish-85422-1",
+       "pack": "ets2026-test-02",
+       "n": 41,
+       "last": 43
+      },
+      {
+       "uid": "ets2026-test-03:zenlish-86964-1",
+       "pack": "ets2026-test-03",
+       "n": 38,
+       "last": 40
+      },
+      {
+       "uid": "ets2026-test-04:zenlish-85830-1",
+       "pack": "ets2026-test-04",
+       "n": 35,
+       "last": 37
+      },
+      {
+       "uid": "ets2026-test-05:zenlish-86749-1",
+       "pack": "ets2026-test-05",
+       "n": 32,
+       "last": 34
+      },
+      {
+       "uid": "ets2026-test-06:zenlish-87393-1",
+       "pack": "ets2026-test-06",
+       "n": 32,
+       "last": 34
+      },
+      {
+       "uid": "ets2026-test-07:zenlish-87630-1",
+       "pack": "ets2026-test-07",
+       "n": 32,
+       "last": 34
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-02:enmi-p3-02-04",
+       "pack": "tts:enmi-p3-02",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d14",
+   "day": 14,
+   "title": "Part 3 · Hàm ý người nói",
+   "goal": "Hiểu ý của câu trích dẫn trong ngữ cảnh, không theo nghĩa đen.",
+   "tips": [
+    "Câu “What does the man mean when he says…”: xét câu đó trong ngữ cảnh ngay trước và sau, không theo nghĩa đen."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 47,
+   "blocks": [
+    {
+     "part": 3,
+     "focus": "p3.intent",
+     "items": [
+      {
+       "uid": "ets2026-h1-vol18:ets2026-h1-vol18-q044",
+       "pack": "ets2026-h1-vol18",
+       "n": 44,
+       "last": 46
+      },
+      {
+       "uid": "ets2026-test-02:zenlish-85435-1",
+       "pack": "ets2026-test-02",
+       "n": 53,
+       "last": 55
+      },
+      {
+       "uid": "ets2026-test-03:zenlish-86988-1",
+       "pack": "ets2026-test-03",
+       "n": 47,
+       "last": 49
+      },
+      {
+       "uid": "ets2026-test-04:zenlish-85846-1",
+       "pack": "ets2026-test-04",
+       "n": 53,
+       "last": 55
+      },
+      {
+       "uid": "ets2026-test-05:zenlish-86960-1",
+       "pack": "ets2026-test-05",
+       "n": 47,
+       "last": 49
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "ets2026-test-04:zenlish-85773-1",
+       "pack": "ets2026-test-04",
+       "n": 16
+      },
+      {
+       "uid": "ets2026-test-04:zenlish-85815-1",
+       "pack": "ets2026-test-04",
+       "n": 29
+      },
+      {
+       "uid": "ets2026-test-10:zenlish-86482-1",
+       "pack": "ets2026-test-10",
+       "n": 19
+      },
+      {
+       "uid": "ets2026-test-04:zenlish-85779-1",
+       "pack": "ets2026-test-04",
+       "n": 18
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-03:enmi-p2-03-13",
+       "pack": "tts:enmi-p2-03"
+      },
+      {
+       "uid": "tts:enmi-p2-03:enmi-p2-03-16",
+       "pack": "tts:enmi-p2-03"
+      },
+      {
+       "uid": "tts:enmi-p2-06:enmi-p2-06-08",
+       "pack": "tts:enmi-p2-06"
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-01:enmi-p3-01-06",
+       "pack": "tts:enmi-p3-01",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d15",
+   "day": 15,
+   "title": "Part 4 · Thông báo, tin nhắn, quảng cáo",
+   "goal": "Nắm khung bài nói: ai → mục đích → chi tiết → yêu cầu.",
+   "tips": [
+    "Bài nói thường: ai nói / nói với ai → mục đích → chi tiết → việc người nghe cần làm.",
+    "Từ khoá “please”, “make sure”, “remember to” báo hiệu câu hỏi “việc tiếp theo”."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 47,
+   "blocks": [
+    {
+     "part": 4,
+     "focus": "p4.easy",
+     "items": [
+      {
+       "uid": "ets2026-h1-vol18:ets2026-h1-vol18-q086",
+       "pack": "ets2026-h1-vol18",
+       "n": 86,
+       "last": 88
+      },
+      {
+       "uid": "ets2026-test-01:zenlish-86233-1",
+       "pack": "ets2026-test-01",
+       "n": 86,
+       "last": 88
+      },
+      {
+       "uid": "ets2026-test-02:zenlish-85468-1",
+       "pack": "ets2026-test-02",
+       "n": 71,
+       "last": 73
+      },
+      {
+       "uid": "ets2026-test-03:zenlish-87217-1",
+       "pack": "ets2026-test-03",
+       "n": 71,
+       "last": 73
+      },
+      {
+       "uid": "ets2026-test-04:zenlish-85953-1",
+       "pack": "ets2026-test-04",
+       "n": 71,
+       "last": 73
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "ets2026-test-04:zenlish-85812-1",
+       "pack": "ets2026-test-04",
+       "n": 28
+      },
+      {
+       "uid": "ets2026-test-06:zenlish-87183-1",
+       "pack": "ets2026-test-06",
+       "n": 10
+      },
+      {
+       "uid": "ets2026-test-10:zenlish-86506-1",
+       "pack": "ets2026-test-10",
+       "n": 23
+      },
+      {
+       "uid": "ets2026-test-04:zenlish-85823-1",
+       "pack": "ets2026-test-04",
+       "n": 31
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-04:enmi-p2-04-02",
+       "pack": "tts:enmi-p2-04"
+      },
+      {
+       "uid": "tts:enmi-p2-04:enmi-p2-04-04",
+       "pack": "tts:enmi-p2-04"
+      },
+      {
+       "uid": "tts:enmi-p2-07:enmi-p2-07-06",
+       "pack": "tts:enmi-p2-07"
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "tts.p4",
+     "items": [
+      {
+       "uid": "tts:enmi-p4-02:enmi-p4-02-01",
+       "pack": "tts:enmi-p4-02",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d16",
+   "day": 16,
+   "title": "Ôn · Part 3 và Part 4",
+   "goal": "Ôn câu sai, thêm bài nói ngắn.",
+   "tips": [
+    "Bài nói thường: ai nói / nói với ai → mục đích → chi tiết → việc người nghe cần làm.",
+    "Từ khoá “please”, “make sure”, “remember to” báo hiệu câu hỏi “việc tiếp theo”."
+   ],
+   "review": {
+    "max": 10
+   },
+   "minutes": 46,
+   "blocks": [
+    {
+     "part": 4,
+     "focus": "p4.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-02:zenlish-85464-1",
+       "pack": "ets2026-test-02",
+       "n": 74,
+       "last": 76
+      },
+      {
+       "uid": "ets2026-test-03:zenlish-87235-1",
+       "pack": "ets2026-test-03",
+       "n": 74,
+       "last": 76
+      },
+      {
+       "uid": "ets2026-test-04:zenlish-85978-1",
+       "pack": "ets2026-test-04",
+       "n": 74,
+       "last": 76
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "ets2026-test-05:zenlish-86613-1",
+       "pack": "ets2026-test-05",
+       "n": 12
+      },
+      {
+       "uid": "ets2026-test-06:zenlish-87360-1",
+       "pack": "ets2026-test-06",
+       "n": 27
+      },
+      {
+       "uid": "ets2026-test-10:zenlish-86522-1",
+       "pack": "ets2026-test-10",
+       "n": 26
+      },
+      {
+       "uid": "ets2026-test-05:zenlish-86697-1",
+       "pack": "ets2026-test-05",
+       "n": 24
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-04:enmi-p2-04-07",
+       "pack": "tts:enmi-p2-04"
+      },
+      {
+       "uid": "tts:enmi-p2-04:enmi-p2-04-15",
+       "pack": "tts:enmi-p2-04"
+      },
+      {
+       "uid": "tts:enmi-p2-08:enmi-p2-08-07",
+       "pack": "tts:enmi-p2-08"
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "tts.p4",
+     "items": [
+      {
+       "uid": "tts:enmi-p4-02:enmi-p4-02-02",
+       "pack": "tts:enmi-p4-02",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d17",
+   "day": 17,
+   "title": "Part 4 · Hàm ý người nói",
+   "goal": "Câu hàm ý trong bài nói: nghe giọng điệu và câu ngay sau.",
+   "tips": [
+    "Câu hàm ý trong bài nói: nghe giọng điệu và câu tiếp theo để biết người nói định nhấn gì."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 47,
+   "blocks": [
+    {
+     "part": 4,
+     "focus": "p4.intent",
+     "items": [
+      {
+       "uid": "ets2026-h1-vol18:ets2026-h1-vol18-q074",
+       "pack": "ets2026-h1-vol18",
+       "n": 74,
+       "last": 76
+      },
+      {
+       "uid": "ets2026-test-01:zenlish-86230-1",
+       "pack": "ets2026-test-01",
+       "n": 83,
+       "last": 85
+      },
+      {
+       "uid": "ets2026-test-02:zenlish-85473-1",
+       "pack": "ets2026-test-02",
+       "n": 77,
+       "last": 79
+      },
+      {
+       "uid": "ets2026-test-03:zenlish-87310-1",
+       "pack": "ets2026-test-03",
+       "n": 83,
+       "last": 85
+      },
+      {
+       "uid": "ets2026-test-04:zenlish-85995-1",
+       "pack": "ets2026-test-04",
+       "n": 80,
+       "last": 82
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "ets2026-test-06:zenlish-87252-1",
+       "pack": "ets2026-test-06",
+       "n": 19
+      },
+      {
+       "uid": "ets2026-test-07:zenlish-87566-1",
+       "pack": "ets2026-test-07",
+       "n": 16
+      },
+      {
+       "uid": "ets2020-test-01:zenlish-17488-1",
+       "pack": "ets2020-test-01",
+       "n": 18
+      },
+      {
+       "uid": "ets2026-test-06:zenlish-89326-1",
+       "pack": "ets2026-test-06",
+       "n": 7
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-04:enmi-p2-04-14",
+       "pack": "tts:enmi-p2-04"
+      },
+      {
+       "uid": "tts:enmi-p2-05:enmi-p2-05-03",
+       "pack": "tts:enmi-p2-05"
+      },
+      {
+       "uid": "tts:enmi-p2-09:enmi-p2-09-07",
+       "pack": "tts:enmi-p2-09"
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "tts.p4",
+     "items": [
+      {
+       "uid": "tts:enmi-p4-01:enmi-p4-01-09",
+       "pack": "tts:enmi-p4-01",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d18",
+   "day": 18,
+   "title": "Part 2 · Tổng hợp dạng khó",
+   "goal": "Dồn các dạng hay sai: đề nghị, lựa chọn, câu đuôi, trần thuật.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 44,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "ets2026-test-08:zenlish-86276-1",
+       "pack": "ets2026-test-08",
+       "n": 11
+      },
+      {
+       "uid": "ets2026-h1-vol18:ets2026-h1-vol18-q026",
+       "pack": "ets2026-h1-vol18",
+       "n": 26
+      },
+      {
+       "uid": "ets2026-test-01:zenlish-85621-1",
+       "pack": "ets2026-test-01",
+       "n": 29
+      },
+      {
+       "uid": "ets2026-h1-vol18:ets2026-h1-vol18-q016",
+       "pack": "ets2026-h1-vol18",
+       "n": 16
+      },
+      {
+       "uid": "ets2026-test-08:zenlish-86296-1",
+       "pack": "ets2026-test-08",
+       "n": 18
+      },
+      {
+       "uid": "ets2026-test-02:zenlish-85331-1",
+       "pack": "ets2026-test-02",
+       "n": 9
+      },
+      {
+       "uid": "ets2026-test-02:zenlish-85374-1",
+       "pack": "ets2026-test-02",
+       "n": 22
+      },
+      {
+       "uid": "ets2026-h1-vol18:ets2026-h1-vol18-q019",
+       "pack": "ets2026-h1-vol18",
+       "n": 19
+      },
+      {
+       "uid": "ets2026-test-09:zenlish-85902-1",
+       "pack": "ets2026-test-09",
+       "n": 7
+      },
+      {
+       "uid": "ets2026-test-02:zenlish-85390-1",
+       "pack": "ets2026-test-02",
+       "n": 27
+      },
+      {
+       "uid": "ets2026-test-02:zenlish-85381-1",
+       "pack": "ets2026-test-02",
+       "n": 24
+      },
+      {
+       "uid": "ets2026-h1-vol18:ets2026-h1-vol18-q020",
+       "pack": "ets2026-h1-vol18",
+       "n": 20
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-02:zenlish-85425-1",
+       "pack": "ets2026-test-02",
+       "n": 44,
+       "last": 46
+      },
+      {
+       "uid": "ets2026-test-03:zenlish-86969-1",
+       "pack": "ets2026-test-03",
+       "n": 41,
+       "last": 43
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-05:enmi-p2-05-01",
+       "pack": "tts:enmi-p2-05"
+      },
+      {
+       "uid": "tts:enmi-p2-05:enmi-p2-05-14",
+       "pack": "tts:enmi-p2-05"
+      },
+      {
+       "uid": "tts:enmi-p2-10:enmi-p2-10-07",
+       "pack": "tts:enmi-p2-10"
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-02:enmi-p3-02-05",
+       "pack": "tts:enmi-p3-02",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d19",
+   "day": 19,
+   "title": "Part 3 · Luyện sâu",
+   "goal": "Sáu hội thoại liền nhau, giữ tập trung đủ lâu như phần thi thật.",
+   "tips": [
+    "Câu hỏi đầu nhóm hỏi chủ đề / nơi chốn: nghe kỹ 2–3 lượt đầu.",
+    "Thứ tự câu hỏi theo thứ tự thông tin trong hội thoại."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 41,
+   "blocks": [
+    {
+     "part": 3,
+     "focus": "p3.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-02:zenlish-85428-1",
+       "pack": "ets2026-test-02",
+       "n": 47,
+       "last": 49
+      },
+      {
+       "uid": "ets2026-test-03:zenlish-86983-1",
+       "pack": "ets2026-test-03",
+       "n": 44,
+       "last": 46
+      },
+      {
+       "uid": "ets2026-test-04:zenlish-85833-1",
+       "pack": "ets2026-test-04",
+       "n": 38,
+       "last": 40
+      },
+      {
+       "uid": "ets2026-test-05:zenlish-86807-1",
+       "pack": "ets2026-test-05",
+       "n": 35,
+       "last": 37
+      },
+      {
+       "uid": "ets2026-test-06:zenlish-87402-1",
+       "pack": "ets2026-test-06",
+       "n": 35,
+       "last": 37
+      },
+      {
+       "uid": "ets2026-test-07:zenlish-87643-1",
+       "pack": "ets2026-test-07",
+       "n": 35,
+       "last": 37
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-03:enmi-p3-03-01",
+       "pack": "tts:enmi-p3-03",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d20",
+   "day": 20,
+   "title": "Ôn · Tổng hợp",
+   "goal": "Ôn câu sai giai đoạn B.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 10
+   },
+   "minutes": 44,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "ets2026-test-06:zenlish-87368-1",
+       "pack": "ets2026-test-06",
+       "n": 28
+      },
+      {
+       "uid": "ets2026-test-07:zenlish-87603-1",
+       "pack": "ets2026-test-07",
+       "n": 25
+      },
+      {
+       "uid": "ets2020-test-01:zenlish-17512-1",
+       "pack": "ets2020-test-01",
+       "n": 28
+      },
+      {
+       "uid": "ets2026-test-06:zenlish-87187-1",
+       "pack": "ets2026-test-06",
+       "n": 13
+      },
+      {
+       "uid": "ets2026-test-04:zenlish-85746-1",
+       "pack": "ets2026-test-04",
+       "n": 10
+      },
+      {
+       "uid": "ets2026-h1-vol18:ets2026-h1-vol18-q031",
+       "pack": "ets2026-h1-vol18",
+       "n": 31
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-02:zenlish-85476-1",
+       "pack": "ets2026-test-02",
+       "n": 80,
+       "last": 82
+      },
+      {
+       "uid": "ets2026-test-03:zenlish-87270-1",
+       "pack": "ets2026-test-03",
+       "n": 77,
+       "last": 79
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-05:enmi-p2-05-08",
+       "pack": "tts:enmi-p2-05"
+      },
+      {
+       "uid": "tts:enmi-p2-06:enmi-p2-06-03",
+       "pack": "tts:enmi-p2-06"
+      },
+      {
+       "uid": "tts:enmi-p2-01:enmi-p2-01-21",
+       "pack": "tts:enmi-p2-01"
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "tts.p4",
+     "items": [
+      {
+       "uid": "tts:enmi-p4-02:enmi-p4-02-03",
+       "pack": "tts:enmi-p4-02",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d21",
+   "day": 21,
+   "title": "Như đề thật · Part 2 nhiều",
+   "goal": "Giữ nhịp nghe liên tục như phòng thi, không dừng giữa chừng.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 46,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "ets2026-test-07:zenlish-87500-1",
+       "pack": "ets2026-test-07",
+       "n": 9
+      },
+      {
+       "uid": "ets2026-test-07:zenlish-87610-1",
+       "pack": "ets2026-test-07",
+       "n": 26
+      },
+      {
+       "uid": "ets2020-test-02:zenlish-17921-1",
+       "pack": "ets2020-test-02",
+       "n": 11
+      },
+      {
+       "uid": "ets2026-test-06:zenlish-87226-1",
+       "pack": "ets2026-test-06",
+       "n": 16
+      },
+      {
+       "uid": "ets2026-test-05:zenlish-86731-1",
+       "pack": "ets2026-test-05",
+       "n": 29
+      },
+      {
+       "uid": "ets2026-test-01:zenlish-85615-1",
+       "pack": "ets2026-test-01",
+       "n": 27
+      },
+      {
+       "uid": "ets2026-test-09:zenlish-85967-1",
+       "pack": "ets2026-test-09",
+       "n": 25
+      },
+      {
+       "uid": "ets2026-test-03:zenlish-86860-1",
+       "pack": "ets2026-test-03",
+       "n": 17
+      },
+      {
+       "uid": "ets2026-test-02:zenlish-85401-1",
+       "pack": "ets2026-test-02",
+       "n": 30
+      },
+      {
+       "uid": "ets2026-h1-vol18:ets2026-h1-vol18-q025",
+       "pack": "ets2026-h1-vol18",
+       "n": 25
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-02:zenlish-85432-1",
+       "pack": "ets2026-test-02",
+       "n": 50,
+       "last": 52
+      },
+      {
+       "uid": "ets2026-test-03:zenlish-87112-1",
+       "pack": "ets2026-test-03",
+       "n": 50,
+       "last": 52
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-02:zenlish-85503-1",
+       "pack": "ets2026-test-02",
+       "n": 83,
+       "last": 85
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-06:enmi-p2-06-01",
+       "pack": "tts:enmi-p2-06"
+      },
+      {
+       "uid": "tts:enmi-p2-06:enmi-p2-06-13",
+       "pack": "tts:enmi-p2-06"
+      },
+      {
+       "uid": "tts:enmi-p2-02:enmi-p2-02-21",
+       "pack": "tts:enmi-p2-02"
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-03:enmi-p3-03-02",
+       "pack": "tts:enmi-p3-03",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d22",
+   "day": 22,
+   "title": "Như đề thật · Part 3 nhiều",
+   "goal": "Giữ nhịp nghe liên tục như phòng thi, không dừng giữa chừng.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 43,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "ets2026-test-07:zenlish-87571-1",
+       "pack": "ets2026-test-07",
+       "n": 14
+      },
+      {
+       "uid": "ets2026-test-08:zenlish-86311-1",
+       "pack": "ets2026-test-08",
+       "n": 23
+      },
+      {
+       "uid": "ets2020-test-02:zenlish-17924-1",
+       "pack": "ets2020-test-02",
+       "n": 14
+      },
+      {
+       "uid": "ets2026-test-06:zenlish-87267-1",
+       "pack": "ets2026-test-06",
+       "n": 21
+      },
+      {
+       "uid": "ets2026-test-06:zenlish-87197-1",
+       "pack": "ets2026-test-06",
+       "n": 11
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-02:zenlish-85438-1",
+       "pack": "ets2026-test-02",
+       "n": 56,
+       "last": 58
+      },
+      {
+       "uid": "ets2026-test-03:zenlish-87122-1",
+       "pack": "ets2026-test-03",
+       "n": 53,
+       "last": 55
+      },
+      {
+       "uid": "ets2026-test-04:zenlish-85837-1",
+       "pack": "ets2026-test-04",
+       "n": 41,
+       "last": 43
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.intent",
+     "items": [
+      {
+       "uid": "ets2026-h1-vol18:ets2026-h1-vol18-q053",
+       "pack": "ets2026-h1-vol18",
+       "n": 53,
+       "last": 55
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-06:enmi-p2-06-10",
+       "pack": "tts:enmi-p2-06"
+      },
+      {
+       "uid": "tts:enmi-p2-07:enmi-p2-07-02",
+       "pack": "tts:enmi-p2-07"
+      },
+      {
+       "uid": "tts:enmi-p2-03:enmi-p2-03-21",
+       "pack": "tts:enmi-p2-03"
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-03:enmi-p3-03-03",
+       "pack": "tts:enmi-p3-03",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d23",
+   "day": 23,
+   "title": "Như đề thật · Part 4 nhiều",
+   "goal": "Giữ nhịp nghe liên tục như phòng thi, không dừng giữa chừng.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 43,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "ets2026-test-07:zenlish-87578-1",
+       "pack": "ets2026-test-07",
+       "n": 17
+      },
+      {
+       "uid": "ets2026-test-09:zenlish-85935-1",
+       "pack": "ets2026-test-09",
+       "n": 16
+      },
+      {
+       "uid": "ets2020-test-02:zenlish-17960-1",
+       "pack": "ets2020-test-02",
+       "n": 23
+      },
+      {
+       "uid": "ets2026-test-06:zenlish-87351-1",
+       "pack": "ets2026-test-06",
+       "n": 26
+      },
+      {
+       "uid": "ets2026-test-07:zenlish-87512-1",
+       "pack": "ets2026-test-07",
+       "n": 12
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-02:zenlish-85485-1",
+       "pack": "ets2026-test-02",
+       "n": 89,
+       "last": 91
+      },
+      {
+       "uid": "ets2026-test-03:zenlish-87289-1",
+       "pack": "ets2026-test-03",
+       "n": 80,
+       "last": 82
+      },
+      {
+       "uid": "ets2026-test-04:zenlish-85992-1",
+       "pack": "ets2026-test-04",
+       "n": 77,
+       "last": 79
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.intent",
+     "items": [
+      {
+       "uid": "ets2026-h1-vol18:ets2026-h1-vol18-q089",
+       "pack": "ets2026-h1-vol18",
+       "n": 89,
+       "last": 91
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-07:enmi-p2-07-03",
+       "pack": "tts:enmi-p2-07"
+      },
+      {
+       "uid": "tts:enmi-p2-07:enmi-p2-07-13",
+       "pack": "tts:enmi-p2-07"
+      },
+      {
+       "uid": "tts:enmi-p2-04:enmi-p2-04-17",
+       "pack": "tts:enmi-p2-04"
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "tts.p4",
+     "items": [
+      {
+       "uid": "tts:enmi-p4-02:enmi-p4-02-04",
+       "pack": "tts:enmi-p4-02",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d24",
+   "day": 24,
+   "title": "Ôn · Như đề thật",
+   "goal": "Ôn câu sai, nghe lại dạng mình hay nhầm.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 12
+   },
+   "minutes": 47,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "ets2026-test-08:zenlish-86284-1",
+       "pack": "ets2026-test-08",
+       "n": 13
+      },
+      {
+       "uid": "ets2026-test-09:zenlish-85952-1",
+       "pack": "ets2026-test-09",
+       "n": 21
+      },
+      {
+       "uid": "ets2020-test-03:zenlish-18439-1",
+       "pack": "ets2020-test-03",
+       "n": 19
+      },
+      {
+       "uid": "ets2026-test-07:zenlish-87562-1",
+       "pack": "ets2026-test-07",
+       "n": 13
+      },
+      {
+       "uid": "ets2026-test-07:zenlish-87612-1",
+       "pack": "ets2026-test-07",
+       "n": 27
+      },
+      {
+       "uid": "ets2026-test-03:zenlish-86942-1",
+       "pack": "ets2026-test-03",
+       "n": 30
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-03:zenlish-87129-1",
+       "pack": "ets2026-test-03",
+       "n": 56,
+       "last": 58
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-03:zenlish-87316-1",
+       "pack": "ets2026-test-03",
+       "n": 86,
+       "last": 88
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-07:enmi-p2-07-09",
+       "pack": "tts:enmi-p2-07"
+      },
+      {
+       "uid": "tts:enmi-p2-08:enmi-p2-08-03",
+       "pack": "tts:enmi-p2-08"
+      },
+      {
+       "uid": "tts:enmi-p2-05:enmi-p2-05-17",
+       "pack": "tts:enmi-p2-05"
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-03:enmi-p3-03-04",
+       "pack": "tts:enmi-p3-03",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d25",
+   "day": 25,
+   "title": "Như đề thật · Part 3 nhiều",
+   "goal": "Giữ nhịp nghe liên tục như phòng thi, không dừng giữa chừng.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 43,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "ets2026-test-08:zenlish-86316-1",
+       "pack": "ets2026-test-08",
+       "n": 25
+      },
+      {
+       "uid": "ets2026-test-09:zenlish-85970-1",
+       "pack": "ets2026-test-09",
+       "n": 26
+      },
+      {
+       "uid": "ets2023-test-01:zenlish-57216-1",
+       "pack": "ets2023-test-01",
+       "n": 7
+      },
+      {
+       "uid": "ets2026-test-07:zenlish-87581-1",
+       "pack": "ets2026-test-07",
+       "n": 18
+      },
+      {
+       "uid": "ets2026-test-08:zenlish-86286-1",
+       "pack": "ets2026-test-08",
+       "n": 14
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-04:zenlish-85841-1",
+       "pack": "ets2026-test-04",
+       "n": 44,
+       "last": 46
+      },
+      {
+       "uid": "ets2026-test-05:zenlish-86883-1",
+       "pack": "ets2026-test-05",
+       "n": 38,
+       "last": 40
+      },
+      {
+       "uid": "ets2026-test-06:zenlish-87437-1",
+       "pack": "ets2026-test-06",
+       "n": 38,
+       "last": 40
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.intent",
+     "items": [
+      {
+       "uid": "ets2026-test-02:zenlish-85441-1",
+       "pack": "ets2026-test-02",
+       "n": 59,
+       "last": 61
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-08:enmi-p2-08-01",
+       "pack": "tts:enmi-p2-08"
+      },
+      {
+       "uid": "tts:enmi-p2-08:enmi-p2-08-13",
+       "pack": "tts:enmi-p2-08"
+      },
+      {
+       "uid": "tts:enmi-p2-06:enmi-p2-06-22",
+       "pack": "tts:enmi-p2-06"
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-04:enmi-p3-04-01",
+       "pack": "tts:enmi-p3-04",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d26",
+   "day": 26,
+   "title": "Như đề thật · Part 4 nhiều",
+   "goal": "Giữ nhịp nghe liên tục như phòng thi, không dừng giữa chừng.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 43,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "ets2026-test-08:zenlish-86320-1",
+       "pack": "ets2026-test-08",
+       "n": 27
+      },
+      {
+       "uid": "ets2026-test-10:zenlish-86500-1",
+       "pack": "ets2026-test-10",
+       "n": 22
+      },
+      {
+       "uid": "ets2023-test-01:zenlish-57224-1",
+       "pack": "ets2023-test-01",
+       "n": 14
+      },
+      {
+       "uid": "ets2026-test-07:zenlish-87589-1",
+       "pack": "ets2026-test-07",
+       "n": 21
+      },
+      {
+       "uid": "ets2026-test-08:zenlish-86326-1",
+       "pack": "ets2026-test-08",
+       "n": 29
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-04:zenlish-86008-1",
+       "pack": "ets2026-test-04",
+       "n": 83,
+       "last": 85
+      },
+      {
+       "uid": "ets2026-test-05:zenlish-87031-1",
+       "pack": "ets2026-test-05",
+       "n": 71,
+       "last": 73
+      },
+      {
+       "uid": "ets2026-test-06:zenlish-87654-1",
+       "pack": "ets2026-test-06",
+       "n": 71,
+       "last": 73
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.intent",
+     "items": [
+      {
+       "uid": "ets2026-h1-vol18:ets2026-h1-vol18-q092",
+       "pack": "ets2026-h1-vol18",
+       "n": 92,
+       "last": 94
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-08:enmi-p2-08-09",
+       "pack": "tts:enmi-p2-08"
+      },
+      {
+       "uid": "tts:enmi-p2-09:enmi-p2-09-02",
+       "pack": "tts:enmi-p2-09"
+      },
+      {
+       "uid": "tts:enmi-p2-07:enmi-p2-07-22",
+       "pack": "tts:enmi-p2-07"
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "tts.p4",
+     "items": [
+      {
+       "uid": "tts:enmi-p4-03:enmi-p4-03-01",
+       "pack": "tts:enmi-p4-03",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d27",
+   "day": 27,
+   "title": "Như đề thật · Part 2 nhiều",
+   "goal": "Giữ nhịp nghe liên tục như phòng thi, không dừng giữa chừng.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 46,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "ets2026-test-09:zenlish-85929-1",
+       "pack": "ets2026-test-09",
+       "n": 14
+      },
+      {
+       "uid": "ets2020-test-01:zenlish-17467-1",
+       "pack": "ets2020-test-01",
+       "n": 7
+      },
+      {
+       "uid": "ets2023-test-01:zenlish-57237-1",
+       "pack": "ets2023-test-01",
+       "n": 17
+      },
+      {
+       "uid": "ets2026-test-08:zenlish-86299-1",
+       "pack": "ets2026-test-08",
+       "n": 19
+      },
+      {
+       "uid": "ets2026-test-09:zenlish-85961-1",
+       "pack": "ets2026-test-09",
+       "n": 23
+      },
+      {
+       "uid": "ets2026-test-04:zenlish-85792-1",
+       "pack": "ets2026-test-04",
+       "n": 22
+      },
+      {
+       "uid": "ets2026-test-10:zenlish-86401-1",
+       "pack": "ets2026-test-10",
+       "n": 7
+      },
+      {
+       "uid": "ets2026-test-03:zenlish-86885-1",
+       "pack": "ets2026-test-03",
+       "n": 24
+      },
+      {
+       "uid": "ets2026-test-02:zenlish-85404-1",
+       "pack": "ets2026-test-02",
+       "n": 31
+      },
+      {
+       "uid": "ets2026-test-01:zenlish-85568-1",
+       "pack": "ets2026-test-01",
+       "n": 12
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-04:zenlish-85844-1",
+       "pack": "ets2026-test-04",
+       "n": 47,
+       "last": 49
+      },
+      {
+       "uid": "ets2026-test-05:zenlish-86914-1",
+       "pack": "ets2026-test-05",
+       "n": 41,
+       "last": 43
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-04:zenlish-86021-1",
+       "pack": "ets2026-test-04",
+       "n": 89,
+       "last": 91
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-09:enmi-p2-09-03",
+       "pack": "tts:enmi-p2-09"
+      },
+      {
+       "uid": "tts:enmi-p2-09:enmi-p2-09-13",
+       "pack": "tts:enmi-p2-09"
+      },
+      {
+       "uid": "tts:enmi-p2-08:enmi-p2-08-22",
+       "pack": "tts:enmi-p2-08"
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-04:enmi-p3-04-02",
+       "pack": "tts:enmi-p3-04",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d28",
+   "day": 28,
+   "title": "Ôn · Như đề thật",
+   "goal": "Ôn câu sai, nghe lại dạng mình hay nhầm.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 12
+   },
+   "minutes": 47,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "ets2026-test-09:zenlish-85940-1",
+       "pack": "ets2026-test-09",
+       "n": 17
+      },
+      {
+       "uid": "ets2020-test-01:zenlish-17476-1",
+       "pack": "ets2020-test-01",
+       "n": 12
+      },
+      {
+       "uid": "collection3-test-01:dtn-139894-14",
+       "pack": "collection3-test-01",
+       "n": 14
+      },
+      {
+       "uid": "ets2026-test-08:zenlish-86303-1",
+       "pack": "ets2026-test-08",
+       "n": 21
+      },
+      {
+       "uid": "ets2020-test-01:zenlish-17468-1",
+       "pack": "ets2020-test-01",
+       "n": 8
+      },
+      {
+       "uid": "ets2026-test-04:zenlish-85808-1",
+       "pack": "ets2026-test-04",
+       "n": 27
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-04:zenlish-85857-1",
+       "pack": "ets2026-test-04",
+       "n": 50,
+       "last": 52
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-04:zenlish-86040-1",
+       "pack": "ets2026-test-04",
+       "n": 95,
+       "last": 97
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-09:enmi-p2-09-09",
+       "pack": "tts:enmi-p2-09"
+      },
+      {
+       "uid": "tts:enmi-p2-10:enmi-p2-10-02",
+       "pack": "tts:enmi-p2-10"
+      },
+      {
+       "uid": "tts:enmi-p2-09:enmi-p2-09-22",
+       "pack": "tts:enmi-p2-09"
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-04:enmi-p3-04-03",
+       "pack": "tts:enmi-p3-04",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d29",
+   "day": 29,
+   "title": "Như đề thật · Part 4 nhiều",
+   "goal": "Giữ nhịp nghe liên tục như phòng thi, không dừng giữa chừng.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 43,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "ets2026-test-09:zenlish-85957-1",
+       "pack": "ets2026-test-09",
+       "n": 22
+      },
+      {
+       "uid": "ets2020-test-02:zenlish-17914-1",
+       "pack": "ets2020-test-02",
+       "n": 8
+      },
+      {
+       "uid": "collection3-test-01:dtn-139894-22",
+       "pack": "collection3-test-01",
+       "n": 22
+      },
+      {
+       "uid": "ets2026-test-09:zenlish-85912-1",
+       "pack": "ets2026-test-09",
+       "n": 9
+      },
+      {
+       "uid": "ets2020-test-01:zenlish-17481-1",
+       "pack": "ets2020-test-01",
+       "n": 14
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-04:zenlish-86047-1",
+       "pack": "ets2026-test-04",
+       "n": 98,
+       "last": 100
+      },
+      {
+       "uid": "ets2026-test-05:zenlish-87035-1",
+       "pack": "ets2026-test-05",
+       "n": 74,
+       "last": 76
+      },
+      {
+       "uid": "ets2026-test-06:zenlish-87678-1",
+       "pack": "ets2026-test-06",
+       "n": 80,
+       "last": 82
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.intent",
+     "items": [
+      {
+       "uid": "ets2026-test-01:zenlish-86239-1",
+       "pack": "ets2026-test-01",
+       "n": 89,
+       "last": 91
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-10:enmi-p2-10-03",
+       "pack": "tts:enmi-p2-10"
+      },
+      {
+       "uid": "tts:enmi-p2-10:enmi-p2-10-13",
+       "pack": "tts:enmi-p2-10"
+      },
+      {
+       "uid": "tts:enmi-p2-10:enmi-p2-10-22",
+       "pack": "tts:enmi-p2-10"
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "tts.p4",
+     "items": [
+      {
+       "uid": "tts:enmi-p4-03:enmi-p4-03-02",
+       "pack": "tts:enmi-p4-03",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d30",
+   "day": 30,
+   "title": "Như đề thật · Part 2 nhiều",
+   "goal": "Giữ nhịp nghe liên tục như phòng thi, không dừng giữa chừng.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 46,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "ets2026-test-10:zenlish-86425-1",
+       "pack": "ets2026-test-10",
+       "n": 11
+      },
+      {
+       "uid": "ets2020-test-03:zenlish-18433-1",
+       "pack": "ets2020-test-03",
+       "n": 13
+      },
+      {
+       "uid": "collection3-test-02:dtn-139898-31",
+       "pack": "collection3-test-02",
+       "n": 31
+      },
+      {
+       "uid": "ets2026-test-09:zenlish-85949-1",
+       "pack": "ets2026-test-09",
+       "n": 20
+      },
+      {
+       "uid": "ets2020-test-01:zenlish-17491-1",
+       "pack": "ets2020-test-01",
+       "n": 19
+      },
+      {
+       "uid": "ets2026-test-05:zenlish-86662-1",
+       "pack": "ets2026-test-05",
+       "n": 18
+      },
+      {
+       "uid": "ets2026-test-10:zenlish-86453-1",
+       "pack": "ets2026-test-10",
+       "n": 14
+      },
+      {
+       "uid": "ets2026-test-05:zenlish-86589-1",
+       "pack": "ets2026-test-05",
+       "n": 8
+      },
+      {
+       "uid": "ets2026-test-03:zenlish-86875-1",
+       "pack": "ets2026-test-03",
+       "n": 22
+      },
+      {
+       "uid": "ets2026-test-01:zenlish-85583-1",
+       "pack": "ets2026-test-01",
+       "n": 17
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-04:zenlish-85859-1",
+       "pack": "ets2026-test-04",
+       "n": 56,
+       "last": 58
+      },
+      {
+       "uid": "ets2026-test-05:zenlish-86930-1",
+       "pack": "ets2026-test-05",
+       "n": 44,
+       "last": 46
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-05:zenlish-87042-1",
+       "pack": "ets2026-test-05",
+       "n": 80,
+       "last": 82
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-10:enmi-p2-10-09",
+       "pack": "tts:enmi-p2-10"
+      },
+      {
+       "uid": "tts:enmi-p2-01:enmi-p2-01-25",
+       "pack": "tts:enmi-p2-01"
+      },
+      {
+       "uid": "tts:enmi-p2-01:enmi-p2-01-46",
+       "pack": "tts:enmi-p2-01"
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-04:enmi-p3-04-04",
+       "pack": "tts:enmi-p3-04",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d31",
+   "day": 31,
+   "title": "Như đề thật · Part 3 nhiều",
+   "goal": "Giữ nhịp nghe liên tục như phòng thi, không dừng giữa chừng.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 43,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "ets2026-test-10:zenlish-86428-1",
+       "pack": "ets2026-test-10",
+       "n": 12
+      },
+      {
+       "uid": "ets2020-test-03:zenlish-18440-1",
+       "pack": "ets2020-test-03",
+       "n": 20
+      },
+      {
+       "uid": "collection3-test-04:dtn-139906-7",
+       "pack": "collection3-test-04",
+       "n": 7
+      },
+      {
+       "uid": "ets2026-test-09:zenlish-85985-1",
+       "pack": "ets2026-test-09",
+       "n": 30
+      },
+      {
+       "uid": "ets2020-test-02:zenlish-17928-1",
+       "pack": "ets2020-test-02",
+       "n": 13
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-04:zenlish-85875-1",
+       "pack": "ets2026-test-04",
+       "n": 62,
+       "last": 64
+      },
+      {
+       "uid": "ets2026-test-05:zenlish-86974-1",
+       "pack": "ets2026-test-05",
+       "n": 50,
+       "last": 52
+      },
+      {
+       "uid": "ets2026-test-06:zenlish-87463-1",
+       "pack": "ets2026-test-06",
+       "n": 41,
+       "last": 43
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.intent",
+     "items": [
+      {
+       "uid": "ets2026-test-03:zenlish-87137-1",
+       "pack": "ets2026-test-03",
+       "n": 59,
+       "last": 61
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-01:enmi-p2-01-19",
+       "pack": "tts:enmi-p2-01"
+      },
+      {
+       "uid": "tts:enmi-p2-02:enmi-p2-02-25",
+       "pack": "tts:enmi-p2-02"
+      },
+      {
+       "uid": "tts:enmi-p2-01:enmi-p2-01-50",
+       "pack": "tts:enmi-p2-01"
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-05:enmi-p3-05-01",
+       "pack": "tts:enmi-p3-05",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d32",
+   "day": 32,
+   "title": "Ôn · Như đề thật",
+   "goal": "Ôn câu sai, nghe lại dạng mình hay nhầm.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 12
+   },
+   "minutes": 47,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "ets2020-test-01:zenlish-17492-1",
+       "pack": "ets2020-test-01",
+       "n": 20
+      },
+      {
+       "uid": "ets2020-test-03:zenlish-18444-1",
+       "pack": "ets2020-test-03",
+       "n": 24
+      },
+      {
+       "uid": "collection3-test-04:dtn-139906-8",
+       "pack": "collection3-test-04",
+       "n": 8
+      },
+      {
+       "uid": "ets2026-test-10:zenlish-86461-1",
+       "pack": "ets2026-test-10",
+       "n": 15
+      },
+      {
+       "uid": "ets2020-test-03:zenlish-18434-1",
+       "pack": "ets2020-test-03",
+       "n": 14
+      },
+      {
+       "uid": "ets2026-test-05:zenlish-86718-1",
+       "pack": "ets2026-test-05",
+       "n": 27
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-04:zenlish-85880-1",
+       "pack": "ets2026-test-04",
+       "n": 65,
+       "last": 67
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-05:zenlish-87054-1",
+       "pack": "ets2026-test-05",
+       "n": 89,
+       "last": 91
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-01:enmi-p2-01-30",
+       "pack": "tts:enmi-p2-01"
+      },
+      {
+       "uid": "tts:enmi-p2-03:enmi-p2-03-25",
+       "pack": "tts:enmi-p2-03"
+      },
+      {
+       "uid": "tts:enmi-p2-02:enmi-p2-02-46",
+       "pack": "tts:enmi-p2-02"
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-05:enmi-p3-05-02",
+       "pack": "tts:enmi-p3-05",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d33",
+   "day": 33,
+   "title": "Như đề thật · Part 2 nhiều",
+   "goal": "Giữ nhịp nghe liên tục như phòng thi, không dừng giữa chừng.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 46,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "ets2020-test-01:zenlish-17504-1",
+       "pack": "ets2020-test-01",
+       "n": 26
+      },
+      {
+       "uid": "ets2023-test-01:zenlish-57222-1",
+       "pack": "ets2023-test-01",
+       "n": 12
+      },
+      {
+       "uid": "collection3-test-04:dtn-139906-16",
+       "pack": "collection3-test-04",
+       "n": 16
+      },
+      {
+       "uid": "ets2026-test-10:zenlish-86487-1",
+       "pack": "ets2026-test-10",
+       "n": 20
+      },
+      {
+       "uid": "ets2020-test-03:zenlish-18464-1",
+       "pack": "ets2020-test-03",
+       "n": 25
+      },
+      {
+       "uid": "ets2026-test-06:zenlish-87260-1",
+       "pack": "ets2026-test-06",
+       "n": 20
+      },
+      {
+       "uid": "ets2020-test-01:zenlish-17482-1",
+       "pack": "ets2020-test-01",
+       "n": 15
+      },
+      {
+       "uid": "ets2026-test-05:zenlish-86602-1",
+       "pack": "ets2026-test-05",
+       "n": 10
+      },
+      {
+       "uid": "ets2026-test-04:zenlish-85790-1",
+       "pack": "ets2026-test-04",
+       "n": 20
+      },
+      {
+       "uid": "ets2026-test-01:zenlish-85605-1",
+       "pack": "ets2026-test-01",
+       "n": 24
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-05:zenlish-86980-1",
+       "pack": "ets2026-test-05",
+       "n": 53,
+       "last": 55
+      },
+      {
+       "uid": "ets2026-test-06:zenlish-87481-1",
+       "pack": "ets2026-test-06",
+       "n": 44,
+       "last": 46
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-05:zenlish-87059-1",
+       "pack": "ets2026-test-05",
+       "n": 92,
+       "last": 94
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-02:enmi-p2-02-19",
+       "pack": "tts:enmi-p2-02"
+      },
+      {
+       "uid": "tts:enmi-p2-04:enmi-p2-04-25",
+       "pack": "tts:enmi-p2-04"
+      },
+      {
+       "uid": "tts:enmi-p2-02:enmi-p2-02-50",
+       "pack": "tts:enmi-p2-02"
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-05:enmi-p3-05-03",
+       "pack": "tts:enmi-p3-05",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d34",
+   "day": 34,
+   "title": "Như đề thật · Part 3 nhiều",
+   "goal": "Giữ nhịp nghe liên tục như phòng thi, không dừng giữa chừng.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 43,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "ets2020-test-01:zenlish-17747-1",
+       "pack": "ets2020-test-01",
+       "n": 30
+      },
+      {
+       "uid": "ets2023-test-01:zenlish-57240-1",
+       "pack": "ets2023-test-01",
+       "n": 20
+      },
+      {
+       "uid": "collection3-test-04:dtn-139906-20",
+       "pack": "collection3-test-04",
+       "n": 20
+      },
+      {
+       "uid": "ets2020-test-01:zenlish-17495-1",
+       "pack": "ets2020-test-01",
+       "n": 22
+      },
+      {
+       "uid": "ets2023-test-01:zenlish-57220-1",
+       "pack": "ets2023-test-01",
+       "n": 10
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-05:zenlish-86999-1",
+       "pack": "ets2026-test-05",
+       "n": 59,
+       "last": 61
+      },
+      {
+       "uid": "ets2026-test-06:zenlish-87561-1",
+       "pack": "ets2026-test-06",
+       "n": 47,
+       "last": 49
+      },
+      {
+       "uid": "ets2026-test-07:zenlish-87648-1",
+       "pack": "ets2026-test-07",
+       "n": 38,
+       "last": 40
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.intent",
+     "items": [
+      {
+       "uid": "ets2026-test-04:zenlish-85864-1",
+       "pack": "ets2026-test-04",
+       "n": 59,
+       "last": 61
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-02:enmi-p2-02-30",
+       "pack": "tts:enmi-p2-02"
+      },
+      {
+       "uid": "tts:enmi-p2-05:enmi-p2-05-27",
+       "pack": "tts:enmi-p2-05"
+      },
+      {
+       "uid": "tts:enmi-p2-03:enmi-p2-03-46",
+       "pack": "tts:enmi-p2-03"
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-05:enmi-p3-05-04",
+       "pack": "tts:enmi-p3-05",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d35",
+   "day": 35,
+   "title": "Như đề thật · Part 4 nhiều",
+   "goal": "Giữ nhịp nghe liên tục như phòng thi, không dừng giữa chừng.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 43,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "ets2020-test-02:zenlish-17911-1",
+       "pack": "ets2020-test-02",
+       "n": 7
+      },
+      {
+       "uid": "collection3-test-02:dtn-139898-29",
+       "pack": "collection3-test-02",
+       "n": 29
+      },
+      {
+       "uid": "collection3-test-04:dtn-139906-29",
+       "pack": "collection3-test-04",
+       "n": 29
+      },
+      {
+       "uid": "ets2020-test-02:zenlish-17915-1",
+       "pack": "ets2020-test-02",
+       "n": 9
+      },
+      {
+       "uid": "ets2023-test-01:zenlish-57242-1",
+       "pack": "ets2023-test-01",
+       "n": 22
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-06:zenlish-87683-1",
+       "pack": "ets2026-test-06",
+       "n": 83,
+       "last": 85
+      },
+      {
+       "uid": "ets2026-test-07:zenlish-89015-1",
+       "pack": "ets2026-test-07",
+       "n": 71,
+       "last": 73
+      },
+      {
+       "uid": "ets2026-test-08:zenlish-87623-1",
+       "pack": "ets2026-test-08",
+       "n": 71,
+       "last": 73
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.intent",
+     "items": [
+      {
+       "uid": "ets2026-test-01:zenlish-86245-1",
+       "pack": "ets2026-test-01",
+       "n": 92,
+       "last": 94
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-03:enmi-p2-03-19",
+       "pack": "tts:enmi-p2-03"
+      },
+      {
+       "uid": "tts:enmi-p2-06:enmi-p2-06-18",
+       "pack": "tts:enmi-p2-06"
+      },
+      {
+       "uid": "tts:enmi-p2-03:enmi-p2-03-50",
+       "pack": "tts:enmi-p2-03"
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "tts.p4",
+     "items": [
+      {
+       "uid": "tts:enmi-p4-03:enmi-p4-03-03",
+       "pack": "tts:enmi-p4-03",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d36",
+   "day": 36,
+   "title": "Ôn · Như đề thật",
+   "goal": "Ôn câu sai, nghe lại dạng mình hay nhầm.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 12
+   },
+   "minutes": 47,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "ets2020-test-02:zenlish-17943-1",
+       "pack": "ets2020-test-02",
+       "n": 16
+      },
+      {
+       "uid": "collection3-test-02:dtn-139898-30",
+       "pack": "collection3-test-02",
+       "n": 30
+      },
+      {
+       "uid": "collection3-test-05:dtn-139910-7",
+       "pack": "collection3-test-05",
+       "n": 7
+      },
+      {
+       "uid": "ets2020-test-03:zenlish-18429-1",
+       "pack": "ets2020-test-03",
+       "n": 9
+      },
+      {
+       "uid": "collection3-test-02:dtn-139898-13",
+       "pack": "collection3-test-02",
+       "n": 13
+      },
+      {
+       "uid": "ets2026-test-07:zenlish-87597-1",
+       "pack": "ets2026-test-07",
+       "n": 23
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-06:zenlish-87573-1",
+       "pack": "ets2026-test-06",
+       "n": 50,
+       "last": 52
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-06:zenlish-87698-1",
+       "pack": "ets2026-test-06",
+       "n": 89,
+       "last": 91
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-03:enmi-p2-03-30",
+       "pack": "tts:enmi-p2-03"
+      },
+      {
+       "uid": "tts:enmi-p2-07:enmi-p2-07-18",
+       "pack": "tts:enmi-p2-07"
+      },
+      {
+       "uid": "tts:enmi-p2-04:enmi-p2-04-46",
+       "pack": "tts:enmi-p2-04"
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-06:enmi-p3-06-01",
+       "pack": "tts:enmi-p3-06",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d37",
+   "day": 37,
+   "title": "Như đề thật · Part 3 nhiều",
+   "goal": "Giữ nhịp nghe liên tục như phòng thi, không dừng giữa chừng.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 43,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "ets2020-test-02:zenlish-17945-1",
+       "pack": "ets2020-test-02",
+       "n": 19
+      },
+      {
+       "uid": "collection3-test-03:dtn-139902-12",
+       "pack": "collection3-test-03",
+       "n": 12
+      },
+      {
+       "uid": "collection3-test-05:dtn-139910-16",
+       "pack": "collection3-test-05",
+       "n": 16
+      },
+      {
+       "uid": "ets2023-test-01:zenlish-57223-1",
+       "pack": "ets2023-test-01",
+       "n": 13
+      },
+      {
+       "uid": "collection3-test-02:dtn-139898-27",
+       "pack": "collection3-test-02",
+       "n": 27
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-06:zenlish-87596-1",
+       "pack": "ets2026-test-06",
+       "n": 56,
+       "last": 58
+      },
+      {
+       "uid": "ets2026-test-07:zenlish-89498-1",
+       "pack": "ets2026-test-07",
+       "n": 41,
+       "last": 43
+      },
+      {
+       "uid": "ets2026-test-08:zenlish-86340-1",
+       "pack": "ets2026-test-08",
+       "n": 32,
+       "last": 34
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.intent",
+     "items": [
+      {
+       "uid": "ets2026-test-05:zenlish-86993-1",
+       "pack": "ets2026-test-05",
+       "n": 56,
+       "last": 58
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-04:enmi-p2-04-21",
+       "pack": "tts:enmi-p2-04"
+      },
+      {
+       "uid": "tts:enmi-p2-08:enmi-p2-08-18",
+       "pack": "tts:enmi-p2-08"
+      },
+      {
+       "uid": "tts:enmi-p2-04:enmi-p2-04-49",
+       "pack": "tts:enmi-p2-04"
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-06:enmi-p3-06-02",
+       "pack": "tts:enmi-p3-06",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d38",
+   "day": 38,
+   "title": "Như đề thật · Part 4 nhiều",
+   "goal": "Giữ nhịp nghe liên tục như phòng thi, không dừng giữa chừng.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 43,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "ets2020-test-02:zenlish-17985-1",
+       "pack": "ets2020-test-02",
+       "n": 28
+      },
+      {
+       "uid": "collection3-test-03:dtn-139902-17",
+       "pack": "collection3-test-03",
+       "n": 17
+      },
+      {
+       "uid": "collection3-test-05:dtn-139910-25",
+       "pack": "collection3-test-05",
+       "n": 25
+      },
+      {
+       "uid": "ets2023-test-01:zenlish-57241-1",
+       "pack": "ets2023-test-01",
+       "n": 21
+      },
+      {
+       "uid": "collection3-test-03:dtn-139902-13",
+       "pack": "collection3-test-03",
+       "n": 13
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-06:zenlish-89375-1",
+       "pack": "ets2026-test-06",
+       "n": 92,
+       "last": 94
+      },
+      {
+       "uid": "ets2026-test-07:zenlish-89019-1",
+       "pack": "ets2026-test-07",
+       "n": 74,
+       "last": 76
+      },
+      {
+       "uid": "ets2026-test-08:zenlish-87639-1",
+       "pack": "ets2026-test-08",
+       "n": 77,
+       "last": 79
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.intent",
+     "items": [
+      {
+       "uid": "ets2026-test-02:zenlish-85479-1",
+       "pack": "ets2026-test-02",
+       "n": 86,
+       "last": 88
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-04:enmi-p2-04-33",
+       "pack": "tts:enmi-p2-04"
+      },
+      {
+       "uid": "tts:enmi-p2-09:enmi-p2-09-18",
+       "pack": "tts:enmi-p2-09"
+      },
+      {
+       "uid": "tts:enmi-p2-05:enmi-p2-05-36",
+       "pack": "tts:enmi-p2-05"
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "tts.p4",
+     "items": [
+      {
+       "uid": "tts:enmi-p4-03:enmi-p4-03-04",
+       "pack": "tts:enmi-p4-03",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d39",
+   "day": 39,
+   "title": "Như đề thật · Part 2 nhiều",
+   "goal": "Giữ nhịp nghe liên tục như phòng thi, không dừng giữa chừng.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 46,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "ets2020-test-03:zenlish-18428-1",
+       "pack": "ets2020-test-03",
+       "n": 8
+      },
+      {
+       "uid": "collection3-test-04:dtn-139906-27",
+       "pack": "collection3-test-04",
+       "n": 27
+      },
+      {
+       "uid": "collection3-test-07:dtn-139918-18",
+       "pack": "collection3-test-07",
+       "n": 18
+      },
+      {
+       "uid": "collection3-test-01:dtn-139894-8",
+       "pack": "collection3-test-01",
+       "n": 8
+      },
+      {
+       "uid": "collection3-test-03:dtn-139902-30",
+       "pack": "collection3-test-03",
+       "n": 30
+      },
+      {
+       "uid": "ets2026-test-08:zenlish-86266-1",
+       "pack": "ets2026-test-08",
+       "n": 8
+      },
+      {
+       "uid": "ets2020-test-02:zenlish-17918-1",
+       "pack": "ets2020-test-02",
+       "n": 12
+      },
+      {
+       "uid": "ets2026-test-05:zenlish-86735-1",
+       "pack": "ets2026-test-05",
+       "n": 30
+      },
+      {
+       "uid": "ets2026-test-04:zenlish-85802-1",
+       "pack": "ets2026-test-04",
+       "n": 25
+      },
+      {
+       "uid": "ets2026-test-01:zenlish-85624-1",
+       "pack": "ets2026-test-01",
+       "n": 30
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-07:zenlish-87670-1",
+       "pack": "ets2026-test-07",
+       "n": 44,
+       "last": 46
+      },
+      {
+       "uid": "ets2026-test-08:zenlish-86409-1",
+       "pack": "ets2026-test-08",
+       "n": 35,
+       "last": 37
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-07:zenlish-89021-1",
+       "pack": "ets2026-test-07",
+       "n": 77,
+       "last": 79
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-05:enmi-p2-05-19",
+       "pack": "tts:enmi-p2-05"
+      },
+      {
+       "uid": "tts:enmi-p2-10:enmi-p2-10-18",
+       "pack": "tts:enmi-p2-10"
+      },
+      {
+       "uid": "tts:enmi-p2-05:enmi-p2-05-50",
+       "pack": "tts:enmi-p2-05"
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-06:enmi-p3-06-03",
+       "pack": "tts:enmi-p3-06",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d40",
+   "day": 40,
+   "title": "Ôn · Như đề thật",
+   "goal": "Ôn câu sai, nghe lại dạng mình hay nhầm.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 12
+   },
+   "minutes": 47,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "ets2020-test-03:zenlish-18430-1",
+       "pack": "ets2020-test-03",
+       "n": 10
+      },
+      {
+       "uid": "collection3-test-06:dtn-139914-11",
+       "pack": "collection3-test-06",
+       "n": 11
+      },
+      {
+       "uid": "collection3-test-07:dtn-139918-19",
+       "pack": "collection3-test-07",
+       "n": 19
+      },
+      {
+       "uid": "collection3-test-01:dtn-139894-10",
+       "pack": "collection3-test-01",
+       "n": 10
+      },
+      {
+       "uid": "collection3-test-04:dtn-139906-30",
+       "pack": "collection3-test-04",
+       "n": 30
+      },
+      {
+       "uid": "ets2026-test-08:zenlish-86301-1",
+       "pack": "ets2026-test-08",
+       "n": 20
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-07:zenlish-87681-1",
+       "pack": "ets2026-test-07",
+       "n": 47,
+       "last": 49
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-07:zenlish-89027-1",
+       "pack": "ets2026-test-07",
+       "n": 83,
+       "last": 85
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-05:enmi-p2-05-29",
+       "pack": "tts:enmi-p2-05"
+      },
+      {
+       "uid": "tts:enmi-p2-01:enmi-p2-01-35",
+       "pack": "tts:enmi-p2-01"
+      },
+      {
+       "uid": "tts:enmi-p2-06:enmi-p2-06-36",
+       "pack": "tts:enmi-p2-06"
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-06:enmi-p3-06-04",
+       "pack": "tts:enmi-p3-06",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d41",
+   "day": 41,
+   "title": "Như đề thật · Part 4 nhiều",
+   "goal": "Giữ nhịp nghe liên tục như phòng thi, không dừng giữa chừng.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 43,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "ets2020-test-03:zenlish-18436-1",
+       "pack": "ets2020-test-03",
+       "n": 16
+      },
+      {
+       "uid": "collection3-test-06:dtn-139914-12",
+       "pack": "collection3-test-06",
+       "n": 12
+      },
+      {
+       "uid": "collection3-test-07:dtn-139918-22",
+       "pack": "collection3-test-07",
+       "n": 22
+      },
+      {
+       "uid": "collection3-test-03:dtn-139902-26",
+       "pack": "collection3-test-03",
+       "n": 26
+      },
+      {
+       "uid": "collection3-test-05:dtn-139910-22",
+       "pack": "collection3-test-05",
+       "n": 22
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-07:zenlish-89031-1",
+       "pack": "ets2026-test-07",
+       "n": 89,
+       "last": 91
+      },
+      {
+       "uid": "ets2026-test-08:zenlish-87656-1",
+       "pack": "ets2026-test-08",
+       "n": 83,
+       "last": 85
+      },
+      {
+       "uid": "ets2026-test-09:zenlish-86137-1",
+       "pack": "ets2026-test-09",
+       "n": 71,
+       "last": 73
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.intent",
+     "items": [
+      {
+       "uid": "ets2026-test-02:zenlish-85488-1",
+       "pack": "ets2026-test-02",
+       "n": 92,
+       "last": 94
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-06:enmi-p2-06-17",
+       "pack": "tts:enmi-p2-06"
+      },
+      {
+       "uid": "tts:enmi-p2-02:enmi-p2-02-35",
+       "pack": "tts:enmi-p2-02"
+      },
+      {
+       "uid": "tts:enmi-p2-07:enmi-p2-07-36",
+       "pack": "tts:enmi-p2-07"
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "tts.p4",
+     "items": [
+      {
+       "uid": "tts:enmi-p4-04:enmi-p4-04-01",
+       "pack": "tts:enmi-p4-04",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d42",
+   "day": 42,
+   "title": "Như đề thật · Part 2 nhiều",
+   "goal": "Giữ nhịp nghe liên tục như phòng thi, không dừng giữa chừng.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 46,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "ets2023-test-01:zenlish-57218-1",
+       "pack": "ets2023-test-01",
+       "n": 8
+      },
+      {
+       "uid": "collection3-test-06:dtn-139914-13",
+       "pack": "collection3-test-06",
+       "n": 13
+      },
+      {
+       "uid": "collection3-test-08:dtn-140183-15",
+       "pack": "collection3-test-08",
+       "n": 15
+      },
+      {
+       "uid": "collection3-test-04:dtn-139906-22",
+       "pack": "collection3-test-04",
+       "n": 22
+      },
+      {
+       "uid": "collection3-test-06:dtn-139914-8",
+       "pack": "collection3-test-06",
+       "n": 8
+      },
+      {
+       "uid": "ets2026-test-08:zenlish-86305-1",
+       "pack": "ets2026-test-08",
+       "n": 22
+      },
+      {
+       "uid": "ets2020-test-02:zenlish-17946-1",
+       "pack": "ets2020-test-02",
+       "n": 18
+      },
+      {
+       "uid": "ets2026-test-06:zenlish-87241-1",
+       "pack": "ets2026-test-06",
+       "n": 18
+      },
+      {
+       "uid": "ets2026-test-05:zenlish-86685-1",
+       "pack": "ets2026-test-05",
+       "n": 22
+      },
+      {
+       "uid": "ets2026-test-02:zenlish-85358-1",
+       "pack": "ets2026-test-02",
+       "n": 17
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-07:zenlish-87687-1",
+       "pack": "ets2026-test-07",
+       "n": 50,
+       "last": 52
+      },
+      {
+       "uid": "ets2026-test-08:zenlish-86460-1",
+       "pack": "ets2026-test-08",
+       "n": 38,
+       "last": 40
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-08:zenlish-87689-1",
+       "pack": "ets2026-test-08",
+       "n": 89,
+       "last": 91
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-06:enmi-p2-06-29",
+       "pack": "tts:enmi-p2-06"
+      },
+      {
+       "uid": "tts:enmi-p2-03:enmi-p2-03-35",
+       "pack": "tts:enmi-p2-03"
+      },
+      {
+       "uid": "tts:enmi-p2-08:enmi-p2-08-36",
+       "pack": "tts:enmi-p2-08"
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-01:enmi-p3-01-07",
+       "pack": "tts:enmi-p3-01",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d43",
+   "day": 43,
+   "title": "Như đề thật · Part 3 nhiều",
+   "goal": "Giữ nhịp nghe liên tục như phòng thi, không dừng giữa chừng.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 43,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "ets2023-test-01:zenlish-57219-1",
+       "pack": "ets2023-test-01",
+       "n": 9
+      },
+      {
+       "uid": "collection3-test-06:dtn-139914-21",
+       "pack": "collection3-test-06",
+       "n": 21
+      },
+      {
+       "uid": "collection3-test-10:dtn-140204-14",
+       "pack": "collection3-test-10",
+       "n": 14
+      },
+      {
+       "uid": "collection3-test-04:dtn-139906-28",
+       "pack": "collection3-test-04",
+       "n": 28
+      },
+      {
+       "uid": "collection3-test-06:dtn-139914-10",
+       "pack": "collection3-test-06",
+       "n": 10
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-07:zenlish-87696-1",
+       "pack": "ets2026-test-07",
+       "n": 56,
+       "last": 58
+      },
+      {
+       "uid": "ets2026-test-08:zenlish-86502-1",
+       "pack": "ets2026-test-08",
+       "n": 41,
+       "last": 43
+      },
+      {
+       "uid": "ets2026-test-09:zenlish-87513-1",
+       "pack": "ets2026-test-09",
+       "n": 32,
+       "last": 34
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.intent",
+     "items": [
+      {
+       "uid": "ets2026-test-06:zenlish-87587-1",
+       "pack": "ets2026-test-06",
+       "n": 53,
+       "last": 55
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-07:enmi-p2-07-17",
+       "pack": "tts:enmi-p2-07"
+      },
+      {
+       "uid": "tts:enmi-p2-04:enmi-p2-04-34",
+       "pack": "tts:enmi-p2-04"
+      },
+      {
+       "uid": "tts:enmi-p2-09:enmi-p2-09-36",
+       "pack": "tts:enmi-p2-09"
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-01:enmi-p3-01-08",
+       "pack": "tts:enmi-p3-01",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d44",
+   "day": 44,
+   "title": "Ôn · Như đề thật",
+   "goal": "Ôn câu sai, nghe lại dạng mình hay nhầm.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 12
+   },
+   "minutes": 47,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "ets2023-test-01:zenlish-57245-1",
+       "pack": "ets2023-test-01",
+       "n": 25
+      },
+      {
+       "uid": "collection3-test-07:dtn-139918-12",
+       "pack": "collection3-test-07",
+       "n": 12
+      },
+      {
+       "uid": "collection3-test-10:dtn-140204-20",
+       "pack": "collection3-test-10",
+       "n": 20
+      },
+      {
+       "uid": "collection3-test-05:dtn-139910-14",
+       "pack": "collection3-test-05",
+       "n": 14
+      },
+      {
+       "uid": "collection3-test-08:dtn-140183-18",
+       "pack": "collection3-test-08",
+       "n": 18
+      },
+      {
+       "uid": "ets2026-test-08:zenlish-86314-1",
+       "pack": "ets2026-test-08",
+       "n": 24
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-08:zenlish-86559-1",
+       "pack": "ets2026-test-08",
+       "n": 44,
+       "last": 46
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-09:zenlish-86147-1",
+       "pack": "ets2026-test-09",
+       "n": 74,
+       "last": 76
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-07:enmi-p2-07-29",
+       "pack": "tts:enmi-p2-07"
+      },
+      {
+       "uid": "tts:enmi-p2-05:enmi-p2-05-39",
+       "pack": "tts:enmi-p2-05"
+      },
+      {
+       "uid": "tts:enmi-p2-10:enmi-p2-10-36",
+       "pack": "tts:enmi-p2-10"
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-01:enmi-p3-01-09",
+       "pack": "tts:enmi-p3-01",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d45",
+   "day": 45,
+   "title": "Như đề thật · Part 2 nhiều",
+   "goal": "Giữ nhịp nghe liên tục như phòng thi, không dừng giữa chừng.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 46,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "ets2023-test-01:zenlish-57246-1",
+       "pack": "ets2023-test-01",
+       "n": 26
+      },
+      {
+       "uid": "collection3-test-08:dtn-140183-23",
+       "pack": "collection3-test-08",
+       "n": 23
+      },
+      {
+       "uid": "collection3-test-10:dtn-140204-26",
+       "pack": "collection3-test-10",
+       "n": 26
+      },
+      {
+       "uid": "collection3-test-05:dtn-139910-17",
+       "pack": "collection3-test-05",
+       "n": 17
+      },
+      {
+       "uid": "collection3-test-08:dtn-140183-24",
+       "pack": "collection3-test-08",
+       "n": 24
+      },
+      {
+       "uid": "ets2026-test-08:zenlish-86318-1",
+       "pack": "ets2026-test-08",
+       "n": 26
+      },
+      {
+       "uid": "ets2020-test-02:zenlish-17948-1",
+       "pack": "ets2020-test-02",
+       "n": 21
+      },
+      {
+       "uid": "ets2026-test-06:zenlish-87341-1",
+       "pack": "ets2026-test-06",
+       "n": 25
+      },
+      {
+       "uid": "ets2026-test-05:zenlish-86706-1",
+       "pack": "ets2026-test-05",
+       "n": 25
+      },
+      {
+       "uid": "ets2026-test-02:zenlish-85365-1",
+       "pack": "ets2026-test-02",
+       "n": 19
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-08:zenlish-86566-1",
+       "pack": "ets2026-test-08",
+       "n": 47,
+       "last": 49
+      },
+      {
+       "uid": "ets2026-test-09:zenlish-86028-1",
+       "pack": "ets2026-test-09",
+       "n": 35,
+       "last": 37
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-09:zenlish-87418-1",
+       "pack": "ets2026-test-09",
+       "n": 77,
+       "last": 79
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-08:enmi-p2-08-17",
+       "pack": "tts:enmi-p2-08"
+      },
+      {
+       "uid": "tts:enmi-p2-06:enmi-p2-06-39",
+       "pack": "tts:enmi-p2-06"
+      },
+      {
+       "uid": "tts:enmi-p2-02:enmi-p2-02-04",
+       "pack": "tts:enmi-p2-02"
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-01:enmi-p3-01-10",
+       "pack": "tts:enmi-p3-01",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d46",
+   "day": 46,
+   "title": "Như đề thật · Part 3 nhiều",
+   "goal": "Giữ nhịp nghe liên tục như phòng thi, không dừng giữa chừng.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 43,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "collection3-test-01:dtn-139894-7",
+       "pack": "collection3-test-01",
+       "n": 7
+      },
+      {
+       "uid": "collection3-test-09:dtn-140194-23",
+       "pack": "collection3-test-09",
+       "n": 23
+      },
+      {
+       "uid": "collection3-test-05:dtn-139910-27",
+       "pack": "collection3-test-05",
+       "n": 27
+      },
+      {
+       "uid": "collection3-test-08:dtn-140183-28",
+       "pack": "collection3-test-08",
+       "n": 28
+      },
+      {
+       "uid": "ets2026-test-09:zenlish-85946-1",
+       "pack": "ets2026-test-09",
+       "n": 19
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-08:zenlish-86569-1",
+       "pack": "ets2026-test-08",
+       "n": 50,
+       "last": 52
+      },
+      {
+       "uid": "ets2026-test-09:zenlish-86037-1",
+       "pack": "ets2026-test-09",
+       "n": 38,
+       "last": 40
+      },
+      {
+       "uid": "ets2026-test-10:zenlish-86898-1",
+       "pack": "ets2026-test-10",
+       "n": 32,
+       "last": 34
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.intent",
+     "items": [
+      {
+       "uid": "ets2026-test-06:zenlish-87605-1",
+       "pack": "ets2026-test-06",
+       "n": 59,
+       "last": 61
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-08:enmi-p2-08-29",
+       "pack": "tts:enmi-p2-08"
+      },
+      {
+       "uid": "tts:enmi-p2-07:enmi-p2-07-39",
+       "pack": "tts:enmi-p2-07"
+      },
+      {
+       "uid": "tts:enmi-p2-02:enmi-p2-02-15",
+       "pack": "tts:enmi-p2-02"
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-02:enmi-p3-02-06",
+       "pack": "tts:enmi-p3-02",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d47",
+   "day": 47,
+   "title": "Như đề thật · Part 4 nhiều",
+   "goal": "Giữ nhịp nghe liên tục như phòng thi, không dừng giữa chừng.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 43,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "collection3-test-01:dtn-139894-9",
+       "pack": "collection3-test-01",
+       "n": 9
+      },
+      {
+       "uid": "collection3-test-09:dtn-140194-27",
+       "pack": "collection3-test-09",
+       "n": 27
+      },
+      {
+       "uid": "collection3-test-06:dtn-139914-15",
+       "pack": "collection3-test-06",
+       "n": 15
+      },
+      {
+       "uid": "collection3-test-09:dtn-140194-18",
+       "pack": "collection3-test-09",
+       "n": 18
+      },
+      {
+       "uid": "ets2026-test-09:zenlish-85977-1",
+       "pack": "ets2026-test-09",
+       "n": 28
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-09:zenlish-87431-1",
+       "pack": "ets2026-test-09",
+       "n": 83,
+       "last": 85
+      },
+      {
+       "uid": "ets2026-test-10:zenlish-86815-1",
+       "pack": "ets2026-test-10",
+       "n": 71,
+       "last": 73
+      },
+      {
+       "uid": "ets2020-test-01:zenlish-17574-1",
+       "pack": "ets2020-test-01",
+       "n": 71,
+       "last": 73
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.intent",
+     "items": [
+      {
+       "uid": "ets2026-test-03:zenlish-87321-1",
+       "pack": "ets2026-test-03",
+       "n": 89,
+       "last": 91
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-09:enmi-p2-09-17",
+       "pack": "tts:enmi-p2-09"
+      },
+      {
+       "uid": "tts:enmi-p2-08:enmi-p2-08-39",
+       "pack": "tts:enmi-p2-08"
+      },
+      {
+       "uid": "tts:enmi-p2-03:enmi-p2-03-04",
+       "pack": "tts:enmi-p2-03"
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "tts.p4",
+     "items": [
+      {
+       "uid": "tts:enmi-p4-04:enmi-p4-04-02",
+       "pack": "tts:enmi-p4-04",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d48",
+   "day": 48,
+   "title": "Ôn · Như đề thật",
+   "goal": "Ôn câu sai, nghe lại dạng mình hay nhầm.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 12
+   },
+   "minutes": 47,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "collection3-test-01:dtn-139894-19",
+       "pack": "collection3-test-01",
+       "n": 19
+      },
+      {
+       "uid": "collection3-test-10:dtn-140204-7",
+       "pack": "collection3-test-10",
+       "n": 7
+      },
+      {
+       "uid": "collection3-test-06:dtn-139914-16",
+       "pack": "collection3-test-06",
+       "n": 16
+      },
+      {
+       "uid": "collection3-test-10:dtn-140204-23",
+       "pack": "collection3-test-10",
+       "n": 23
+      },
+      {
+       "uid": "ets2026-test-09:zenlish-85988-1",
+       "pack": "ets2026-test-09",
+       "n": 31
+      },
+      {
+       "uid": "ets2020-test-02:zenlish-17980-1",
+       "pack": "ets2020-test-02",
+       "n": 26
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-08:zenlish-86584-1",
+       "pack": "ets2026-test-08",
+       "n": 56,
+       "last": 58
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-09:zenlish-87484-1",
+       "pack": "ets2026-test-09",
+       "n": 89,
+       "last": 91
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-09:enmi-p2-09-29",
+       "pack": "tts:enmi-p2-09"
+      },
+      {
+       "uid": "tts:enmi-p2-09:enmi-p2-09-39",
+       "pack": "tts:enmi-p2-09"
+      },
+      {
+       "uid": "tts:enmi-p2-03:enmi-p2-03-15",
+       "pack": "tts:enmi-p2-03"
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-02:enmi-p3-02-07",
+       "pack": "tts:enmi-p3-02",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d49",
+   "day": 49,
+   "title": "Như đề thật · Part 3 nhiều",
+   "goal": "Giữ nhịp nghe liên tục như phòng thi, không dừng giữa chừng.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 43,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "collection3-test-01:dtn-139894-24",
+       "pack": "collection3-test-01",
+       "n": 24
+      },
+      {
+       "uid": "collection3-test-10:dtn-140204-24",
+       "pack": "collection3-test-10",
+       "n": 24
+      },
+      {
+       "uid": "collection3-test-06:dtn-139914-22",
+       "pack": "collection3-test-06",
+       "n": 22
+      },
+      {
+       "uid": "collection3-test-10:dtn-140204-25",
+       "pack": "collection3-test-10",
+       "n": 25
+      },
+      {
+       "uid": "ets2026-test-10:zenlish-86514-1",
+       "pack": "ets2026-test-10",
+       "n": 25
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-09:zenlish-86044-1",
+       "pack": "ets2026-test-09",
+       "n": 41,
+       "last": 43
+      },
+      {
+       "uid": "ets2026-test-10:zenlish-86574-1",
+       "pack": "ets2026-test-10",
+       "n": 35,
+       "last": 37
+      },
+      {
+       "uid": "ets2020-test-01:zenlish-17525-1",
+       "pack": "ets2020-test-01",
+       "n": 32,
+       "last": 34
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.intent",
+     "items": [
+      {
+       "uid": "ets2026-test-07:zenlish-87691-1",
+       "pack": "ets2026-test-07",
+       "n": 53,
+       "last": 55
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-10:enmi-p2-10-17",
+       "pack": "tts:enmi-p2-10"
+      },
+      {
+       "uid": "tts:enmi-p2-10:enmi-p2-10-39",
+       "pack": "tts:enmi-p2-10"
+      },
+      {
+       "uid": "tts:enmi-p2-04:enmi-p2-04-03",
+       "pack": "tts:enmi-p2-04"
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-02:enmi-p3-02-08",
+       "pack": "tts:enmi-p3-02",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d50",
+   "day": 50,
+   "title": "Như đề thật · Part 4 nhiều",
+   "goal": "Giữ nhịp nghe liên tục như phòng thi, không dừng giữa chừng.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 43,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "collection3-test-01:dtn-139894-25",
+       "pack": "collection3-test-01",
+       "n": 25
+      },
+      {
+       "uid": "collection3-test-10:dtn-140204-27",
+       "pack": "collection3-test-10",
+       "n": 27
+      },
+      {
+       "uid": "collection3-test-07:dtn-139918-28",
+       "pack": "collection3-test-07",
+       "n": 28
+      },
+      {
+       "uid": "collection3-test-10:dtn-140204-29",
+       "pack": "collection3-test-10",
+       "n": 29
+      },
+      {
+       "uid": "ets2026-test-10:zenlish-86535-1",
+       "pack": "ets2026-test-10",
+       "n": 29
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-10:zenlish-86922-1",
+       "pack": "ets2026-test-10",
+       "n": 74,
+       "last": 76
+      },
+      {
+       "uid": "ets2020-test-01:zenlish-17581-1",
+       "pack": "ets2020-test-01",
+       "n": 74,
+       "last": 76
+      },
+      {
+       "uid": "ets2020-test-02:zenlish-18077-1",
+       "pack": "ets2020-test-02",
+       "n": 71,
+       "last": 73
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.intent",
+     "items": [
+      {
+       "uid": "ets2026-test-03:zenlish-87332-1",
+       "pack": "ets2026-test-03",
+       "n": 92,
+       "last": 94
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-10:enmi-p2-10-29",
+       "pack": "tts:enmi-p2-10"
+      },
+      {
+       "uid": "tts:enmi-p2-04:enmi-p2-04-13",
+       "pack": "tts:enmi-p2-04"
+      },
+      {
+       "uid": "tts:enmi-p2-02:enmi-p2-02-09",
+       "pack": "tts:enmi-p2-02"
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "tts.p4",
+     "items": [
+      {
+       "uid": "tts:enmi-p4-04:enmi-p4-04-03",
+       "pack": "tts:enmi-p4-04",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d51",
+   "day": 51,
+   "title": "Như đề thật · Part 2 nhiều",
+   "goal": "Giữ nhịp nghe liên tục như phòng thi, không dừng giữa chừng.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 46,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "collection3-test-02:dtn-139898-10",
+       "pack": "collection3-test-02",
+       "n": 10
+      },
+      {
+       "uid": "collection3-test-08:dtn-140183-7",
+       "pack": "collection3-test-08",
+       "n": 7
+      },
+      {
+       "uid": "ets2020-test-01:zenlish-17479-1",
+       "pack": "ets2020-test-01",
+       "n": 13
+      },
+      {
+       "uid": "ets2023-test-01:zenlish-57221-1",
+       "pack": "ets2023-test-01",
+       "n": 11
+      },
+      {
+       "uid": "ets2026-test-07:zenlish-87593-1",
+       "pack": "ets2026-test-07",
+       "n": 22
+      },
+      {
+       "uid": "ets2026-test-05:zenlish-86725-1",
+       "pack": "ets2026-test-05",
+       "n": 28
+      },
+      {
+       "uid": "ets2026-test-02:zenlish-85371-1",
+       "pack": "ets2026-test-02",
+       "n": 21
+      },
+      {
+       "uid": "collection3-test-02:dtn-139898-15",
+       "pack": "collection3-test-02",
+       "n": 15
+      },
+      {
+       "uid": "collection3-test-08:dtn-140183-10",
+       "pack": "collection3-test-08",
+       "n": 10
+      },
+      {
+       "uid": "ets2020-test-01:zenlish-17499-1",
+       "pack": "ets2020-test-01",
+       "n": 23
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-09:zenlish-86061-1",
+       "pack": "ets2026-test-09",
+       "n": 47,
+       "last": 49
+      },
+      {
+       "uid": "ets2026-test-10:zenlish-86608-1",
+       "pack": "ets2026-test-10",
+       "n": 41,
+       "last": 43
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-10:zenlish-86953-1",
+       "pack": "ets2026-test-10",
+       "n": 80,
+       "last": 82
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-01:enmi-p2-01-39",
+       "pack": "tts:enmi-p2-01"
+      },
+      {
+       "uid": "tts:enmi-p2-05:enmi-p2-05-04",
+       "pack": "tts:enmi-p2-05"
+      },
+      {
+       "uid": "tts:enmi-p2-03:enmi-p2-03-09",
+       "pack": "tts:enmi-p2-03"
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-02:enmi-p3-02-09",
+       "pack": "tts:enmi-p3-02",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d52",
+   "day": 52,
+   "title": "Ôn · Như đề thật",
+   "goal": "Ôn câu sai, nghe lại dạng mình hay nhầm.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 12
+   },
+   "minutes": 47,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "collection3-test-03:dtn-139902-7",
+       "pack": "collection3-test-03",
+       "n": 7
+      },
+      {
+       "uid": "collection3-test-08:dtn-140183-20",
+       "pack": "collection3-test-08",
+       "n": 20
+      },
+      {
+       "uid": "ets2020-test-01:zenlish-17500-1",
+       "pack": "ets2020-test-01",
+       "n": 24
+      },
+      {
+       "uid": "ets2023-test-01:zenlish-57243-1",
+       "pack": "ets2023-test-01",
+       "n": 23
+      },
+      {
+       "uid": "ets2026-test-09:zenlish-85964-1",
+       "pack": "ets2026-test-09",
+       "n": 24
+      },
+      {
+       "uid": "ets2026-test-06:zenlish-87272-1",
+       "pack": "ets2026-test-06",
+       "n": 23
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-09:zenlish-86085-1",
+       "pack": "ets2026-test-09",
+       "n": 50,
+       "last": 52
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-10:zenlish-87167-1",
+       "pack": "ets2026-test-10",
+       "n": 83,
+       "last": 85
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-02:enmi-p2-02-39",
+       "pack": "tts:enmi-p2-02"
+      },
+      {
+       "uid": "tts:enmi-p2-05:enmi-p2-05-13",
+       "pack": "tts:enmi-p2-05"
+      },
+      {
+       "uid": "tts:enmi-p2-04:enmi-p2-04-10",
+       "pack": "tts:enmi-p2-04"
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-02:enmi-p3-02-10",
+       "pack": "tts:enmi-p3-02",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d53",
+   "day": 53,
+   "title": "Như đề thật · Part 4 nhiều",
+   "goal": "Giữ nhịp nghe liên tục như phòng thi, không dừng giữa chừng.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 43,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "collection3-test-03:dtn-139902-10",
+       "pack": "collection3-test-03",
+       "n": 10
+      },
+      {
+       "uid": "collection3-test-09:dtn-140194-22",
+       "pack": "collection3-test-09",
+       "n": 22
+      },
+      {
+       "uid": "ets2020-test-01:zenlish-17398-1",
+       "pack": "ets2020-test-01",
+       "n": 31
+      },
+      {
+       "uid": "ets2023-test-01:zenlish-57259-1",
+       "pack": "ets2023-test-01",
+       "n": 29
+      },
+      {
+       "uid": "ets2026-test-10:zenlish-86415-1",
+       "pack": "ets2026-test-10",
+       "n": 9
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-10:zenlish-87227-1",
+       "pack": "ets2026-test-10",
+       "n": 89,
+       "last": 91
+      },
+      {
+       "uid": "ets2020-test-01:zenlish-17582-1",
+       "pack": "ets2020-test-01",
+       "n": 77,
+       "last": 79
+      },
+      {
+       "uid": "ets2020-test-02:zenlish-18081-1",
+       "pack": "ets2020-test-02",
+       "n": 74,
+       "last": 76
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.intent",
+     "items": [
+      {
+       "uid": "ets2026-test-04:zenlish-86013-1",
+       "pack": "ets2026-test-04",
+       "n": 86,
+       "last": 88
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-03:enmi-p2-03-39",
+       "pack": "tts:enmi-p2-03"
+      },
+      {
+       "uid": "tts:enmi-p2-06:enmi-p2-06-04",
+       "pack": "tts:enmi-p2-06"
+      },
+      {
+       "uid": "tts:enmi-p2-05:enmi-p2-05-09",
+       "pack": "tts:enmi-p2-05"
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "tts.p4",
+     "items": [
+      {
+       "uid": "tts:enmi-p4-04:enmi-p4-04-04",
+       "pack": "tts:enmi-p4-04",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d54",
+   "day": 54,
+   "title": "Như đề thật · Part 2 nhiều",
+   "goal": "Giữ nhịp nghe liên tục như phòng thi, không dừng giữa chừng.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 46,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "collection3-test-03:dtn-139902-15",
+       "pack": "collection3-test-03",
+       "n": 15
+      },
+      {
+       "uid": "collection3-test-09:dtn-140194-25",
+       "pack": "collection3-test-09",
+       "n": 25
+      },
+      {
+       "uid": "ets2020-test-02:zenlish-17920-1",
+       "pack": "ets2020-test-02",
+       "n": 10
+      },
+      {
+       "uid": "collection3-test-01:dtn-139894-11",
+       "pack": "collection3-test-01",
+       "n": 11
+      },
+      {
+       "uid": "ets2026-test-10:zenlish-86445-1",
+       "pack": "ets2026-test-10",
+       "n": 13
+      },
+      {
+       "uid": "ets2026-test-06:zenlish-87378-1",
+       "pack": "ets2026-test-06",
+       "n": 29
+      },
+      {
+       "uid": "ets2026-test-02:zenlish-85384-1",
+       "pack": "ets2026-test-02",
+       "n": 25
+      },
+      {
+       "uid": "collection3-test-04:dtn-139906-13",
+       "pack": "collection3-test-04",
+       "n": 13
+      },
+      {
+       "uid": "collection3-test-09:dtn-140194-30",
+       "pack": "collection3-test-09",
+       "n": 30
+      },
+      {
+       "uid": "ets2020-test-02:zenlish-17926-1",
+       "pack": "ets2020-test-02",
+       "n": 15
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-09:zenlish-86097-1",
+       "pack": "ets2026-test-09",
+       "n": 56,
+       "last": 58
+      },
+      {
+       "uid": "ets2026-test-10:zenlish-86620-1",
+       "pack": "ets2026-test-10",
+       "n": 44,
+       "last": 46
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.easy",
+     "items": [
+      {
+       "uid": "ets2020-test-01:zenlish-17591-1",
+       "pack": "ets2020-test-01",
+       "n": 89,
+       "last": 91
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-04:enmi-p2-04-39",
+       "pack": "tts:enmi-p2-04"
+      },
+      {
+       "uid": "tts:enmi-p2-06:enmi-p2-06-11",
+       "pack": "tts:enmi-p2-06"
+      },
+      {
+       "uid": "tts:enmi-p2-06:enmi-p2-06-12",
+       "pack": "tts:enmi-p2-06"
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-03:enmi-p3-03-05",
+       "pack": "tts:enmi-p3-03",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d55",
+   "day": 55,
+   "title": "Như đề thật · Part 3 nhiều",
+   "goal": "Giữ nhịp nghe liên tục như phòng thi, không dừng giữa chừng.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 43,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "collection3-test-04:dtn-139906-24",
+       "pack": "collection3-test-04",
+       "n": 24
+      },
+      {
+       "uid": "collection3-test-10:dtn-140204-15",
+       "pack": "collection3-test-10",
+       "n": 15
+      },
+      {
+       "uid": "ets2020-test-02:zenlish-17959-1",
+       "pack": "ets2020-test-02",
+       "n": 22
+      },
+      {
+       "uid": "collection3-test-01:dtn-139894-13",
+       "pack": "collection3-test-01",
+       "n": 13
+      },
+      {
+       "uid": "ets2026-test-10:zenlish-86550-1",
+       "pack": "ets2026-test-10",
+       "n": 31
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-09:zenlish-86104-1",
+       "pack": "ets2026-test-09",
+       "n": 59,
+       "last": 61
+      },
+      {
+       "uid": "ets2026-test-10:zenlish-86627-1",
+       "pack": "ets2026-test-10",
+       "n": 47,
+       "last": 49
+      },
+      {
+       "uid": "ets2020-test-01:zenlish-17527-1",
+       "pack": "ets2020-test-01",
+       "n": 35,
+       "last": 37
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.intent",
+     "items": [
+      {
+       "uid": "ets2026-test-07:zenlish-87736-1",
+       "pack": "ets2026-test-07",
+       "n": 59,
+       "last": 61
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-05:enmi-p2-05-34",
+       "pack": "tts:enmi-p2-05"
+      },
+      {
+       "uid": "tts:enmi-p2-07:enmi-p2-07-04",
+       "pack": "tts:enmi-p2-07"
+      },
+      {
+       "uid": "tts:enmi-p2-07:enmi-p2-07-10",
+       "pack": "tts:enmi-p2-07"
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-03:enmi-p3-03-06",
+       "pack": "tts:enmi-p3-03",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d56",
+   "day": 56,
+   "title": "Ôn · Như đề thật",
+   "goal": "Ôn câu sai, nghe lại dạng mình hay nhầm.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 12
+   },
+   "minutes": 47,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "collection3-test-04:dtn-139906-31",
+       "pack": "collection3-test-04",
+       "n": 31
+      },
+      {
+       "uid": "ets2020-test-03:zenlish-18424-1",
+       "pack": "ets2020-test-03",
+       "n": 7
+      },
+      {
+       "uid": "collection3-test-01:dtn-139894-15",
+       "pack": "collection3-test-01",
+       "n": 15
+      },
+      {
+       "uid": "ets2020-test-01:zenlish-17470-1",
+       "pack": "ets2020-test-01",
+       "n": 9
+      },
+      {
+       "uid": "ets2026-test-06:zenlish-87381-1",
+       "pack": "ets2026-test-06",
+       "n": 30
+      },
+      {
+       "uid": "ets2026-test-03:zenlish-86894-1",
+       "pack": "ets2026-test-03",
+       "n": 26
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-10:zenlish-86654-1",
+       "pack": "ets2026-test-10",
+       "n": 53,
+       "last": 55
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.easy",
+     "items": [
+      {
+       "uid": "ets2020-test-02:zenlish-18089-1",
+       "pack": "ets2020-test-02",
+       "n": 80,
+       "last": 82
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-05:enmi-p2-05-45",
+       "pack": "tts:enmi-p2-05"
+      },
+      {
+       "uid": "tts:enmi-p2-07:enmi-p2-07-14",
+       "pack": "tts:enmi-p2-07"
+      },
+      {
+       "uid": "tts:enmi-p2-08:enmi-p2-08-10",
+       "pack": "tts:enmi-p2-08"
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-03:enmi-p3-03-07",
+       "pack": "tts:enmi-p3-03",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d57",
+   "day": 57,
+   "title": "Như đề thật · Part 2 nhiều",
+   "goal": "Giữ nhịp nghe liên tục như phòng thi, không dừng giữa chừng.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 46,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "collection3-test-05:dtn-139910-13",
+       "pack": "collection3-test-05",
+       "n": 13
+      },
+      {
+       "uid": "ets2020-test-03:zenlish-18441-1",
+       "pack": "ets2020-test-03",
+       "n": 21
+      },
+      {
+       "uid": "collection3-test-01:dtn-139894-31",
+       "pack": "collection3-test-01",
+       "n": 31
+      },
+      {
+       "uid": "ets2020-test-01:zenlish-17485-1",
+       "pack": "ets2020-test-01",
+       "n": 16
+      },
+      {
+       "uid": "ets2026-test-07:zenlish-87600-1",
+       "pack": "ets2026-test-07",
+       "n": 24
+      },
+      {
+       "uid": "ets2026-test-04:zenlish-85769-1",
+       "pack": "ets2026-test-04",
+       "n": 15
+      },
+      {
+       "uid": "collection3-test-05:dtn-139910-15",
+       "pack": "collection3-test-05",
+       "n": 15
+      },
+      {
+       "uid": "ets2020-test-03:zenlish-18443-1",
+       "pack": "ets2020-test-03",
+       "n": 23
+      },
+      {
+       "uid": "collection3-test-02:dtn-139898-20",
+       "pack": "collection3-test-02",
+       "n": 20
+      },
+      {
+       "uid": "ets2020-test-02:zenlish-17977-1",
+       "pack": "ets2020-test-02",
+       "n": 25
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-10:zenlish-86679-1",
+       "pack": "ets2026-test-10",
+       "n": 56,
+       "last": 58
+      },
+      {
+       "uid": "ets2020-test-01:zenlish-17532-1",
+       "pack": "ets2020-test-01",
+       "n": 38,
+       "last": 40
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.easy",
+     "items": [
+      {
+       "uid": "ets2020-test-02:zenlish-18101-1",
+       "pack": "ets2020-test-02",
+       "n": 86,
+       "last": 88
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-06:enmi-p2-06-34",
+       "pack": "tts:enmi-p2-06"
+      },
+      {
+       "uid": "tts:enmi-p2-08:enmi-p2-08-04",
+       "pack": "tts:enmi-p2-08"
+      },
+      {
+       "uid": "tts:enmi-p2-09:enmi-p2-09-10",
+       "pack": "tts:enmi-p2-09"
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-03:enmi-p3-03-08",
+       "pack": "tts:enmi-p3-03",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d58",
+   "day": 58,
+   "title": "Như đề thật · Part 3 nhiều",
+   "goal": "Giữ nhịp nghe liên tục như phòng thi, không dừng giữa chừng.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 43,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "collection3-test-05:dtn-139910-18",
+       "pack": "collection3-test-05",
+       "n": 18
+      },
+      {
+       "uid": "ets2020-test-03:zenlish-18468-1",
+       "pack": "ets2020-test-03",
+       "n": 29
+      },
+      {
+       "uid": "collection3-test-02:dtn-139898-23",
+       "pack": "collection3-test-02",
+       "n": 23
+      },
+      {
+       "uid": "ets2020-test-02:zenlish-17989-1",
+       "pack": "ets2020-test-02",
+       "n": 30
+      },
+      {
+       "uid": "ets2026-test-07:zenlish-87621-1",
+       "pack": "ets2026-test-07",
+       "n": 30
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.easy",
+     "items": [
+      {
+       "uid": "ets2026-test-10:zenlish-86695-1",
+       "pack": "ets2026-test-10",
+       "n": 59,
+       "last": 61
+      },
+      {
+       "uid": "ets2020-test-01:zenlish-17535-1",
+       "pack": "ets2020-test-01",
+       "n": 44,
+       "last": 46
+      },
+      {
+       "uid": "ets2020-test-02:zenlish-17993-1",
+       "pack": "ets2020-test-02",
+       "n": 32,
+       "last": 34
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.intent",
+     "items": [
+      {
+       "uid": "ets2026-test-08:zenlish-86578-1",
+       "pack": "ets2026-test-08",
+       "n": 53,
+       "last": 55
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-06:enmi-p2-06-43",
+       "pack": "tts:enmi-p2-06"
+      },
+      {
+       "uid": "tts:enmi-p2-08:enmi-p2-08-14",
+       "pack": "tts:enmi-p2-08"
+      },
+      {
+       "uid": "tts:enmi-p2-10:enmi-p2-10-10",
+       "pack": "tts:enmi-p2-10"
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-03:enmi-p3-03-09",
+       "pack": "tts:enmi-p3-03",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d59",
+   "day": 59,
+   "title": "Như đề thật · Part 4 nhiều",
+   "goal": "Giữ nhịp nghe liên tục như phòng thi, không dừng giữa chừng.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 4
+   },
+   "minutes": 43,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "collection3-test-05:dtn-139910-19",
+       "pack": "collection3-test-05",
+       "n": 19
+      },
+      {
+       "uid": "ets2020-test-03:zenlish-18469-1",
+       "pack": "ets2020-test-03",
+       "n": 30
+      },
+      {
+       "uid": "collection3-test-03:dtn-139902-9",
+       "pack": "collection3-test-03",
+       "n": 9
+      },
+      {
+       "uid": "ets2020-test-03:zenlish-18505-1",
+       "pack": "ets2020-test-03",
+       "n": 31
+      },
+      {
+       "uid": "ets2026-test-07:zenlish-87626-1",
+       "pack": "ets2026-test-07",
+       "n": 31
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.easy",
+     "items": [
+      {
+       "uid": "ets2020-test-02:zenlish-18103-1",
+       "pack": "ets2020-test-02",
+       "n": 89,
+       "last": 91
+      },
+      {
+       "uid": "ets2020-test-03:zenlish-18545-1",
+       "pack": "ets2020-test-03",
+       "n": 71,
+       "last": 73
+      },
+      {
+       "uid": "ets2023-test-01:zenlish-57296-1",
+       "pack": "ets2023-test-01",
+       "n": 71,
+       "last": 73
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.intent",
+     "items": [
+      {
+       "uid": "ets2026-test-04:zenlish-86033-1",
+       "pack": "ets2026-test-04",
+       "n": 92,
+       "last": 94
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-06:enmi-p2-06-46",
+       "pack": "tts:enmi-p2-06"
+      },
+      {
+       "uid": "tts:enmi-p2-09:enmi-p2-09-04",
+       "pack": "tts:enmi-p2-09"
+      },
+      {
+       "uid": "tts:enmi-p2-01:enmi-p2-01-27",
+       "pack": "tts:enmi-p2-01"
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "tts.p4",
+     "items": [
+      {
+       "uid": "tts:enmi-p4-05:enmi-p4-05-01",
+       "pack": "tts:enmi-p4-05",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d60",
+   "day": 60,
+   "title": "Ôn · Như đề thật",
+   "goal": "Ôn câu sai, nghe lại dạng mình hay nhầm.",
+   "tips": [
+    "Bắt 3 chữ đầu để biết dạng câu, rồi loại lựa chọn lặp từ / âm giống.",
+    "Trả lời gián tiếp (“Let me check”, “It’s been canceled”) thường đúng."
+   ],
+   "review": {
+    "max": 12
+   },
+   "minutes": 47,
+   "blocks": [
+    {
+     "part": 2,
+     "focus": "p2.mix",
+     "items": [
+      {
+       "uid": "collection3-test-05:dtn-139910-31",
+       "pack": "collection3-test-05",
+       "n": 31
+      },
+      {
+       "uid": "ets2023-test-01:zenlish-57239-1",
+       "pack": "ets2023-test-01",
+       "n": 19
+      },
+      {
+       "uid": "collection3-test-03:dtn-139902-20",
+       "pack": "collection3-test-03",
+       "n": 20
+      },
+      {
+       "uid": "ets2023-test-01:zenlish-57225-1",
+       "pack": "ets2023-test-01",
+       "n": 15
+      },
+      {
+       "uid": "ets2026-test-09:zenlish-85943-1",
+       "pack": "ets2026-test-09",
+       "n": 18
+      },
+      {
+       "uid": "ets2026-test-04:zenlish-85799-1",
+       "pack": "ets2026-test-04",
+       "n": 24
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "p3.easy",
+     "items": [
+      {
+       "uid": "ets2020-test-01:zenlish-17539-1",
+       "pack": "ets2020-test-01",
+       "n": 47,
+       "last": 49
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "focus": "p4.easy",
+     "items": [
+      {
+       "uid": "ets2020-test-03:zenlish-18547-1",
+       "pack": "ets2020-test-03",
+       "n": 74,
+       "last": 76
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "focus": "tts.p2",
+     "items": [
+      {
+       "uid": "tts:enmi-p2-07:enmi-p2-07-35",
+       "pack": "tts:enmi-p2-07"
+      },
+      {
+       "uid": "tts:enmi-p2-09:enmi-p2-09-14",
+       "pack": "tts:enmi-p2-09"
+      },
+      {
+       "uid": "tts:enmi-p2-02:enmi-p2-02-27",
+       "pack": "tts:enmi-p2-02"
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "focus": "tts.p3",
+     "items": [
+      {
+       "uid": "tts:enmi-p3-03:enmi-p3-03-10",
+       "pack": "tts:enmi-p3-03",
+       "grp": 1
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
