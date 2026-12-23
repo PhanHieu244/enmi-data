@@ -1,6 +1,6 @@
 {
  "v": 1,
- "at": "2026-12-12T17:09:59.138Z",
+ "at": "2026-12-23T12:46:08.841Z",
  "featured": [],
  "collections": [],
  "packs": [
@@ -50091,6 +50091,6180 @@
    ],
    "ver": "951c876e40",
    "up": "2026-12-12"
+  },
+  {
+   "id": "deck.en-4000-1",
+   "kind": "deck",
+   "lang": "en",
+   "level": "A2",
+   "title": {
+    "vi": "4000 từ thiết yếu · 1",
+    "en": "4000 essential words · 1"
+   },
+   "desc": {
+    "vi": "Quyển 1, bài 1–10: 200 từ có tranh và ví dụ",
+    "en": "Book 1, units 1–10: 200 words with pictures and examples"
+   },
+   "tc": "#f97316",
+   "count": 200,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Bài 1",
+      "en": "Unit 1"
+     },
+     "n": 20
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Bài 2",
+      "en": "Unit 2"
+     },
+     "n": 20
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Bài 3",
+      "en": "Unit 3"
+     },
+     "n": 20
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Bài 4",
+      "en": "Unit 4"
+     },
+     "n": 20
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Bài 5",
+      "en": "Unit 5"
+     },
+     "n": 20
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Bài 6",
+      "en": "Unit 6"
+     },
+     "n": 20
+    },
+    {
+     "id": "6",
+     "t": {
+      "vi": "Bài 7",
+      "en": "Unit 7"
+     },
+     "n": 20
+    },
+    {
+     "id": "7",
+     "t": {
+      "vi": "Bài 8",
+      "en": "Unit 8"
+     },
+     "n": 20
+    },
+    {
+     "id": "8",
+     "t": {
+      "vi": "Bài 9",
+      "en": "Unit 9"
+     },
+     "n": 20
+    },
+    {
+     "id": "9",
+     "t": {
+      "vi": "Bài 10",
+      "en": "Unit 10"
+     },
+     "n": 20
+    }
+   ],
+   "size": 2788325,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 69004,
+     "sha256": "21107fa952e25daeba9c53c3d73c04f1c6bd7c3f437ded641d78c860efd9d55d",
+     "path": "f/21107fa952e25dae.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 2703912,
+     "sha256": "2c57cfc53d0e2e170f165f7e59e243186762ca59473abf7622431047ddca7fe5",
+     "path": "f/2c57cfc53d0e2e17.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 15409,
+     "sha256": "6303504c877e57f843ce94b91e2faab3363b04399666acb78588c17931e40c99",
+     "path": "f/6303504c877e57f8.svg"
+    }
+   ],
+   "art": "f/6303504c877e57f8.svg",
+   "ver": "7d2b831683",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-4000-2",
+   "kind": "deck",
+   "lang": "en",
+   "level": "A2",
+   "title": {
+    "vi": "4000 từ thiết yếu · 2",
+    "en": "4000 essential words · 2"
+   },
+   "desc": {
+    "vi": "Quyển 1, bài 11–20: 200 từ có tranh và ví dụ",
+    "en": "Book 1, units 11–20: 200 words with pictures and examples"
+   },
+   "tc": "#f97316",
+   "count": 200,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Bài 11",
+      "en": "Unit 11"
+     },
+     "n": 20
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Bài 12",
+      "en": "Unit 12"
+     },
+     "n": 20
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Bài 13",
+      "en": "Unit 13"
+     },
+     "n": 20
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Bài 14",
+      "en": "Unit 14"
+     },
+     "n": 20
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Bài 15",
+      "en": "Unit 15"
+     },
+     "n": 20
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Bài 16",
+      "en": "Unit 16"
+     },
+     "n": 20
+    },
+    {
+     "id": "6",
+     "t": {
+      "vi": "Bài 17",
+      "en": "Unit 17"
+     },
+     "n": 20
+    },
+    {
+     "id": "7",
+     "t": {
+      "vi": "Bài 18",
+      "en": "Unit 18"
+     },
+     "n": 20
+    },
+    {
+     "id": "8",
+     "t": {
+      "vi": "Bài 19",
+      "en": "Unit 19"
+     },
+     "n": 20
+    },
+    {
+     "id": "9",
+     "t": {
+      "vi": "Bài 20",
+      "en": "Unit 20"
+     },
+     "n": 20
+    }
+   ],
+   "size": 2820679,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 67306,
+     "sha256": "017a2406c5a02908e0287b880cbbb687148cbbb393845bdb9593581675d97970",
+     "path": "f/017a2406c5a02908.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 2715045,
+     "sha256": "c3ea22d061d10d172c8d647a67c8a405694fb060c031b8a9d772aaac96fee5fd",
+     "path": "f/c3ea22d061d10d17.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 38328,
+     "sha256": "714bca1c6318937596bf9848746560a94f57ead6c2ad07d1f1c58da8c87c5ff0",
+     "path": "f/714bca1c63189375.svg"
+    }
+   ],
+   "art": "f/714bca1c63189375.svg",
+   "ver": "618506d208",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-4000-3",
+   "kind": "deck",
+   "lang": "en",
+   "level": "A2",
+   "title": {
+    "vi": "4000 từ thiết yếu · 3",
+    "en": "4000 essential words · 3"
+   },
+   "desc": {
+    "vi": "Quyển 1, bài 21–30: 200 từ có tranh và ví dụ",
+    "en": "Book 1, units 21–30: 200 words with pictures and examples"
+   },
+   "tc": "#f97316",
+   "count": 200,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Bài 21",
+      "en": "Unit 21"
+     },
+     "n": 20
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Bài 22",
+      "en": "Unit 22"
+     },
+     "n": 20
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Bài 23",
+      "en": "Unit 23"
+     },
+     "n": 20
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Bài 24",
+      "en": "Unit 24"
+     },
+     "n": 20
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Bài 25",
+      "en": "Unit 25"
+     },
+     "n": 20
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Bài 26",
+      "en": "Unit 26"
+     },
+     "n": 20
+    },
+    {
+     "id": "6",
+     "t": {
+      "vi": "Bài 27",
+      "en": "Unit 27"
+     },
+     "n": 20
+    },
+    {
+     "id": "7",
+     "t": {
+      "vi": "Bài 28",
+      "en": "Unit 28"
+     },
+     "n": 20
+    },
+    {
+     "id": "8",
+     "t": {
+      "vi": "Bài 29",
+      "en": "Unit 29"
+     },
+     "n": 20
+    },
+    {
+     "id": "9",
+     "t": {
+      "vi": "Bài 30",
+      "en": "Unit 30"
+     },
+     "n": 20
+    }
+   ],
+   "size": 3202029,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 66584,
+     "sha256": "86acae5416c19f2427ec9af9d003feed72a91391e0ed4c13ac8386f6d4287022",
+     "path": "f/86acae5416c19f24.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 3091305,
+     "sha256": "64605a03f4bfad81a59c9959b4c06c99fcac5b47d8227311786626fb9245e663",
+     "path": "f/64605a03f4bfad81.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 44140,
+     "sha256": "a53830ffdcebbe6a1bb129c4b0667f1b5a5672f53f60aeb889e8285fbee42aa5",
+     "path": "f/a53830ffdcebbe6a.svg"
+    }
+   ],
+   "art": "f/a53830ffdcebbe6a.svg",
+   "ver": "f02a6e8ea1",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-4000-4",
+   "kind": "deck",
+   "lang": "en",
+   "level": "A2–B1",
+   "title": {
+    "vi": "4000 từ thiết yếu · 4",
+    "en": "4000 essential words · 4"
+   },
+   "desc": {
+    "vi": "Quyển 2, bài 1–10: 200 từ có tranh và ví dụ",
+    "en": "Book 2, units 1–10: 200 words with pictures and examples"
+   },
+   "tc": "#0ea5e9",
+   "count": 200,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Bài 1",
+      "en": "Unit 1"
+     },
+     "n": 20
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Bài 2",
+      "en": "Unit 2"
+     },
+     "n": 20
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Bài 3",
+      "en": "Unit 3"
+     },
+     "n": 20
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Bài 4",
+      "en": "Unit 4"
+     },
+     "n": 20
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Bài 5",
+      "en": "Unit 5"
+     },
+     "n": 20
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Bài 6",
+      "en": "Unit 6"
+     },
+     "n": 20
+    },
+    {
+     "id": "6",
+     "t": {
+      "vi": "Bài 7",
+      "en": "Unit 7"
+     },
+     "n": 20
+    },
+    {
+     "id": "7",
+     "t": {
+      "vi": "Bài 8",
+      "en": "Unit 8"
+     },
+     "n": 20
+    },
+    {
+     "id": "8",
+     "t": {
+      "vi": "Bài 9",
+      "en": "Unit 9"
+     },
+     "n": 20
+    },
+    {
+     "id": "9",
+     "t": {
+      "vi": "Bài 10",
+      "en": "Unit 10"
+     },
+     "n": 20
+    }
+   ],
+   "size": 2898702,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 67384,
+     "sha256": "b58ce74ab6076142ed234c73a4fccbedf722532f937ffc47113e885fd7acdccd",
+     "path": "f/b58ce74ab6076142.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 2818422,
+     "sha256": "92b9899ea1bb488d5a791bad9c24ef85afb3d044f2aeb9f9b9b91b90243f1504",
+     "path": "f/92b9899ea1bb488d.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 12896,
+     "sha256": "8efa9e1648118ca4d078d018048c51b3f37729de02843c1b10f81e40c4a9eb63",
+     "path": "f/8efa9e1648118ca4.svg"
+    }
+   ],
+   "art": "f/8efa9e1648118ca4.svg",
+   "ver": "6020b220bb",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-4000-5",
+   "kind": "deck",
+   "lang": "en",
+   "level": "A2–B1",
+   "title": {
+    "vi": "4000 từ thiết yếu · 5",
+    "en": "4000 essential words · 5"
+   },
+   "desc": {
+    "vi": "Quyển 2, bài 11–20: 200 từ có tranh và ví dụ",
+    "en": "Book 2, units 11–20: 200 words with pictures and examples"
+   },
+   "tc": "#0ea5e9",
+   "count": 200,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Bài 11",
+      "en": "Unit 11"
+     },
+     "n": 20
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Bài 12",
+      "en": "Unit 12"
+     },
+     "n": 20
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Bài 13",
+      "en": "Unit 13"
+     },
+     "n": 20
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Bài 14",
+      "en": "Unit 14"
+     },
+     "n": 20
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Bài 15",
+      "en": "Unit 15"
+     },
+     "n": 20
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Bài 16",
+      "en": "Unit 16"
+     },
+     "n": 20
+    },
+    {
+     "id": "6",
+     "t": {
+      "vi": "Bài 17",
+      "en": "Unit 17"
+     },
+     "n": 20
+    },
+    {
+     "id": "7",
+     "t": {
+      "vi": "Bài 18",
+      "en": "Unit 18"
+     },
+     "n": 20
+    },
+    {
+     "id": "8",
+     "t": {
+      "vi": "Bài 19",
+      "en": "Unit 19"
+     },
+     "n": 20
+    },
+    {
+     "id": "9",
+     "t": {
+      "vi": "Bài 20",
+      "en": "Unit 20"
+     },
+     "n": 20
+    }
+   ],
+   "size": 2866612,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 66345,
+     "sha256": "4483f869d80c44d208abb3a738b7330e5431ae35810520cac131bf1947bd3de4",
+     "path": "f/4483f869d80c44d2.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 2759590,
+     "sha256": "3f6618e05cd8846f16abaa8073b4fb4e2ed90c290d3b564fa12d645e08b8c607",
+     "path": "f/3f6618e05cd8846f.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 40677,
+     "sha256": "45b00646795ee5d9e5fd394d72c9d0fe429950602148cdc0ebac53443d58df52",
+     "path": "f/45b00646795ee5d9.svg"
+    }
+   ],
+   "art": "f/45b00646795ee5d9.svg",
+   "ver": "b0a5d93e5e",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-4000-6",
+   "kind": "deck",
+   "lang": "en",
+   "level": "A2–B1",
+   "title": {
+    "vi": "4000 từ thiết yếu · 6",
+    "en": "4000 essential words · 6"
+   },
+   "desc": {
+    "vi": "Quyển 2, bài 21–30: 199 từ có tranh và ví dụ",
+    "en": "Book 2, units 21–30: 199 words with pictures and examples"
+   },
+   "tc": "#0ea5e9",
+   "count": 199,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Bài 21",
+      "en": "Unit 21"
+     },
+     "n": 20
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Bài 22",
+      "en": "Unit 22"
+     },
+     "n": 20
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Bài 23",
+      "en": "Unit 23"
+     },
+     "n": 20
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Bài 24",
+      "en": "Unit 24"
+     },
+     "n": 20
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Bài 25",
+      "en": "Unit 25"
+     },
+     "n": 20
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Bài 26",
+      "en": "Unit 26"
+     },
+     "n": 19
+    },
+    {
+     "id": "6",
+     "t": {
+      "vi": "Bài 27",
+      "en": "Unit 27"
+     },
+     "n": 20
+    },
+    {
+     "id": "7",
+     "t": {
+      "vi": "Bài 28",
+      "en": "Unit 28"
+     },
+     "n": 20
+    },
+    {
+     "id": "8",
+     "t": {
+      "vi": "Bài 29",
+      "en": "Unit 29"
+     },
+     "n": 20
+    },
+    {
+     "id": "9",
+     "t": {
+      "vi": "Bài 30",
+      "en": "Unit 30"
+     },
+     "n": 20
+    }
+   ],
+   "size": 2568471,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 65183,
+     "sha256": "7ef533fac60b74f67c926736a038639a0d7715c4c2af075eab74052ef67d230c",
+     "path": "f/7ef533fac60b74f6.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 2473782,
+     "sha256": "155f5710628123e2e8e53b8fb671acb1fea615ec511d3418c7a49fd0b850c905",
+     "path": "f/155f5710628123e2.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 29506,
+     "sha256": "cffe5c314f75002c980e4d6113d8be1a1dafad4dc549b5ca44fa9bf27dfd64d8",
+     "path": "f/cffe5c314f75002c.svg"
+    }
+   ],
+   "art": "f/cffe5c314f75002c.svg",
+   "ver": "a5e0c246ab",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-4000-7",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B1",
+   "title": {
+    "vi": "4000 từ thiết yếu · 7",
+    "en": "4000 essential words · 7"
+   },
+   "desc": {
+    "vi": "Quyển 3, bài 1–10: 199 từ có tranh và ví dụ",
+    "en": "Book 3, units 1–10: 199 words with pictures and examples"
+   },
+   "tc": "#22a34a",
+   "count": 199,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Bài 1",
+      "en": "Unit 1"
+     },
+     "n": 20
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Bài 2",
+      "en": "Unit 2"
+     },
+     "n": 20
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Bài 3",
+      "en": "Unit 3"
+     },
+     "n": 20
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Bài 4",
+      "en": "Unit 4"
+     },
+     "n": 20
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Bài 5",
+      "en": "Unit 5"
+     },
+     "n": 19
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Bài 6",
+      "en": "Unit 6"
+     },
+     "n": 20
+    },
+    {
+     "id": "6",
+     "t": {
+      "vi": "Bài 7",
+      "en": "Unit 7"
+     },
+     "n": 20
+    },
+    {
+     "id": "7",
+     "t": {
+      "vi": "Bài 8",
+      "en": "Unit 8"
+     },
+     "n": 20
+    },
+    {
+     "id": "8",
+     "t": {
+      "vi": "Bài 9",
+      "en": "Unit 9"
+     },
+     "n": 20
+    },
+    {
+     "id": "9",
+     "t": {
+      "vi": "Bài 10",
+      "en": "Unit 10"
+     },
+     "n": 20
+    }
+   ],
+   "size": 2593098,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 67870,
+     "sha256": "3624fa5ea16a0bb8732f0e0512f76076b97042a391e38b366ca0528e47055487",
+     "path": "f/3624fa5ea16a0bb8.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 2485036,
+     "sha256": "fbb85d2edb63c47866759205480811e2330bc0716a7bddaafc13e5d97f1db482",
+     "path": "f/fbb85d2edb63c478.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 40192,
+     "sha256": "febe214d968933bf2137b070827dcf28e890f58f5f9dfc1c1c4d6eba8a7e8690",
+     "path": "f/febe214d968933bf.svg"
+    }
+   ],
+   "art": "f/febe214d968933bf.svg",
+   "ver": "364733ca5f",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-4000-8",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B1",
+   "title": {
+    "vi": "4000 từ thiết yếu · 8",
+    "en": "4000 essential words · 8"
+   },
+   "desc": {
+    "vi": "Quyển 3, bài 11–20: 200 từ có tranh và ví dụ",
+    "en": "Book 3, units 11–20: 200 words with pictures and examples"
+   },
+   "tc": "#22a34a",
+   "count": 200,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Bài 11",
+      "en": "Unit 11"
+     },
+     "n": 20
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Bài 12",
+      "en": "Unit 12"
+     },
+     "n": 20
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Bài 13",
+      "en": "Unit 13"
+     },
+     "n": 20
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Bài 14",
+      "en": "Unit 14"
+     },
+     "n": 20
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Bài 15",
+      "en": "Unit 15"
+     },
+     "n": 20
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Bài 16",
+      "en": "Unit 16"
+     },
+     "n": 20
+    },
+    {
+     "id": "6",
+     "t": {
+      "vi": "Bài 17",
+      "en": "Unit 17"
+     },
+     "n": 20
+    },
+    {
+     "id": "7",
+     "t": {
+      "vi": "Bài 18",
+      "en": "Unit 18"
+     },
+     "n": 20
+    },
+    {
+     "id": "8",
+     "t": {
+      "vi": "Bài 19",
+      "en": "Unit 19"
+     },
+     "n": 20
+    },
+    {
+     "id": "9",
+     "t": {
+      "vi": "Bài 20",
+      "en": "Unit 20"
+     },
+     "n": 20
+    }
+   ],
+   "size": 2338725,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 67920,
+     "sha256": "60c7799dc944eac70358a6d97adb92caa198120db44021cf14c3f262eed6e66a",
+     "path": "f/60c7799dc944eac7.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 2253858,
+     "sha256": "375a211198711d646e01b01e11976a140e6156e72513c8111667946d496ea161",
+     "path": "f/375a211198711d64.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 16947,
+     "sha256": "3682f42d3ad543009f238848b8704d2e5ee4c0dc4cba1839252e58a41cb7490a",
+     "path": "f/3682f42d3ad54300.svg"
+    }
+   ],
+   "art": "f/3682f42d3ad54300.svg",
+   "ver": "02202a2fee",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-4000-9",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B1",
+   "title": {
+    "vi": "4000 từ thiết yếu · 9",
+    "en": "4000 essential words · 9"
+   },
+   "desc": {
+    "vi": "Quyển 3, bài 21–30: 201 từ có tranh và ví dụ",
+    "en": "Book 3, units 21–30: 201 words with pictures and examples"
+   },
+   "tc": "#22a34a",
+   "count": 201,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Bài 21",
+      "en": "Unit 21"
+     },
+     "n": 20
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Bài 22",
+      "en": "Unit 22"
+     },
+     "n": 20
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Bài 23",
+      "en": "Unit 23"
+     },
+     "n": 20
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Bài 24",
+      "en": "Unit 24"
+     },
+     "n": 21
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Bài 25",
+      "en": "Unit 25"
+     },
+     "n": 20
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Bài 26",
+      "en": "Unit 26"
+     },
+     "n": 20
+    },
+    {
+     "id": "6",
+     "t": {
+      "vi": "Bài 27",
+      "en": "Unit 27"
+     },
+     "n": 20
+    },
+    {
+     "id": "7",
+     "t": {
+      "vi": "Bài 28",
+      "en": "Unit 28"
+     },
+     "n": 20
+    },
+    {
+     "id": "8",
+     "t": {
+      "vi": "Bài 29",
+      "en": "Unit 29"
+     },
+     "n": 20
+    },
+    {
+     "id": "9",
+     "t": {
+      "vi": "Bài 30",
+      "en": "Unit 30"
+     },
+     "n": 20
+    }
+   ],
+   "size": 2691636,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 67830,
+     "sha256": "59783a997602cf00e333678f4866491fb7dc5ff7543cf6577ed496970fa0b007",
+     "path": "f/59783a997602cf00.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 2574005,
+     "sha256": "73d0ef616ee942e1ba01164cc77808e322a0f008912f7a0bed85ccefe4cc67d8",
+     "path": "f/73d0ef616ee942e1.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 49801,
+     "sha256": "80c907a84315aabc1ff6f632cf3baa6ed81bc9f8c0c1bca50427957f7be5cd74",
+     "path": "f/80c907a84315aabc.svg"
+    }
+   ],
+   "art": "f/80c907a84315aabc.svg",
+   "ver": "33c773f742",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-4000-10",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B1–B2",
+   "title": {
+    "vi": "4000 từ thiết yếu · 10",
+    "en": "4000 essential words · 10"
+   },
+   "desc": {
+    "vi": "Quyển 4, bài 1–10: 199 từ có tranh và ví dụ",
+    "en": "Book 4, units 1–10: 199 words with pictures and examples"
+   },
+   "tc": "#a855f7",
+   "count": 199,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Bài 1",
+      "en": "Unit 1"
+     },
+     "n": 20
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Bài 2",
+      "en": "Unit 2"
+     },
+     "n": 20
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Bài 3",
+      "en": "Unit 3"
+     },
+     "n": 20
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Bài 4",
+      "en": "Unit 4"
+     },
+     "n": 20
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Bài 5",
+      "en": "Unit 5"
+     },
+     "n": 20
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Bài 6",
+      "en": "Unit 6"
+     },
+     "n": 20
+    },
+    {
+     "id": "6",
+     "t": {
+      "vi": "Bài 7",
+      "en": "Unit 7"
+     },
+     "n": 20
+    },
+    {
+     "id": "7",
+     "t": {
+      "vi": "Bài 8",
+      "en": "Unit 8"
+     },
+     "n": 20
+    },
+    {
+     "id": "8",
+     "t": {
+      "vi": "Bài 9",
+      "en": "Unit 9"
+     },
+     "n": 19
+    },
+    {
+     "id": "9",
+     "t": {
+      "vi": "Bài 10",
+      "en": "Unit 10"
+     },
+     "n": 20
+    }
+   ],
+   "size": 2577059,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 68271,
+     "sha256": "963a9e7569636eaa8bcf3716d94e304e8e9755ed2542308aadee1ee12b8396dc",
+     "path": "f/963a9e7569636eaa.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 2470259,
+     "sha256": "62b1a626f176d9c3a12c679c9966fbcbcec3490f4c42512f9cb2e2ad7ca9014d",
+     "path": "f/62b1a626f176d9c3.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 38529,
+     "sha256": "5b654deb017979662968c7ac5d2ec8e73dd1588b6c7918feb020185b636b0e83",
+     "path": "f/5b654deb01797966.svg"
+    }
+   ],
+   "art": "f/5b654deb01797966.svg",
+   "ver": "2ce56b4d53",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-4000-11",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B1–B2",
+   "title": {
+    "vi": "4000 từ thiết yếu · 11",
+    "en": "4000 essential words · 11"
+   },
+   "desc": {
+    "vi": "Quyển 4, bài 11–20: 198 từ có tranh và ví dụ",
+    "en": "Book 4, units 11–20: 198 words with pictures and examples"
+   },
+   "tc": "#a855f7",
+   "count": 198,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Bài 11",
+      "en": "Unit 11"
+     },
+     "n": 19
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Bài 12",
+      "en": "Unit 12"
+     },
+     "n": 20
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Bài 13",
+      "en": "Unit 13"
+     },
+     "n": 20
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Bài 14",
+      "en": "Unit 14"
+     },
+     "n": 20
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Bài 15",
+      "en": "Unit 15"
+     },
+     "n": 20
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Bài 16",
+      "en": "Unit 16"
+     },
+     "n": 20
+    },
+    {
+     "id": "6",
+     "t": {
+      "vi": "Bài 17",
+      "en": "Unit 17"
+     },
+     "n": 20
+    },
+    {
+     "id": "7",
+     "t": {
+      "vi": "Bài 18",
+      "en": "Unit 18"
+     },
+     "n": 20
+    },
+    {
+     "id": "8",
+     "t": {
+      "vi": "Bài 19",
+      "en": "Unit 19"
+     },
+     "n": 20
+    },
+    {
+     "id": "9",
+     "t": {
+      "vi": "Bài 20",
+      "en": "Unit 20"
+     },
+     "n": 19
+    }
+   ],
+   "size": 2727307,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 66846,
+     "sha256": "eac83258ae129974d12b01043e4524df0f2cc1c190d89d4cdcb656b3a58239af",
+     "path": "f/eac83258ae129974.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 2638559,
+     "sha256": "de9b07b1d6e51add94b696bf4a5dd1671a6d286bd2dd6fc7401b6626a8597989",
+     "path": "f/de9b07b1d6e51add.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 21902,
+     "sha256": "55ba252f444a559aff1d067b9ef0d880a9f6e419f688602c0e7c8297c2caf53f",
+     "path": "f/55ba252f444a559a.svg"
+    }
+   ],
+   "art": "f/55ba252f444a559a.svg",
+   "ver": "022ec9edc8",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-4000-12",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B1–B2",
+   "title": {
+    "vi": "4000 từ thiết yếu · 12",
+    "en": "4000 essential words · 12"
+   },
+   "desc": {
+    "vi": "Quyển 4, bài 21–30: 200 từ có tranh và ví dụ",
+    "en": "Book 4, units 21–30: 200 words with pictures and examples"
+   },
+   "tc": "#a855f7",
+   "count": 200,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Bài 21",
+      "en": "Unit 21"
+     },
+     "n": 20
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Bài 22",
+      "en": "Unit 22"
+     },
+     "n": 20
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Bài 23",
+      "en": "Unit 23"
+     },
+     "n": 20
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Bài 24",
+      "en": "Unit 24"
+     },
+     "n": 20
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Bài 25",
+      "en": "Unit 25"
+     },
+     "n": 20
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Bài 26",
+      "en": "Unit 26"
+     },
+     "n": 20
+    },
+    {
+     "id": "6",
+     "t": {
+      "vi": "Bài 27",
+      "en": "Unit 27"
+     },
+     "n": 20
+    },
+    {
+     "id": "7",
+     "t": {
+      "vi": "Bài 28",
+      "en": "Unit 28"
+     },
+     "n": 20
+    },
+    {
+     "id": "8",
+     "t": {
+      "vi": "Bài 29",
+      "en": "Unit 29"
+     },
+     "n": 20
+    },
+    {
+     "id": "9",
+     "t": {
+      "vi": "Bài 30",
+      "en": "Unit 30"
+     },
+     "n": 20
+    }
+   ],
+   "size": 2352107,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 70436,
+     "sha256": "0d525094cc67d6263afb9bb6a98a3d5872d23d4e9f7ba5f6975e150a08e1fdab",
+     "path": "f/0d525094cc67d626.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 2266808,
+     "sha256": "f35600e4dc59c00924f2a14eb0be2bd4a7b87e461278cec8660380cdc713554c",
+     "path": "f/f35600e4dc59c009.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 14863,
+     "sha256": "f5e69cd3ba33f637909c8d8f938eaee33d9457ba158bad2228cd6d98134af523",
+     "path": "f/f5e69cd3ba33f637.svg"
+    }
+   ],
+   "art": "f/f5e69cd3ba33f637.svg",
+   "ver": "f14ad6e562",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-4000-13",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B2",
+   "title": {
+    "vi": "4000 từ thiết yếu · 13",
+    "en": "4000 essential words · 13"
+   },
+   "desc": {
+    "vi": "Quyển 5, bài 1–10: 95 từ có tranh và ví dụ",
+    "en": "Book 5, units 1–10: 95 words with pictures and examples"
+   },
+   "tc": "#e11d48",
+   "count": 95,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Bài 1",
+      "en": "Unit 1"
+     },
+     "n": 19
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Bài 2",
+      "en": "Unit 2"
+     },
+     "n": 20
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Bài 3",
+      "en": "Unit 3"
+     },
+     "n": 13
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Bài 4",
+      "en": "Unit 4"
+     },
+     "n": 16
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Bài 5",
+      "en": "Unit 5"
+     },
+     "n": 8
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Bài 6",
+      "en": "Unit 6"
+     },
+     "n": 17
+    },
+    {
+     "id": "6",
+     "t": {
+      "vi": "Bài 7",
+      "en": "Unit 7"
+     },
+     "n": 2
+    }
+   ],
+   "size": 1138047,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 33147,
+     "sha256": "f3db48025cb08415ba9849aba8bd5a3176fee9fef3d03f964b868a5df9589dcb",
+     "path": "f/f3db48025cb08415.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 1087813,
+     "sha256": "2a8d298da5f236bdb4add605dd309cc7ae49b585f64fea340705a917ccec0a81",
+     "path": "f/2a8d298da5f236bd.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 17087,
+     "sha256": "0ddb5157a4f411afd43e9c540555ab8cf0754390535d76329cd6a165483c7840",
+     "path": "f/0ddb5157a4f411af.svg"
+    }
+   ],
+   "art": "f/0ddb5157a4f411af.svg",
+   "ver": "e1c167c32d",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-4000-14",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B2",
+   "title": {
+    "vi": "4000 từ thiết yếu · 14",
+    "en": "4000 essential words · 14"
+   },
+   "desc": {
+    "vi": "Quyển 5, bài 11–20: 100 từ có tranh và ví dụ",
+    "en": "Book 5, units 11–20: 100 words with pictures and examples"
+   },
+   "tc": "#e11d48",
+   "count": 100,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Bài 11",
+      "en": "Unit 11"
+     },
+     "n": 7
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Bài 12",
+      "en": "Unit 12"
+     },
+     "n": 5
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Bài 13",
+      "en": "Unit 13"
+     },
+     "n": 15
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Bài 14",
+      "en": "Unit 14"
+     },
+     "n": 12
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Bài 15",
+      "en": "Unit 15"
+     },
+     "n": 15
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Bài 16",
+      "en": "Unit 16"
+     },
+     "n": 17
+    },
+    {
+     "id": "6",
+     "t": {
+      "vi": "Bài 17",
+      "en": "Unit 17"
+     },
+     "n": 16
+    },
+    {
+     "id": "7",
+     "t": {
+      "vi": "Bài 18",
+      "en": "Unit 18"
+     },
+     "n": 13
+    }
+   ],
+   "size": 1367115,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 35417,
+     "sha256": "44d5e5cedd2e10c7f1e76c71c8cce2157a1619e3addcdd9e76305394b0612677",
+     "path": "f/44d5e5cedd2e10c7.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 1307099,
+     "sha256": "9920f0ea0a7ac304afaa13a6eecdd75db7c4442b1f2f3e269b0ded5e96a7f02f",
+     "path": "f/9920f0ea0a7ac304.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 24599,
+     "sha256": "b5bbb353b70fda56306705e845ac8ff955db7de2382714681780e75151c853ad",
+     "path": "f/b5bbb353b70fda56.svg"
+    }
+   ],
+   "art": "f/b5bbb353b70fda56.svg",
+   "ver": "f01d6944a3",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-4000-15",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B2",
+   "title": {
+    "vi": "4000 từ thiết yếu · 15",
+    "en": "4000 essential words · 15"
+   },
+   "desc": {
+    "vi": "Quyển 5, bài 21–30: 114 từ có tranh và ví dụ",
+    "en": "Book 5, units 21–30: 114 words with pictures and examples"
+   },
+   "tc": "#e11d48",
+   "count": 114,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Bài 21",
+      "en": "Unit 21"
+     },
+     "n": 1
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Bài 22",
+      "en": "Unit 22"
+     },
+     "n": 17
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Bài 23",
+      "en": "Unit 23"
+     },
+     "n": 13
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Bài 24",
+      "en": "Unit 24"
+     },
+     "n": 15
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Bài 26",
+      "en": "Unit 26"
+     },
+     "n": 2
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Bài 27",
+      "en": "Unit 27"
+     },
+     "n": 17
+    },
+    {
+     "id": "6",
+     "t": {
+      "vi": "Bài 28",
+      "en": "Unit 28"
+     },
+     "n": 15
+    },
+    {
+     "id": "7",
+     "t": {
+      "vi": "Bài 29",
+      "en": "Unit 29"
+     },
+     "n": 15
+    },
+    {
+     "id": "8",
+     "t": {
+      "vi": "Bài 30",
+      "en": "Unit 30"
+     },
+     "n": 19
+    }
+   ],
+   "size": 1831311,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 41746,
+     "sha256": "bd94b91fd08d83846e94aabbc66261e1ea1b92bb23e05b06df1c4b322771c472",
+     "path": "f/bd94b91fd08d8384.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 1764470,
+     "sha256": "166dc4bd431a397d1dd02cc662360ad6241812016fcb4a2e02c6423f916dfcf7",
+     "path": "f/166dc4bd431a397d.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 25095,
+     "sha256": "4fa4bfee1efc0f739bb23cc8c266f617085a8f0fb53d886d8dbaf3d3ff39a831",
+     "path": "f/4fa4bfee1efc0f73.svg"
+    }
+   ],
+   "art": "f/4fa4bfee1efc0f73.svg",
+   "ver": "50403251bf",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-4000-16",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B2–C1",
+   "title": {
+    "vi": "4000 từ thiết yếu · 16",
+    "en": "4000 essential words · 16"
+   },
+   "desc": {
+    "vi": "Quyển 6, bài 1–10: 193 từ có tranh và ví dụ",
+    "en": "Book 6, units 1–10: 193 words with pictures and examples"
+   },
+   "tc": "#0f766e",
+   "count": 193,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Bài 1",
+      "en": "Unit 1"
+     },
+     "n": 20
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Bài 2",
+      "en": "Unit 2"
+     },
+     "n": 19
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Bài 3",
+      "en": "Unit 3"
+     },
+     "n": 18
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Bài 4",
+      "en": "Unit 4"
+     },
+     "n": 18
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Bài 5",
+      "en": "Unit 5"
+     },
+     "n": 20
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Bài 6",
+      "en": "Unit 6"
+     },
+     "n": 19
+    },
+    {
+     "id": "6",
+     "t": {
+      "vi": "Bài 7",
+      "en": "Unit 7"
+     },
+     "n": 20
+    },
+    {
+     "id": "7",
+     "t": {
+      "vi": "Bài 8",
+      "en": "Unit 8"
+     },
+     "n": 20
+    },
+    {
+     "id": "8",
+     "t": {
+      "vi": "Bài 9",
+      "en": "Unit 9"
+     },
+     "n": 20
+    },
+    {
+     "id": "9",
+     "t": {
+      "vi": "Bài 10",
+      "en": "Unit 10"
+     },
+     "n": 19
+    }
+   ],
+   "size": 2563192,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 67692,
+     "sha256": "c7967c7de3316996706f4ebbdec3eb78cd07e5d5030ca4720504138eebd8c2ae",
+     "path": "f/c7967c7de3316996.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 2466366,
+     "sha256": "9430a43e39fb3e402d7faf02418c35603fe0bc44841c6717721e985fb98a2bef",
+     "path": "f/9430a43e39fb3e40.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 29134,
+     "sha256": "45bcb3dd8b588da24631c56f35a97bfca944bff2e7436930b872bbf13032d31c",
+     "path": "f/45bcb3dd8b588da2.svg"
+    }
+   ],
+   "art": "f/45bcb3dd8b588da2.svg",
+   "ver": "05c809489a",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-4000-17",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B2–C1",
+   "title": {
+    "vi": "4000 từ thiết yếu · 17",
+    "en": "4000 essential words · 17"
+   },
+   "desc": {
+    "vi": "Quyển 6, bài 11–20: 189 từ có tranh và ví dụ",
+    "en": "Book 6, units 11–20: 189 words with pictures and examples"
+   },
+   "tc": "#0f766e",
+   "count": 189,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Bài 11",
+      "en": "Unit 11"
+     },
+     "n": 19
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Bài 12",
+      "en": "Unit 12"
+     },
+     "n": 19
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Bài 13",
+      "en": "Unit 13"
+     },
+     "n": 19
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Bài 14",
+      "en": "Unit 14"
+     },
+     "n": 19
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Bài 15",
+      "en": "Unit 15"
+     },
+     "n": 19
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Bài 16",
+      "en": "Unit 16"
+     },
+     "n": 19
+    },
+    {
+     "id": "6",
+     "t": {
+      "vi": "Bài 17",
+      "en": "Unit 17"
+     },
+     "n": 18
+    },
+    {
+     "id": "7",
+     "t": {
+      "vi": "Bài 18",
+      "en": "Unit 18"
+     },
+     "n": 18
+    },
+    {
+     "id": "8",
+     "t": {
+      "vi": "Bài 19",
+      "en": "Unit 19"
+     },
+     "n": 20
+    },
+    {
+     "id": "9",
+     "t": {
+      "vi": "Bài 20",
+      "en": "Unit 20"
+     },
+     "n": 19
+    }
+   ],
+   "size": 2922077,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 67031,
+     "sha256": "ecd457377ec598a7b00bf44e1ffb850918386d7947d462d9231b3664ffb6f32b",
+     "path": "f/ecd457377ec598a7.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 2839599,
+     "sha256": "6aeb7e95bc973e6c8f18942bd7ae9699521170a76f9aca3821ef59deda298a43",
+     "path": "f/6aeb7e95bc973e6c.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 15447,
+     "sha256": "9245680e9e8abf30974a273c019f76cb825c4cde0932b2d51ef27df220ad97b8",
+     "path": "f/9245680e9e8abf30.svg"
+    }
+   ],
+   "art": "f/9245680e9e8abf30.svg",
+   "ver": "556e707939",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-4000-18",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B2–C1",
+   "title": {
+    "vi": "4000 từ thiết yếu · 18",
+    "en": "4000 essential words · 18"
+   },
+   "desc": {
+    "vi": "Quyển 6, bài 21–30: 100 từ có tranh và ví dụ",
+    "en": "Book 6, units 21–30: 100 words with pictures and examples"
+   },
+   "tc": "#0f766e",
+   "count": 100,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Bài 21",
+      "en": "Unit 21"
+     },
+     "n": 18
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Bài 25",
+      "en": "Unit 25"
+     },
+     "n": 12
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Bài 26",
+      "en": "Unit 26"
+     },
+     "n": 18
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Bài 27",
+      "en": "Unit 27"
+     },
+     "n": 16
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Bài 28",
+      "en": "Unit 28"
+     },
+     "n": 17
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Bài 29",
+      "en": "Unit 29"
+     },
+     "n": 19
+    }
+   ],
+   "size": 1493175,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 36580,
+     "sha256": "0d2631b22674c3d04bb75ee52239522d54597210a71b460c685861dceb5bbae1",
+     "path": "f/0d2631b22674c3d0.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 1400624,
+     "sha256": "70dff1c7bc8498398e8f06ce38e9e372a5c8de90d9df7f7a3645def1772ba178",
+     "path": "f/70dff1c7bc849839.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 55971,
+     "sha256": "d9055e37e087c53cc2c2d0172f271fefd74471ff584b643b3be74627d1c13d9d",
+     "path": "f/d9055e37e087c53c.svg"
+    }
+   ],
+   "art": "f/d9055e37e087c53c.svg",
+   "ver": "d8a2b3199c",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-it-backend",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B2",
+   "title": {
+    "vi": "Lập trình · Web và hệ thống",
+    "en": "Programming · Web and systems"
+   },
+   "desc": {
+    "vi": "API, cơ sở dữ liệu, triển khai, mở rộng",
+    "en": "APIs, databases, deployment and scaling"
+   },
+   "tc": "#0284c7",
+   "count": 30,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Web và API",
+      "en": "Web and APIs"
+     },
+     "n": 10
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Cơ sở dữ liệu",
+      "en": "Databases"
+     },
+     "n": 10
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Triển khai và mở rộng",
+      "en": "Deployment and scaling"
+     },
+     "n": 10
+    }
+   ],
+   "size": 165273,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 12812,
+     "sha256": "f9bdb667fc338a2f6a3b5fc78fa9aaecfaca83a0786971b74782eefd8017e819",
+     "path": "f/f9bdb667fc338a2f.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 141684,
+     "sha256": "d3bbe0deee829c9c46e8963533db6119672267337796789abe7783c6e71fb4c8",
+     "path": "f/d3bbe0deee829c9c.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 10777,
+     "sha256": "3954bb5af954835522316af719ba6f669cdbeda7761fe3aabd3487aca68eae90",
+     "path": "f/3954bb5af9548355.svg"
+    }
+   ],
+   "art": "f/3954bb5af9548355.svg",
+   "ver": "97b2efffb5",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-it-core",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B1–B2",
+   "title": {
+    "vi": "Lập trình · Nền tảng",
+    "en": "Programming · Foundations"
+   },
+   "desc": {
+    "vi": "Từ phải nói trôi khi giải thích code",
+    "en": "Words you need to explain your code"
+   },
+   "tc": "#4f46e5",
+   "count": 30,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Code cơ bản",
+      "en": "Code basics"
+     },
+     "n": 10
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Hướng đối tượng",
+      "en": "Object-oriented programming"
+     },
+     "n": 10
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Lỗi và chất lượng code",
+      "en": "Bugs and code quality"
+     },
+     "n": 10
+    }
+   ],
+   "size": 142194,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 12657,
+     "sha256": "32e5e951ef420c7f6ceafb3264f7bb722106353ce394531cd3a0301a9686ebd0",
+     "path": "f/32e5e951ef420c7f.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 119460,
+     "sha256": "b0c355e3567bc8b6c215d3b77496678a318188fd9a8d4f2f95d48810c1f078cf",
+     "path": "f/b0c355e3567bc8b6.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 10077,
+     "sha256": "133d81c64b0d4918e9820c99616cb11258b9abe147c1f13a0205a7b67da6c10c",
+     "path": "f/133d81c64b0d4918.svg"
+    }
+   ],
+   "art": "f/133d81c64b0d4918.svg",
+   "ver": "02f5145647",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-it-dsa",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B2",
+   "title": {
+    "vi": "Lập trình · Cấu trúc dữ liệu và giải thuật",
+    "en": "Programming · Data structures and algorithms"
+   },
+   "desc": {
+    "vi": "Đủ từ để giải thích lời giải bằng tiếng Anh",
+    "en": "Everything you need to talk through a solution"
+   },
+   "tc": "#7c3aed",
+   "count": 30,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Cấu trúc dữ liệu",
+      "en": "Data structures"
+     },
+     "n": 10
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Giải thuật",
+      "en": "Algorithms"
+     },
+     "n": 10
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Độ phức tạp",
+      "en": "Complexity"
+     },
+     "n": 10
+    }
+   ],
+   "size": 234927,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 12962,
+     "sha256": "e5d649147b6fd12fd685ffe93f1ea605a3faf01310520b34bfe399863c573bf6",
+     "path": "f/e5d649147b6fd12f.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 210719,
+     "sha256": "dc6ca02d4cdab5ba6077d9aa0449e7bb54465edae47e3b71ab9db1d12141af75",
+     "path": "f/dc6ca02d4cdab5ba.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 11246,
+     "sha256": "21463cfacd76c5a8918baf0a84db040389e40a02cb3e31c27bb270ea6625125e",
+     "path": "f/21463cfacd76c5a8.svg"
+    }
+   ],
+   "art": "f/21463cfacd76c5a8.svg",
+   "ver": "91d4d81947",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-it-interview",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B1–B2",
+   "title": {
+    "vi": "Phỏng vấn lập trình",
+    "en": "The coding interview"
+   },
+   "desc": {
+    "vi": "Câu nói dùng được ngay từ chào hỏi tới hỏi lương",
+    "en": "Phrases from small talk to salary"
+   },
+   "tc": "#db2777",
+   "count": 30,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Nói về bản thân",
+      "en": "Talking about yourself"
+     },
+     "n": 10
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Giải bài trên bảng",
+      "en": "Solving on the whiteboard"
+     },
+     "n": 10
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Tình huống và kết thúc",
+      "en": "Situations and closing"
+     },
+     "n": 10
+    }
+   ],
+   "size": 476921,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 12878,
+     "sha256": "ee8540f4d20545f23becc6102ff2a76213cd19995652ceb1b671264b095158ec",
+     "path": "f/ee8540f4d20545f2.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 429305,
+     "sha256": "9b86e95e300db115487079bc92d6f42390bf44272065867c251ae13fff5f569f",
+     "path": "f/9b86e95e300db115.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 34738,
+     "sha256": "9eb766384d3bcb9125591cc2deda39608f410886e759557c05e98621dac56fba",
+     "path": "f/9eb766384d3bcb91.svg"
+    }
+   ],
+   "art": "f/9eb766384d3bcb91.svg",
+   "ver": "35c7ea1f9e",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-nature",
+   "kind": "deck",
+   "lang": "en",
+   "level": "A2–B1",
+   "title": {
+    "vi": "Thời tiết và thiên nhiên",
+    "en": "Weather and nature"
+   },
+   "desc": {
+    "vi": "Từ cơn mưa phùn tới núi lửa",
+    "en": "From light drizzle to volcanoes"
+   },
+   "tc": "#0d9488",
+   "count": 30,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Thời tiết hằng ngày",
+      "en": "Everyday weather"
+     },
+     "n": 10
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Thời tiết khắc nghiệt",
+      "en": "Extreme weather"
+     },
+     "n": 10
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Cảnh quan",
+      "en": "Landscapes"
+     },
+     "n": 10
+    }
+   ],
+   "size": 261467,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 11715,
+     "sha256": "ba7233f638c2b74c40cb42388c7cd0aaae7b635b8d5916fe03729e01708e5e6d",
+     "path": "f/ba7233f638c2b74c.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 237633,
+     "sha256": "0476342ee96fe993485cc661cd01fc1226c40609eedaec28916c85d16104e559",
+     "path": "f/0476342ee96fe993.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 12119,
+     "sha256": "a769c010e70a7f18e448d02aeac2960af569e1de44fb8a99b6fae6917aa69be3",
+     "path": "f/a769c010e70a7f18.svg"
+    }
+   ],
+   "art": "f/a769c010e70a7f18.svg",
+   "ver": "a2445ae234",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-toeic-office",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B1–B2",
+   "title": {
+    "vi": "TOEIC · Công sở",
+    "en": "TOEIC · At the office"
+   },
+   "desc": {
+    "vi": "Từ hay gặp ở Part 3–7, ví dụ theo giọng đề thi",
+    "en": "Frequent words for Parts 3–7, with test-style examples"
+   },
+   "tc": "#2563eb",
+   "count": 30,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Quy định và thủ tục",
+      "en": "Policies and procedures"
+     },
+     "n": 10
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Dự án và tiến độ",
+      "en": "Projects and progress"
+     },
+     "n": 10
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Khách hàng và dịch vụ",
+      "en": "Customers and service"
+     },
+     "n": 10
+    }
+   ],
+   "size": 433081,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 12886,
+     "sha256": "2c10c6da68d6c0bcdc65a05d6000455f78e56e0f600b52929c893be44324060b",
+     "path": "f/2c10c6da68d6c0bc.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 382878,
+     "sha256": "dfcd63bd1549bc42119ae3f66093af92a3ea7ce4bdfcfcd182f4167ceba675a2",
+     "path": "f/dfcd63bd1549bc42.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 37317,
+     "sha256": "3884a7f9240bf6beae1e1bbd1e21968c70de56c8307d0c3108568ee945edb358",
+     "path": "f/3884a7f9240bf6be.svg"
+    }
+   ],
+   "art": "f/3884a7f9240bf6be.svg",
+   "ver": "682cfd4c9f",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-x-actions",
+   "kind": "deck",
+   "lang": "en",
+   "level": "A2–B1",
+   "title": {
+    "vi": "Việc thường ngày",
+    "en": "Everyday actions"
+   },
+   "desc": {
+    "vi": "Từ lúc ngủ dậy, việc nhà, đi lại, đến cử chỉ và tiệc tùng",
+    "en": "From waking up to chores, travel, gestures and parties"
+   },
+   "tc": "#ea580c",
+   "count": 125,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Buổi sáng và việc nhà",
+      "en": "Mornings and chores"
+     },
+     "n": 26
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Nghỉ ngơi và ngoài trời",
+      "en": "Rest and the outdoors"
+     },
+     "n": 24
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Trò chơi và tiệc",
+      "en": "Games and parties"
+     },
+     "n": 15
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Mốc đời và việc học",
+      "en": "Life and study"
+     },
+     "n": 14
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Cử chỉ",
+      "en": "Body language"
+     },
+     "n": 23
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Đi lại và chi tiêu",
+      "en": "Going out and paying"
+     },
+     "n": 23
+    }
+   ],
+   "size": 2297809,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 47058,
+     "sha256": "6deeba203ec33849554481b7ca0e0909c68a0491b1e5a41254869a7fd704428c",
+     "path": "f/6deeba203ec33849.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 2192853,
+     "sha256": "91a7e68774817afe647032c67641e3ece2168f34e4ba15f48b0da50ba7dd2e06",
+     "path": "f/91a7e68774817afe.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 57898,
+     "sha256": "974c4343cec0d20e3f6802692967ed5057bb82b9098f1586468aabc10df55b2a",
+     "path": "f/974c4343cec0d20e.svg"
+    }
+   ],
+   "art": "f/974c4343cec0d20e.svg",
+   "ver": "8a264cbc6c",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-x-animals",
+   "kind": "deck",
+   "lang": "en",
+   "level": "A2–B1",
+   "title": {
+    "vi": "Thế giới động vật",
+    "en": "The animal world"
+   },
+   "desc": {
+    "vi": "Con vật quen và lạ, nơi ở, bộ phận",
+    "en": "Animals, their homes and body parts"
+   },
+   "tc": "#16a34a",
+   "count": 105,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Thú nuôi và trang trại",
+      "en": "Pets and farm animals"
+     },
+     "n": 22
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Thú hoang",
+      "en": "Wild mammals"
+     },
+     "n": 30
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Chim",
+      "en": "Birds"
+     },
+     "n": 16
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Dưới nước",
+      "en": "In the water"
+     },
+     "n": 12
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Bò sát và côn trùng",
+      "en": "Reptiles and insects"
+     },
+     "n": 18
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Bộ phận",
+      "en": "Animal parts"
+     },
+     "n": 7
+    }
+   ],
+   "size": 710656,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 38408,
+     "sha256": "3102b13c6a144ae0c4118ac2545b371467b44553e8f7fc28ade6158784bd5a87",
+     "path": "f/3102b13c6a144ae0.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 656245,
+     "sha256": "abffef8e4cc1f4f953abf49597d1ca9285b8577f7ff6e7e1e304264669abde90",
+     "path": "f/abffef8e4cc1f4f9.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 16003,
+     "sha256": "f08842f73a6ff6f52d7ff7d731dfdd765ab4f69099913a6f125b4df58f096363",
+     "path": "f/f08842f73a6ff6f5.svg"
+    }
+   ],
+   "art": "f/f08842f73a6ff6f5.svg",
+   "ver": "9857e980e2",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-x-animals2",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B1–B2",
+   "title": {
+    "vi": "Động vật nâng cao",
+    "en": "More animals"
+   },
+   "desc": {
+    "vi": "Thú hiếm, cá biển, côn trùng, giống chó mèo",
+    "en": "Rare animals, sea life, insects, dog and cat breeds"
+   },
+   "tc": "#0d9488",
+   "count": 144,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Thú hoang",
+      "en": "Wild animals"
+     },
+     "n": 27
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Cá và sinh vật biển",
+      "en": "Fish and sea life"
+     },
+     "n": 20
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Bò sát và lưỡng cư",
+      "en": "Reptiles and amphibians"
+     },
+     "n": 8
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Chim",
+      "en": "Birds"
+     },
+     "n": 14
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Côn trùng và loài nhỏ",
+      "en": "Insects and tiny creatures"
+     },
+     "n": 15
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Thời tiền sử",
+      "en": "Prehistoric animals"
+     },
+     "n": 4
+    },
+    {
+     "id": "6",
+     "t": {
+      "vi": "Con đực, con cái, con non",
+      "en": "Males, females and babies"
+     },
+     "n": 7
+    },
+    {
+     "id": "7",
+     "t": {
+      "vi": "Giống chó mèo",
+      "en": "Dog and cat breeds"
+     },
+     "n": 8
+    },
+    {
+     "id": "8",
+     "t": {
+      "vi": "Bộ phận và nơi ở",
+      "en": "Body parts and homes"
+     },
+     "n": 6
+    },
+    {
+     "id": "9",
+     "t": {
+      "vi": "Thêm vài loài nữa",
+      "en": "A few more"
+     },
+     "n": 35
+    }
+   ],
+   "size": 1100193,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 54298,
+     "sha256": "0eb83e41f795882579cd01264efea35f06ad3b7b6dfaedcfe03fe6f831ed5f80",
+     "path": "f/0eb83e41f7958825.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 1026673,
+     "sha256": "148003ddd8fec26d8987f7e4eddd83b1f37a7a614bbc2fe26949b45344c872b1",
+     "path": "f/148003ddd8fec26d.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 19222,
+     "sha256": "bad1c7aeaf35ace1d5b63c523e040ab980060817d1133227179cd9580a83c15f",
+     "path": "f/bad1c7aeaf35ace1.svg"
+    }
+   ],
+   "art": "f/bad1c7aeaf35ace1.svg",
+   "ver": "f32f3a6a93",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-x-arts",
+   "kind": "deck",
+   "lang": "en",
+   "level": "A2–B1",
+   "title": {
+    "vi": "Nghệ thuật, cổ tích, hành động",
+    "en": "Arts, fairy tales and actions"
+   },
+   "desc": {
+    "vi": "Nhạc cụ, sân khấu, nhân vật thần thoại, động từ gợi tả",
+    "en": "Instruments, stage, magical characters and vivid verbs"
+   },
+   "tc": "#9333ea",
+   "count": 100,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Nhạc cụ",
+      "en": "Musical instruments"
+     },
+     "n": 19
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Sân khấu và mỹ thuật",
+      "en": "Stage and fine arts"
+     },
+     "n": 14
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Thế giới cổ tích",
+      "en": "Fairy tale world"
+     },
+     "n": 17
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Tiếng cười, tiếng kêu",
+      "en": "Voices and sounds"
+     },
+     "n": 11
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Hành động gợi tả",
+      "en": "Vivid actions"
+     },
+     "n": 29
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Thêm về nhạc và mỹ thuật",
+      "en": "More music and art"
+     },
+     "n": 10
+    }
+   ],
+   "size": 1137275,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 37393,
+     "sha256": "5577a2a11c5675744578a506349b74a0383466487d1430cadef693b55266dc8d",
+     "path": "f/5577a2a11c567574.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 1076349,
+     "sha256": "701892a1c420ca2b82b1c5f5b462ff93693cc4d39960d5511280939b3d1b783e",
+     "path": "f/701892a1c420ca2b.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 23533,
+     "sha256": "7cbfc86e130b04a9e320aa938c56fe32418914af8e2f231ff3fdaf6f40fe2eb5",
+     "path": "f/7cbfc86e130b04a9.svg"
+    }
+   ],
+   "art": "f/7cbfc86e130b04a9.svg",
+   "ver": "b0f19afdbe",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-x-beauty",
+   "kind": "deck",
+   "lang": "en",
+   "level": "A2–B2",
+   "title": {
+    "vi": "Làm đẹp và tóc tai",
+    "en": "Beauty and hair"
+   },
+   "desc": {
+    "vi": "Trang điểm, chăm da, kiểu tóc và râu",
+    "en": "Make-up, skincare, hairstyles and beards"
+   },
+   "tc": "#db2777",
+   "count": 62,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Trang điểm",
+      "en": "Make-up"
+     },
+     "n": 10
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Chăm sóc cơ thể",
+      "en": "Body care"
+     },
+     "n": 26
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Đồ làm tóc",
+      "en": "Hair tools"
+     },
+     "n": 8
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Kiểu tóc",
+      "en": "Hairstyles"
+     },
+     "n": 9
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Râu và làn da",
+      "en": "Beards and skin"
+     },
+     "n": 9
+    }
+   ],
+   "size": 644413,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 23168,
+     "sha256": "e79a47b9e1d9db28c225e0e12c8143458ee867b3124afc860afe362389f23679",
+     "path": "f/e79a47b9e1d9db28.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 589035,
+     "sha256": "b3231821a4b2eddd2f0e376272fa28c94ddf06044a6ae2c86d512ced7745852c",
+     "path": "f/b3231821a4b2eddd.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 32210,
+     "sha256": "9f23d7a18615b610ef6880f485ac0432d4421fd5a51bcc7eb1f2a3a911c3ccf9",
+     "path": "f/9f23d7a18615b610.svg"
+    }
+   ],
+   "art": "f/9f23d7a18615b610.svg",
+   "ver": "0de3155fd4",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-x-body",
+   "kind": "deck",
+   "lang": "en",
+   "level": "A2–B1",
+   "title": {
+    "vi": "Cơ thể và sức khoẻ",
+    "en": "Body and health"
+   },
+   "desc": {
+    "vi": "Bộ phận, cử chỉ, bệnh vặt, đi khám",
+    "en": "Body parts, gestures, illness and care"
+   },
+   "tc": "#dc2626",
+   "count": 105,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Mặt và tóc",
+      "en": "Face and hair"
+     },
+     "n": 16
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Thân mình và tay chân",
+      "en": "Body, arms and legs"
+     },
+     "n": 27
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Cử chỉ",
+      "en": "Gestures and movements"
+     },
+     "n": 21
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Ốm đau",
+      "en": "Illness and injury"
+     },
+     "n": 15
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Chữa bệnh và tập luyện",
+      "en": "Care and fitness"
+     },
+     "n": 26
+    }
+   ],
+   "size": 1317136,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 36840,
+     "sha256": "56c9a98024af7993cc2b3b3d01256666c8c5900383a3ec2a72f322065c1ea1d8",
+     "path": "f/56c9a98024af7993.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 1236286,
+     "sha256": "a5097d9840b069c67362e42564214cb5b68ad2b4ef993a109255f5ed82caedab",
+     "path": "f/a5097d9840b069c6.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 44010,
+     "sha256": "e84bb683656a1b8b7b7890a4314bd5e109426222203fb90fc428f062b4d36655",
+     "path": "f/e84bb683656a1b8b.svg"
+    }
+   ],
+   "art": "f/e84bb683656a1b8b.svg",
+   "ver": "778fbb8eb2",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-x-city",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B1–B2",
+   "title": {
+    "vi": "Phố xá, cửa hàng, du lịch",
+    "en": "City, shops and travel"
+   },
+   "desc": {
+    "vi": "Các loại cửa hàng, công trình, sân bay, khách sạn và cắm trại",
+    "en": "Shops, landmarks, airports, hotels and camping"
+   },
+   "tc": "#0e7490",
+   "count": 128,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Phố và cửa hàng",
+      "en": "Streets and shops"
+     },
+     "n": 39
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Công trình và nơi vui chơi",
+      "en": "Landmarks and fun places"
+     },
+     "n": 31
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Đi du lịch",
+      "en": "On a trip"
+     },
+     "n": 31
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Khách sạn và cắm trại",
+      "en": "Hotels and camping"
+     },
+     "n": 27
+    }
+   ],
+   "size": 1662920,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 51265,
+     "sha256": "91164f791b8add4dd91455c72d76d28b9557ee039a12fb05135bf20156c80d1e",
+     "path": "f/91164f791b8add4d.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 1569153,
+     "sha256": "f04a50d59c95e7857ed06bba68aeb5fc7b9fa5d35e6ffcc862e9f91ad06863b7",
+     "path": "f/f04a50d59c95e785.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 42502,
+     "sha256": "f90ec28b982e588383f62bcc0e166e8d11611277eeda6505fa04bbe4eb59af45",
+     "path": "f/f90ec28b982e5883.svg"
+    }
+   ],
+   "art": "f/f90ec28b982e5883.svg",
+   "ver": "f7ecf006e4",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-x-fashion",
+   "kind": "deck",
+   "lang": "en",
+   "level": "A2–B2",
+   "title": {
+    "vi": "Quần áo",
+    "en": "Clothes"
+   },
+   "desc": {
+    "vi": "Áo khoác, váy, mũ, giày và phụ kiện",
+    "en": "Coats, dresses, hats, shoes and accessories"
+   },
+   "tc": "#7c3aed",
+   "count": 122,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Áo khoác và đồ trang trọng",
+      "en": "Coats and formal wear"
+     },
+     "n": 12
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Váy và đồ mặc thường ngày",
+      "en": "Everyday clothes"
+     },
+     "n": 22
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Chi tiết trên áo",
+      "en": "Parts and details"
+     },
+     "n": 29
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Mũ và đồ đội đầu",
+      "en": "Hats and headwear"
+     },
+     "n": 17
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Giày dép",
+      "en": "Footwear"
+     },
+     "n": 13
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Túi và trang sức",
+      "en": "Bags and jewelry"
+     },
+     "n": 23
+    },
+    {
+     "id": "6",
+     "t": {
+      "vi": "May vá và cửa hàng",
+      "en": "Sewing and shops"
+     },
+     "n": 6
+    }
+   ],
+   "size": 947344,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 45729,
+     "sha256": "2cbcd0f7cb542b1506046f16d50f2528657e20f2ed109d814f8063ed3f67ecce",
+     "path": "f/2cbcd0f7cb542b15.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 880324,
+     "sha256": "12c60858a5a6722b10731722db3216ca8091b74152bb175891bd35bbaf13940e",
+     "path": "f/12c60858a5a6722b.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 21291,
+     "sha256": "aba024d99236002453e17f545c0c057821d89228f9649fc82432f336ba779860",
+     "path": "f/aba024d992360024.svg"
+    }
+   ],
+   "art": "f/aba024d992360024.svg",
+   "ver": "04cd5e0136",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-x-food",
+   "kind": "deck",
+   "lang": "en",
+   "level": "A2–B1",
+   "title": {
+    "vi": "Đồ ăn thức uống",
+    "en": "Food and drink"
+   },
+   "desc": {
+    "vi": "Món ăn, rau quả, gia vị và mùi vị",
+    "en": "Dishes, fruits, spices and tastes"
+   },
+   "tc": "#ea580c",
+   "count": 94,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Trái cây",
+      "en": "Fruit"
+     },
+     "n": 16
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Rau củ và hạt",
+      "en": "Vegetables and nuts"
+     },
+     "n": 19
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Bữa sáng và bánh",
+      "en": "Breakfast and baked goods"
+     },
+     "n": 14
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Món mặn",
+      "en": "Savory dishes"
+     },
+     "n": 16
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Đồ ngọt và đồ uống",
+      "en": "Sweets and drinks"
+     },
+     "n": 12
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Gia vị và mùi vị",
+      "en": "Spices and tastes"
+     },
+     "n": 17
+    }
+   ],
+   "size": 606132,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 33668,
+     "sha256": "13e485b7a6203bc27becd90b2dd27861aa844d73bbd19a1412a35b17436e2361",
+     "path": "f/13e485b7a6203bc2.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 555854,
+     "sha256": "de50356bd317bf4d4ec2a57207465f99bed2b1e4f3d07039e298b74303d82cfe",
+     "path": "f/de50356bd317bf4d.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 16610,
+     "sha256": "8c8a9d6ce6fe520fb2a8b9c7606834fa3a04e4678fc898779740ec4c75ba3534",
+     "path": "f/8c8a9d6ce6fe520f.svg"
+    }
+   ],
+   "art": "f/8c8a9d6ce6fe520f.svg",
+   "ver": "2722029bb6",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-x-food2",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B1–B2",
+   "title": {
+    "vi": "Rau quả, hạt và bánh ngọt",
+    "en": "Produce, nuts and baking"
+   },
+   "desc": {
+    "vi": "Trái cây, rau củ, các loại hạt, bánh mì, bánh kẹo",
+    "en": "Fruit, vegetables, nuts, bread and sweets"
+   },
+   "tc": "#e11d48",
+   "count": 92,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Trái cây",
+      "en": "Fruit"
+     },
+     "n": 18
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Rau củ",
+      "en": "Vegetables"
+     },
+     "n": 26
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Hạt và ngũ cốc",
+      "en": "Nuts and grains"
+     },
+     "n": 14
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Bánh mì",
+      "en": "Bread"
+     },
+     "n": 10
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Bánh ngọt",
+      "en": "Cakes and pastries"
+     },
+     "n": 14
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Kẹo và kem",
+      "en": "Sweets and ice cream"
+     },
+     "n": 10
+    }
+   ],
+   "size": 639019,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 33484,
+     "sha256": "ad60527a4f455badd28037017fbd2b1cbb28c4698305073cb1cd37ac9d9221c0",
+     "path": "f/ad60527a4f455bad.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 574012,
+     "sha256": "f71779c43dbac6a2f1f8ce4451265dbe105fa79f8321352506a133434aa5b86e",
+     "path": "f/f71779c43dbac6a2.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 31523,
+     "sha256": "2aa78777ed2eae5d8db132b7436e2fe5e52d0eb86e0ed8801baf849541aff9d9",
+     "path": "f/2aa78777ed2eae5d.svg"
+    }
+   ],
+   "art": "f/2aa78777ed2eae5d.svg",
+   "ver": "b563dddad5",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-x-food3",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B1–B2",
+   "title": {
+    "vi": "Món ăn, nước chấm và đồ uống",
+    "en": "Dishes, sauces and drinks"
+   },
+   "desc": {
+    "vi": "Món các nước, gia vị, phô mai, đồ uống, đi ăn ngoài",
+    "en": "World dishes, spices, cheese, drinks and eating out"
+   },
+   "tc": "#ea580c",
+   "count": 153,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Phết và chấm",
+      "en": "Spreads and dips"
+     },
+     "n": 20
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Salad và súp",
+      "en": "Salads and soups"
+     },
+     "n": 10
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Món Ý",
+      "en": "Italian food"
+     },
+     "n": 7
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Món thịt",
+      "en": "Meat dishes"
+     },
+     "n": 17
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Hải sản và món Á",
+      "en": "Seafood and Asian food"
+     },
+     "n": 11
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Món Mexico và ăn nhanh",
+      "en": "Mexican and fast food"
+     },
+     "n": 10
+    },
+    {
+     "id": "6",
+     "t": {
+      "vi": "Trứng và bánh kẹp",
+      "en": "Eggs and sandwiches"
+     },
+     "n": 12
+    },
+    {
+     "id": "7",
+     "t": {
+      "vi": "Đồ uống",
+      "en": "Drinks"
+     },
+     "n": 16
+    },
+    {
+     "id": "8",
+     "t": {
+      "vi": "Phô mai và sữa",
+      "en": "Cheese and milk"
+     },
+     "n": 10
+    },
+    {
+     "id": "9",
+     "t": {
+      "vi": "Gia vị khô",
+      "en": "Spices"
+     },
+     "n": 8
+    },
+    {
+     "id": "10",
+     "t": {
+      "vi": "Rau thơm",
+      "en": "Herbs"
+     },
+     "n": 10
+    },
+    {
+     "id": "11",
+     "t": {
+      "vi": "Đồ khô, dầu, đường",
+      "en": "Baking and pantry"
+     },
+     "n": 11
+    },
+    {
+     "id": "12",
+     "t": {
+      "vi": "Đi ăn và bữa ăn",
+      "en": "Meals and eating out"
+     },
+     "n": 11
+    }
+   ],
+   "size": 1083134,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 56441,
+     "sha256": "22f775c91ac08d5d7f436b141ee0f80ea32ce47c0ca69aacc41e38f611b76a44",
+     "path": "f/22f775c91ac08d5d.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 1005862,
+     "sha256": "5126af1316cb5efaad8e8214657618ae24e075a91f5fb477ebc3211dcd94f9b6",
+     "path": "f/5126af1316cb5efa.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 20831,
+     "sha256": "11e77dee94a08681931e0cab0b251b86524ee6508ad8d6a512484ad3bcd3e154",
+     "path": "f/11e77dee94a08681.svg"
+    }
+   ],
+   "art": "f/11e77dee94a08681.svg",
+   "ver": "93388f9ce7",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-x-garden",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B1–B2",
+   "title": {
+    "vi": "Hoa, cây và làm vườn",
+    "en": "Flowers, trees and gardening"
+   },
+   "desc": {
+    "vi": "Tên hoa, tên cây, dụng cụ và việc vườn",
+    "en": "Flower and tree names, garden tools and jobs"
+   },
+   "tc": "#65a30d",
+   "count": 89,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Các loài hoa",
+      "en": "Flowers"
+     },
+     "n": 24
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Các loài cây",
+      "en": "Trees and plants"
+     },
+     "n": 16
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Phần của cây",
+      "en": "Parts of plants"
+     },
+     "n": 11
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Dụng cụ làm vườn",
+      "en": "Garden tools"
+     },
+     "n": 12
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Trong vườn",
+      "en": "In the garden"
+     },
+     "n": 15
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Việc vườn và vòng đời cây",
+      "en": "Garden jobs and plant life"
+     },
+     "n": 11
+    }
+   ],
+   "size": 778522,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 32634,
+     "sha256": "a38c24bad5261c868a69929a6ac910101a904ff9d3470233c685eb3f96a5145e",
+     "path": "f/a38c24bad5261c86.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 729144,
+     "sha256": "44eeba4cb18ca4525e1ae1f250296d5e3ebd24906a1c7a68f9ae73b308362cf8",
+     "path": "f/44eeba4cb18ca452.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 16744,
+     "sha256": "51c74088a9c0f2e2a1e8d88bb409d47b1a0a4aa993c55abf5e6eccc879873d6a",
+     "path": "f/51c74088a9c0f2e2.svg"
+    }
+   ],
+   "art": "f/51c74088a9c0f2e2.svg",
+   "ver": "0fd4ea7b3e",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-x-health2",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B1–B2",
+   "title": {
+    "vi": "Sức khoẻ và cơ thể",
+    "en": "Health and the body"
+   },
+   "desc": {
+    "vi": "Thuốc men, bệnh viện, triệu chứng, bộ phận cơ thể",
+    "en": "Medicine, hospitals, symptoms and body parts"
+   },
+   "tc": "#059669",
+   "count": 117,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Thuốc và sơ cứu",
+      "en": "Medicine and first aid"
+     },
+     "n": 23
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Khám và xét nghiệm",
+      "en": "Tests and scans"
+     },
+     "n": 9
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Răng",
+      "en": "Teeth"
+     },
+     "n": 6
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Người trong ngành y",
+      "en": "Health workers"
+     },
+     "n": 8
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Bệnh viện",
+      "en": "In hospital"
+     },
+     "n": 11
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Triệu chứng và bệnh",
+      "en": "Symptoms and illness"
+     },
+     "n": 21
+    },
+    {
+     "id": "6",
+     "t": {
+      "vi": "Chấn thương",
+      "en": "Injuries"
+     },
+     "n": 10
+    },
+    {
+     "id": "7",
+     "t": {
+      "vi": "Mắt, tai và hỗ trợ",
+      "en": "Sight, hearing and support"
+     },
+     "n": 9
+    },
+    {
+     "id": "8",
+     "t": {
+      "vi": "Xương và nội tạng",
+      "en": "Bones and insides"
+     },
+     "n": 8
+    },
+    {
+     "id": "9",
+     "t": {
+      "vi": "Bộ phận bên ngoài",
+      "en": "On the outside"
+     },
+     "n": 12
+    }
+   ],
+   "size": 1203282,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 44870,
+     "sha256": "3b132ff7b5730d461ccb712c78cc9f1e5845fb6d5ac21caa748ff614bc5d8d24",
+     "path": "f/3b132ff7b5730d46.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 1146829,
+     "sha256": "753c1fb97031e68d1b2f3cf0d40a642766583b73c798c5cdf2064158ea7120b0",
+     "path": "f/753c1fb97031e68d.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 11583,
+     "sha256": "0a130d8048baea42fc9c17fc87c82b357b165d3a8f1402ef892f22a298637cd1",
+     "path": "f/0a130d8048baea42.svg"
+    }
+   ],
+   "art": "f/0a130d8048baea42.svg",
+   "ver": "dd48836e01",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-x-hobbies",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B1–B2",
+   "title": {
+    "vi": "Trò chơi và tiệc tùng",
+    "en": "Games, hobbies and parties"
+   },
+   "desc": {
+    "vi": "Đồ chơi, công viên giải trí, sở thích và các kiểu tiệc",
+    "en": "Toys, theme parks, hobbies and kinds of party"
+   },
+   "tc": "#db2777",
+   "count": 71,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Bài và cờ",
+      "en": "Cards and board games"
+     },
+     "n": 10
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Đồ chơi",
+      "en": "Toys"
+     },
+     "n": 12
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Công viên giải trí",
+      "en": "At the fair"
+     },
+     "n": 12
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Trò chơi điện tử",
+      "en": "Video games"
+     },
+     "n": 7
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Săn tìm và sưu tầm",
+      "en": "Hunting and collecting"
+     },
+     "n": 7
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Đồ thủ công",
+      "en": "Handmade things"
+     },
+     "n": 8
+    },
+    {
+     "id": "6",
+     "t": {
+      "vi": "Tiệc tùng",
+      "en": "Party time"
+     },
+     "n": 15
+    }
+   ],
+   "size": 801470,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 28527,
+     "sha256": "4dfdfba82f555c1351ad435c5c8775c0748f5afa7af9d142acfbfac0852cd071",
+     "path": "f/4dfdfba82f555c13.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 756999,
+     "sha256": "f91ca47f9f4b43f9f99389baf43cd6c9f7ce15f94024c3cc53efd19f344db5fc",
+     "path": "f/f91ca47f9f4b43f9.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 15944,
+     "sha256": "e03c14ff68cb87d45142c410e86c4c264f420b52100b43233fc4e26ef714f9f0",
+     "path": "f/e03c14ff68cb87d4.svg"
+    }
+   ],
+   "art": "f/e03c14ff68cb87d4.svg",
+   "ver": "3691e29193",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-x-home",
+   "kind": "deck",
+   "lang": "en",
+   "level": "A2–B1",
+   "title": {
+    "vi": "Bếp và nhà cửa",
+    "en": "Kitchen and home"
+   },
+   "desc": {
+    "vi": "Đồ dùng, việc nhà, cách nấu nướng",
+    "en": "Household things, chores and cooking"
+   },
+   "tc": "#0891b2",
+   "count": 98,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Đồ bếp",
+      "en": "Kitchen tools"
+     },
+     "n": 29
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Nấu nướng",
+      "en": "Cooking verbs"
+     },
+     "n": 11
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Phòng ốc",
+      "en": "Around the house"
+     },
+     "n": 36
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Dọn dẹp và sân vườn",
+      "en": "Cleaning and garden"
+     },
+     "n": 22
+    }
+   ],
+   "size": 700292,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 35182,
+     "sha256": "4ce6f76d4e750b4b1492da0cef19cfcb30ce8131300758eb118a4d24ac4e9365",
+     "path": "f/4ce6f76d4e750b4b.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 647220,
+     "sha256": "7b5a65c636f63081e851751147bb8b60a465c759d8f4a314f23b54145fd2a715",
+     "path": "f/7b5a65c636f63081.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 17890,
+     "sha256": "9a8102bbb498e04ff27a233231b38e52ab3e276b8f1c742e59cca8da389cba9b",
+     "path": "f/9a8102bbb498e04f.svg"
+    }
+   ],
+   "art": "f/9a8102bbb498e04f.svg",
+   "ver": "6f69536ce6",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-x-house",
+   "kind": "deck",
+   "lang": "en",
+   "level": "A2–B1",
+   "title": {
+    "vi": "Trong ngôi nhà",
+    "en": "Around the house"
+   },
+   "desc": {
+    "vi": "Nội thất, cửa nẻo, phòng tắm, đồ gia dụng và các kiểu nhà",
+    "en": "Furniture, doors, bathroom, household things and kinds of homes"
+   },
+   "tc": "#b45309",
+   "count": 117,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Nội thất",
+      "en": "Furniture"
+     },
+     "n": 13
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Giường và chăn",
+      "en": "Bed and bedding"
+     },
+     "n": 7
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Cửa sổ và cửa",
+      "en": "Windows and doors"
+     },
+     "n": 14
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Bên ngoài nhà",
+      "en": "Outside the house"
+     },
+     "n": 8
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Bên trong và kết cấu",
+      "en": "Inside the building"
+     },
+     "n": 9
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Điện và nhiệt",
+      "en": "Power and heating"
+     },
+     "n": 11
+    },
+    {
+     "id": "6",
+     "t": {
+      "vi": "Phòng tắm",
+      "en": "Bathroom"
+     },
+     "n": 13
+    },
+    {
+     "id": "7",
+     "t": {
+      "vi": "Giặt giũ và dọn dẹp",
+      "en": "Laundry and cleaning"
+     },
+     "n": 14
+    },
+    {
+     "id": "8",
+     "t": {
+      "vi": "Trang trí",
+      "en": "Decoration"
+     },
+     "n": 12
+    },
+    {
+     "id": "9",
+     "t": {
+      "vi": "Phòng và kiểu nhà",
+      "en": "Rooms and homes"
+     },
+     "n": 16
+    }
+   ],
+   "size": 776109,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 43498,
+     "sha256": "ed56277e3a8505f8c17c37ed958becdff2c92a9c89c2318d32da10f2a852718c",
+     "path": "f/ed56277e3a8505f8.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 718235,
+     "sha256": "96edf54b1411a4a416eb815eb2ff13f4ef2eb80732c8ea3f1c081a3e9154c273",
+     "path": "f/96edf54b1411a4a4.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 14376,
+     "sha256": "d04a5d45aa5359bf0ed32ec62d3a2884cf641e5c0d20031cef33fae08386033f",
+     "path": "f/d04a5d45aa5359bf.svg"
+    }
+   ],
+   "art": "f/d04a5d45aa5359bf.svg",
+   "ver": "09b5cf6f28",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-x-idioms1",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B2",
+   "title": {
+    "vi": "Thành ngữ 1: con vật, món ăn, thiên nhiên",
+    "en": "Idioms 1: animals, food, nature"
+   },
+   "desc": {
+    "vi": "Thành ngữ hay gặp, vẽ đúng nghĩa đen cho dễ nhớ",
+    "en": "Common idioms drawn literally so they stick"
+   },
+   "tc": "#5a8a4f",
+   "count": 114,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "So sánh với as và like",
+      "en": "As ... as and like"
+     },
+     "n": 20
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Con vật",
+      "en": "Animals"
+     },
+     "n": 45
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Ăn uống",
+      "en": "Food"
+     },
+     "n": 19
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Thiên nhiên và thời tiết",
+      "en": "Nature and weather"
+     },
+     "n": 30
+    }
+   ],
+   "size": 1288912,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 50646,
+     "sha256": "522e589a62fc25b578769bdc2794548d9cf7773b96f68732b00ebef3c04eec28",
+     "path": "f/522e589a62fc25b5.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 1224370,
+     "sha256": "89a65cfbe21f6cd08a50ac1f4545d6463930f89ac02767ff42745a5f6a19e875",
+     "path": "f/89a65cfbe21f6cd0.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 13896,
+     "sha256": "b4da656f2dc8262f956b4c51493a3b6226e21d933d5978745173739c40f9f026",
+     "path": "f/b4da656f2dc8262f.svg"
+    }
+   ],
+   "art": "f/b4da656f2dc8262f.svg",
+   "ver": "a450823826",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-x-idioms2",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B2",
+   "title": {
+    "vi": "Thành ngữ 2: cơ thể, màu sắc, đồ vật",
+    "en": "Idioms 2: body, colours, objects"
+   },
+   "desc": {
+    "vi": "Thành ngữ có tay chân, màu sắc và đồ dùng quanh mình",
+    "en": "Idioms with body parts, colours and everyday things"
+   },
+   "tc": "#8a4f8f",
+   "count": 105,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Đầu, mắt, mũi, miệng",
+      "en": "Head and face"
+     },
+     "n": 23
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Tay, chân, tim, da",
+      "en": "Hands, feet, heart, skin"
+     },
+     "n": 26
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Màu sắc và ánh sáng",
+      "en": "Colours and light"
+     },
+     "n": 17
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Quần áo và đồ vật",
+      "en": "Clothes and objects"
+     },
+     "n": 39
+    }
+   ],
+   "size": 948511,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 44873,
+     "sha256": "504657a5bf7d680f6c895919095d785c34851bdd9fa1644a52f3fb57663a65f3",
+     "path": "f/504657a5bf7d680f.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 886576,
+     "sha256": "df3fc47cac655efe200ffd3cf25f269255bff5f10de06a82ab3cee17fdf1401f",
+     "path": "f/df3fc47cac655efe.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 17062,
+     "sha256": "8abd54f9489198faa6d1b312f89e2e89dcf7c35404fdbb9bd3513dfcdd79bc4e",
+     "path": "f/8abd54f9489198fa.svg"
+    }
+   ],
+   "art": "f/8abd54f9489198fa.svg",
+   "ver": "b626b68d99",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-x-idioms3",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B2",
+   "title": {
+    "vi": "Thành ngữ 3: công việc, thời gian, cuộc sống",
+    "en": "Idioms 3: work, time, life"
+   },
+   "desc": {
+    "vi": "Thành ngữ về làm ăn, tiền bạc, thời gian và chuyện đời",
+    "en": "Idioms about work, money, time and life"
+   },
+   "tc": "#3f7f8f",
+   "count": 115,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Công việc và tiền bạc",
+      "en": "Work and money"
+     },
+     "n": 20
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Thời gian và nỗ lực",
+      "en": "Time and effort"
+     },
+     "n": 27
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Người và quan hệ",
+      "en": "People and relationships"
+     },
+     "n": 20
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Cảm xúc",
+      "en": "Feelings"
+     },
+     "n": 20
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Nghỉ ngơi, suy nghĩ, tình huống",
+      "en": "Rest, thinking, situations"
+     },
+     "n": 28
+    }
+   ],
+   "size": 2120984,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 50413,
+     "sha256": "63b0bd7d9f2cddd9370eb2e8e9bdbb30d43017f91edd29bfcbcf8b223a8dd3c1",
+     "path": "f/63b0bd7d9f2cddd9.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 1977729,
+     "sha256": "606c1fba9225254a56025b2e4429a6d04a95e2340163e5301c1db6ae978a775d",
+     "path": "f/606c1fba9225254a.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 92842,
+     "sha256": "82fc6bf171e0ed2244d74916fd165a384c3fe9601083a810254bb7bb9723ca55",
+     "path": "f/82fc6bf171e0ed22.svg"
+    }
+   ],
+   "art": "f/82fc6bf171e0ed22.svg",
+   "ver": "63a80c0b4c",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-x-kitchen",
+   "kind": "deck",
+   "lang": "en",
+   "level": "A2–B1",
+   "title": {
+    "vi": "Dụng cụ bếp",
+    "en": "Kitchen tools"
+   },
+   "desc": {
+    "vi": "Nấu, nướng, bày bàn và rửa dọn",
+    "en": "Cooking, baking, setting the table and washing up"
+   },
+   "tc": "#0891b2",
+   "count": 80,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Dụng cụ nấu nướng",
+      "en": "Cooking tools"
+     },
+     "n": 16
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Đồ bàn ăn",
+      "en": "On the table"
+     },
+     "n": 20
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Máy trong bếp",
+      "en": "Kitchen machines"
+     },
+     "n": 13
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Khuôn và đồ nướng",
+      "en": "Baking things"
+     },
+     "n": 12
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Cất và bày đồ ăn",
+      "en": "Storing and serving"
+     },
+     "n": 8
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Bồn rửa và dọn dẹp",
+      "en": "Washing up"
+     },
+     "n": 11
+    }
+   ],
+   "size": 429148,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 30180,
+     "sha256": "7537447347863f534262496a8add3a400939309c169468fe563dd238afde1f30",
+     "path": "f/7537447347863f53.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 384555,
+     "sha256": "999960376879db10dfa40f744fe3615014e91b22157636beb99e29bae88afcf6",
+     "path": "f/999960376879db10.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 14413,
+     "sha256": "4c73949a38966debb6f13e3f4d2bfb54e22e4f1a243bb9aca6025fd89df2cb7b",
+     "path": "f/4c73949a38966deb.svg"
+    }
+   ],
+   "art": "f/4c73949a38966deb.svg",
+   "ver": "e8967e4ebe",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-x-law",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B1–B2",
+   "title": {
+    "vi": "Cảnh sát, toà án, chiến tranh, chính trị",
+    "en": "Police, courts, war and politics"
+   },
+   "desc": {
+    "vi": "Tội phạm, điều tra, xét xử, bầu cử và quân đội",
+    "en": "Crime, investigation, trials, elections and armies"
+   },
+   "tc": "#334155",
+   "count": 83,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Tội phạm",
+      "en": "Criminals"
+     },
+     "n": 18
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Cảnh sát và điều tra",
+      "en": "Police and detectives"
+     },
+     "n": 19
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Toà án và nhà tù",
+      "en": "Courts and prison"
+     },
+     "n": 19
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Bầu cử và chính trị",
+      "en": "Politics"
+     },
+     "n": 14
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Quân đội và vũ khí",
+      "en": "Armies and weapons"
+     },
+     "n": 13
+    }
+   ],
+   "size": 1185726,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 32389,
+     "sha256": "7e53bb501e4a3a1bfdcd6a7bce795b7250e5f0dc961da4d6684b956e67f875e7",
+     "path": "f/7e53bb501e4a3a1b.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 1104270,
+     "sha256": "adbde7f544d6a673881a47e82a0bc4f2235a1bbf6e9e21b4c262e5990822550d",
+     "path": "f/adbde7f544d6a673.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 49067,
+     "sha256": "113132ce4cd554c75657dd6f3e390721edd8ded315b725c18ce7f1af7ca8e4de",
+     "path": "f/113132ce4cd554c7.svg"
+    }
+   ],
+   "art": "f/113132ce4cd554c7.svg",
+   "ver": "d733656a21",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-x-looks",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B2",
+   "title": {
+    "vi": "Tính từ tả người và cảm giác",
+    "en": "Adjectives for people and feelings"
+   },
+   "desc": {
+    "vi": "Ngoại hình, tính cách, quần áo, tâm trạng và cơ thể",
+    "en": "Looks, character, clothes, moods and the body"
+   },
+   "tc": "#9333ea",
+   "count": 83,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Ngoại hình",
+      "en": "Appearance"
+     },
+     "n": 19
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Quần áo, vẻ ngoài",
+      "en": "Clothes and grooming"
+     },
+     "n": 14
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Tính cách",
+      "en": "Character"
+     },
+     "n": 17
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Tâm trạng và cơ thể",
+      "en": "Moods and the body"
+     },
+     "n": 24
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Con vật",
+      "en": "Animals"
+     },
+     "n": 9
+    }
+   ],
+   "size": 1107819,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 28927,
+     "sha256": "86a9dc3ca50ff3c5829f35caa920b3632de482b7ce24dbdf4b0d943cb2acc87e",
+     "path": "f/86a9dc3ca50ff3c5.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 1046572,
+     "sha256": "807d3c0bb73501098ebb2d0a5b02c7b9a43a848a26dffe9ad723436d460e7a49",
+     "path": "f/807d3c0bb7350109.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 32320,
+     "sha256": "db1d4831614c5e828fb76bd4beae6f267e7d6efe1ea74b07066a407b93045ee1",
+     "path": "f/db1d4831614c5e82.svg"
+    }
+   ],
+   "art": "f/db1d4831614c5e82.svg",
+   "ver": "d426c407e2",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-x-maths",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B1–B2",
+   "title": {
+    "vi": "Toán, hình khối và bút thước",
+    "en": "Maths, shapes and stationery"
+   },
+   "desc": {
+    "vi": "Hình học, con số, biểu đồ và đồ dùng học tập, thẻ nào cũng có tranh",
+    "en": "Geometry, numbers, charts and school supplies, every card illustrated"
+   },
+   "tc": "#4a7fc9",
+   "count": 69,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Hình và khối",
+      "en": "Shapes and solids"
+     },
+     "n": 14
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Góc và đường",
+      "en": "Angles and lines"
+     },
+     "n": 11
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Biểu đồ",
+      "en": "Charts"
+     },
+     "n": 6
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Con số",
+      "en": "Numbers"
+     },
+     "n": 15
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Đồ dùng học tập",
+      "en": "Stationery"
+     },
+     "n": 23
+    }
+   ],
+   "size": 323070,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 28772,
+     "sha256": "fd311d1b35a77bfa59b7295a5e86abb5c64a30bf618bb02edca905c70411a3b3",
+     "path": "f/fd311d1b35a77bfa.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 279990,
+     "sha256": "e137691e8dd72ca49046f40596eeef99ca24481d195051968d77f9e71cfecafc",
+     "path": "f/e137691e8dd72ca4.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 14308,
+     "sha256": "786fa4d00024b1806043b212babb6cd4f1dda581443c2a1639ff1a256b4bb145",
+     "path": "f/786fa4d00024b180.svg"
+    }
+   ],
+   "art": "f/786fa4d00024b180.svg",
+   "ver": "40f9acb6b8",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-x-music",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B1–B2",
+   "title": {
+    "vi": "Âm nhạc, sân khấu và phim",
+    "en": "Music, stage and film"
+   },
+   "desc": {
+    "vi": "Nhạc cụ, ban nhạc, múa, xiếc và trường quay",
+    "en": "Instruments, bands, dance, circus and film sets"
+   },
+   "tc": "#7c3aed",
+   "count": 92,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Nhạc cụ dây",
+      "en": "Strings"
+     },
+     "n": 6
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Kèn sáo",
+      "en": "Wind and brass"
+     },
+     "n": 7
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Bộ gõ",
+      "en": "Percussion"
+     },
+     "n": 5
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Phím và nốt nhạc",
+      "en": "Keys and notes"
+     },
+     "n": 8
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Nghe nhạc",
+      "en": "Listening"
+     },
+     "n": 7
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Ban nhạc",
+      "en": "Bands"
+     },
+     "n": 14
+    },
+    {
+     "id": "6",
+     "t": {
+      "vi": "Múa nhảy",
+      "en": "Dance"
+     },
+     "n": 6
+    },
+    {
+     "id": "7",
+     "t": {
+      "vi": "Xiếc và đường phố",
+      "en": "Circus and street"
+     },
+     "n": 12
+    },
+    {
+     "id": "8",
+     "t": {
+      "vi": "Trường quay",
+      "en": "On the film set"
+     },
+     "n": 9
+    },
+    {
+     "id": "9",
+     "t": {
+      "vi": "Các loại phim",
+      "en": "Kinds of film"
+     },
+     "n": 18
+    }
+   ],
+   "size": 1302474,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 36967,
+     "sha256": "4146a87b43bab745a5a8a1f147cc6596c14740fe0874e03e874dc355e1fba474",
+     "path": "f/4146a87b43bab745.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 1242594,
+     "sha256": "6b5645893fa8bfd778262f45d4ab39649581f3571123ffb84f41893eb6a73f41",
+     "path": "f/6b5645893fa8bfd7.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 22913,
+     "sha256": "5b163a57226f221eea26e40400f75cd186f8f3beee82de4f9598051d893f5fa8",
+     "path": "f/5b163a57226f221e.svg"
+    }
+   ],
+   "art": "f/5b163a57226f221e.svg",
+   "ver": "57ab39a585",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-x-nature",
+   "kind": "deck",
+   "lang": "en",
+   "level": "A2–B1",
+   "title": {
+    "vi": "Thiên nhiên và thể thao",
+    "en": "Nature and sports"
+   },
+   "desc": {
+    "vi": "Cây cỏ, thời tiết, vũ trụ, trò chơi, môn thể thao",
+    "en": "Plants, weather, space, games and sports"
+   },
+   "tc": "#059669",
+   "count": 100,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Cây và hoa",
+      "en": "Plants and flowers"
+     },
+     "n": 25
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Địa hình và thời tiết",
+      "en": "Land and weather"
+     },
+     "n": 23
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Vũ trụ",
+      "en": "Space"
+     },
+     "n": 6
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Môn thể thao",
+      "en": "Sports"
+     },
+     "n": 18
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Dụng cụ và người chơi",
+      "en": "Gear and players"
+     },
+     "n": 13
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Trò chơi",
+      "en": "Games and toys"
+     },
+     "n": 12
+    },
+    {
+     "id": "6",
+     "t": {
+      "vi": "Thêm về thiên nhiên",
+      "en": "More nature"
+     },
+     "n": 3
+    }
+   ],
+   "size": 1010843,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 36739,
+     "sha256": "2cbf73d5ee902effa4ad6dc3d0c46e22ff7dbadd7469b07be8a9e750091f6ac7",
+     "path": "f/2cbf73d5ee902eff.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 961696,
+     "sha256": "4a82fe1d5c270337d5e86a75dd2997495b278f8b342a3be9b5a111cdf46a3889",
+     "path": "f/4a82fe1d5c270337.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 12408,
+     "sha256": "b69a2caef357065b9f96be5758725c5f51dcb31dc75440a1c1e48d12135ce835",
+     "path": "f/b69a2caef357065b.svg"
+    }
+   ],
+   "art": "f/b69a2caef357065b.svg",
+   "ver": "09492f6f20",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-x-office",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B1–B2",
+   "title": {
+    "vi": "Văn phòng, tiền bạc, buôn bán",
+    "en": "Office, money and trade"
+   },
+   "desc": {
+    "vi": "Đi làm, họp hành, ngân hàng, kho hàng và bán lẻ",
+    "en": "Office life, banking, warehouses and shops"
+   },
+   "tc": "#0f766e",
+   "count": 95,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Tiền và ngân hàng",
+      "en": "Money and banking"
+     },
+     "n": 18
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Đi làm",
+      "en": "Going to work"
+     },
+     "n": 34
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Đồng nghiệp và sự nghiệp",
+      "en": "People and careers"
+     },
+     "n": 11
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Nhà máy và kho hàng",
+      "en": "Factories and warehouses"
+     },
+     "n": 12
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Bán hàng",
+      "en": "Selling"
+     },
+     "n": 20
+    }
+   ],
+   "size": 1355878,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 37730,
+     "sha256": "f41a061fa08d137912fd18eda75cc693f4c33ba34c54e5586f135265f80d0888",
+     "path": "f/f41a061fa08d1379.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 1280096,
+     "sha256": "c32f9abba9519e96108497bbb8e61988b04b6dc34e7c2b8dc251a51762191078",
+     "path": "f/c32f9abba9519e96.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 38052,
+     "sha256": "025ed23272f974a114d7c060aac958a79ab6bb4c41ec197297b6754b55c6cd08",
+     "path": "f/025ed23272f974a1.svg"
+    }
+   ],
+   "art": "f/025ed23272f974a1.svg",
+   "ver": "8fb77e6383",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-x-people",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B1–B2",
+   "title": {
+    "vi": "Gia đình và nghề nghiệp",
+    "en": "Family and jobs"
+   },
+   "desc": {
+    "vi": "Em bé, họ hàng, đám cưới và hơn tám mươi nghề",
+    "en": "Babies, relatives, weddings and over eighty jobs"
+   },
+   "tc": "#db2777",
+   "count": 105,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Em bé",
+      "en": "Babies"
+     },
+     "n": 8
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Người thân",
+      "en": "Relatives"
+     },
+     "n": 14
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Yêu và cưới",
+      "en": "Love and weddings"
+     },
+     "n": 11
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Trong nhà và quanh nhà",
+      "en": "At home and next door"
+     },
+     "n": 11
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Nghề tay chân",
+      "en": "Practical jobs"
+     },
+     "n": 19
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Văn phòng và khoa học",
+      "en": "Offices and science"
+     },
+     "n": 11
+    },
+    {
+     "id": "6",
+     "t": {
+      "vi": "Nghệ thuật và truyền thông",
+      "en": "Arts and media"
+     },
+     "n": 12
+    },
+    {
+     "id": "7",
+     "t": {
+      "vi": "Lái xe và công vụ",
+      "en": "Drivers and officers"
+     },
+     "n": 9
+    },
+    {
+     "id": "8",
+     "t": {
+      "vi": "Tôn giáo và nhà hàng",
+      "en": "Religion and restaurants"
+     },
+     "n": 10
+    }
+   ],
+   "size": 2339117,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 41401,
+     "sha256": "83129380be07bb2f87ed3fe1359ab928db64130df8c3ce260ee5de734ca1eaff",
+     "path": "f/83129380be07bb2f.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 2255899,
+     "sha256": "627c079263377fa354c7f5ad694c4ab05fc05b4282779b9364034a4466e19909",
+     "path": "f/627c079263377fa3.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 41817,
+     "sha256": "1abdd5437bc90f6cb90b664c12799808da2e0d569e6eb1b50cc7fd532490fad8",
+     "path": "f/1abdd5437bc90f6c.svg"
+    }
+   ],
+   "art": "f/1abdd5437bc90f6c.svg",
+   "ver": "398ab90fd8",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-x-phrasal1",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B1–B2",
+   "title": {
+    "vi": "Cụm động từ 1: đi đứng, ăn uống, dọn dẹp",
+    "en": "Phrasal verbs 1: moving, eating, tidying"
+   },
+   "desc": {
+    "vi": "Cụm động từ dễ thấy bằng mắt, thẻ nào cũng có tranh",
+    "en": "Phrasal verbs you can see happening, every card illustrated"
+   },
+   "tc": "#e0713a",
+   "count": 117,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Đi lại",
+      "en": "Coming and going"
+     },
+     "n": 34
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Tư thế và cơ thể",
+      "en": "Body and posture"
+     },
+     "n": 23
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Mặc và chăm sóc bản thân",
+      "en": "Dressing and washing"
+     },
+     "n": 8
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Ăn uống và bếp núc",
+      "en": "Food and cooking"
+     },
+     "n": 14
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Dọn dẹp",
+      "en": "Tidying the house"
+     },
+     "n": 16
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Lắp, tháo, làm hỏng",
+      "en": "Building and breaking"
+     },
+     "n": 22
+    }
+   ],
+   "size": 1690920,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 44706,
+     "sha256": "546167f061266e1d5087f813f38ff1a9aa240561171ea7246b6f60cd543a9433",
+     "path": "f/546167f061266e1d.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 1619614,
+     "sha256": "fe83ecbacf3a282efda0c0c13bc53b37f92794f8cb5dd2e106e514f1e77e7df0",
+     "path": "f/fe83ecbacf3a282e.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 26600,
+     "sha256": "8abedd5733061a406db3356cada8a2de7a3e77f8ff194bff71fad63f58e90f09",
+     "path": "f/8abedd5733061a40.svg"
+    }
+   ],
+   "art": "f/8abedd5733061a40.svg",
+   "ver": "b90c61f322",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-x-phrasal2",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B1–B2",
+   "title": {
+    "vi": "Cụm động từ 2: con người và công việc",
+    "en": "Phrasal verbs 2: people and work"
+   },
+   "desc": {
+    "vi": "Giúp nhau, cãi nhau, làm việc, nghỉ ngơi, thẻ nào cũng có tranh",
+    "en": "Helping, arguing, working, resting, every card illustrated"
+   },
+   "tc": "#3f8f7a",
+   "count": 94,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Giúp đỡ và bên nhau",
+      "en": "Helping and sticking together"
+     },
+     "n": 23
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Nói chuyện",
+      "en": "Talking"
+     },
+     "n": 13
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Bắt đầu, dừng lại, tiếp tục",
+      "en": "Starting and stopping"
+     },
+     "n": 17
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Công việc và tiền bạc",
+      "en": "Work and money"
+     },
+     "n": 29
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Cảm xúc và đời sống",
+      "en": "Feelings and daily life"
+     },
+     "n": 12
+    }
+   ],
+   "size": 1940247,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 37136,
+     "sha256": "a5b221f637e2e4bcf864ba8870e4a03a9865c366451265ff98e524ead39c2376",
+     "path": "f/a5b221f637e2e4bc.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 1853479,
+     "sha256": "961a394ab0f550950787815812601c7a1b64c1dde1e7e796271e0cd0da0dafd5",
+     "path": "f/961a394ab0f55095.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 49632,
+     "sha256": "6faed2a3510981ac297d8e1d4b1148f76784972310a3bc9e6c436475e904130d",
+     "path": "f/6faed2a3510981ac.svg"
+    }
+   ],
+   "art": "f/6faed2a3510981ac.svg",
+   "ver": "09edc9a26a",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-x-phrases",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B1–B2",
+   "title": {
+    "vi": "Cụm động từ và thành ngữ",
+    "en": "Phrasal verbs and idioms"
+   },
+   "desc": {
+    "vi": "Mỗi thành ngữ một tranh nghĩa đen cho dễ nhớ",
+    "en": "Every idiom drawn literally so it sticks"
+   },
+   "tc": "#ca8a04",
+   "count": 102,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Cụm động từ hằng ngày",
+      "en": "Everyday phrasal verbs"
+     },
+     "n": 53
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Thành ngữ về con vật và đồ ăn",
+      "en": "Animal and food idioms"
+     },
+     "n": 21
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Thành ngữ hay gặp khác",
+      "en": "More common idioms"
+     },
+     "n": 28
+    }
+   ],
+   "size": 1805436,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 39260,
+     "sha256": "7222b83000d01d8d7a959ffb2054cdd8640d32528ff6b1f9c0c78e73587b0d03",
+     "path": "f/7222b83000d01d8d.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 1721608,
+     "sha256": "3e8150f8f3c8f9749ffb853754678fa8fc04ebaa9023e21f3070d181f65b2f9c",
+     "path": "f/3e8150f8f3c8f974.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 44568,
+     "sha256": "5e047eb0b4582b32c923f3b633dad294c39bde5bd4df8ea02a58f0519642595a",
+     "path": "f/5e047eb0b4582b32.svg"
+    }
+   ],
+   "art": "f/5e047eb0b4582b32.svg",
+   "ver": "7160667d79",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-x-science",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B1–C1",
+   "title": {
+    "vi": "Thiên nhiên và khoa học",
+    "en": "Nature and science"
+   },
+   "desc": {
+    "vi": "Địa hình, thời tiết, vũ trụ, vật lý, hoá học, đá quý và sự sống",
+    "en": "Landforms, weather, space, physics, chemistry, gems and living things"
+   },
+   "tc": "#7c3aed",
+   "count": 144,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Địa hình",
+      "en": "Landforms"
+     },
+     "n": 20
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Thời tiết",
+      "en": "Weather"
+     },
+     "n": 20
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Vũ trụ",
+      "en": "Space"
+     },
+     "n": 29
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Vật lý và hoá học",
+      "en": "Physics and chemistry"
+     },
+     "n": 35
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Đá quý và khoáng sản",
+      "en": "Gems and minerals"
+     },
+     "n": 15
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Sự sống và môi trường",
+      "en": "Life and the environment"
+     },
+     "n": 25
+    }
+   ],
+   "size": 1157581,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 54717,
+     "sha256": "859fa893c5e6b3a17919c0247ae0b40deb944876b9d41188a82e9bdaa17617a0",
+     "path": "f/859fa893c5e6b3a1.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 1084013,
+     "sha256": "602bcf9b4ce3398cf91e9c30fcfd85ff46991d663d0abb2f85d50ae0341f931e",
+     "path": "f/602bcf9b4ce3398c.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 18851,
+     "sha256": "f52369700b26fca3e18628e0467d74d25aacf850a067cec4ca633dc2f4a8a309",
+     "path": "f/f52369700b26fca3.svg"
+    }
+   ],
+   "art": "f/f52369700b26fca3.svg",
+   "ver": "e1e6b55b27",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-x-sports",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B1–B2",
+   "title": {
+    "vi": "Thể thao",
+    "en": "Sports"
+   },
+   "desc": {
+    "vi": "Môn thi đấu, dụng cụ, luật chơi, bài tập và trò vận động",
+    "en": "Events, equipment, rules, exercises and active games"
+   },
+   "tc": "#ea580c",
+   "count": 111,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Võ và mạo hiểm",
+      "en": "Fighting and adventure"
+     },
+     "n": 9
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Dưới nước",
+      "en": "On the water"
+     },
+     "n": 8
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Trên băng tuyết",
+      "en": "On ice and snow"
+     },
+     "n": 6
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Điền kinh",
+      "en": "Track and field"
+     },
+     "n": 9
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Phòng tập",
+      "en": "At the gym"
+     },
+     "n": 14
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Nhào lộn",
+      "en": "Acrobatics"
+     },
+     "n": 6
+    },
+    {
+     "id": "6",
+     "t": {
+      "vi": "Bóng đá và sân vận động",
+      "en": "Football and the stadium"
+     },
+     "n": 20
+    },
+    {
+     "id": "7",
+     "t": {
+      "vi": "Bóng rổ, tennis, bóng chày",
+      "en": "Basketball, tennis, baseball"
+     },
+     "n": 9
+    },
+    {
+     "id": "8",
+     "t": {
+      "vi": "Cưỡi ngựa",
+      "en": "With horses"
+     },
+     "n": 7
+    },
+    {
+     "id": "9",
+     "t": {
+      "vi": "Trò chơi vận động",
+      "en": "Active games"
+     },
+     "n": 12
+    },
+    {
+     "id": "10",
+     "t": {
+      "vi": "Thành tích",
+      "en": "Winning and losing"
+     },
+     "n": 11
+    }
+   ],
+   "size": 1889035,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 42972,
+     "sha256": "cbbfa62f13ed1a09ce865800185aa21a5570ae64aba8db61b0b363dfe569100c",
+     "path": "f/cbbfa62f13ed1a09.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 1824862,
+     "sha256": "63439d753da7df2ee5fc821ea4a63c99efad9764de866bfc12700abb3cf6aa2c",
+     "path": "f/63439d753da7df2e.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 21201,
+     "sha256": "3c574c5f0f753dcb4cc27a78219a1c5961847256c7c9a0a1734dccfec282ba7b",
+     "path": "f/3c574c5f0f753dcb.svg"
+    }
+   ],
+   "art": "f/3c574c5f0f753dcb.svg",
+   "ver": "c5e43884a0",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-x-study",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B1–B2",
+   "title": {
+    "vi": "Trường lớp, sách vở và dấu câu",
+    "en": "School life, books and punctuation"
+   },
+   "desc": {
+    "vi": "Đi học, thi cử, đọc sách và chuyện chữ nghĩa, thẻ nào cũng có tranh",
+    "en": "Classes, exams, reading and the written word, every card illustrated"
+   },
+   "tc": "#c9703a",
+   "count": 95,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Đi học",
+      "en": "Going to school"
+     },
+     "n": 20
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Hoạt động và thi cử",
+      "en": "Events and exams"
+     },
+     "n": 16
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Các loại trường",
+      "en": "Kinds of school"
+     },
+     "n": 8
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Sách",
+      "en": "Books"
+     },
+     "n": 16
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Dấu câu",
+      "en": "Punctuation"
+     },
+     "n": 19
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Chữ và lời",
+      "en": "Letters and words"
+     },
+     "n": 16
+    }
+   ],
+   "size": 1285420,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 39793,
+     "sha256": "738315a352258a19a79c9902d17721e0a44320e628b27024b00946ad77cfd5ec",
+     "path": "f/738315a352258a19.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 1234005,
+     "sha256": "61c066cbfcc9facc23fc37de194f4ea23782373c612a4be19d9f25f876093558",
+     "path": "f/61c066cbfcc9facc.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 11622,
+     "sha256": "360c0da0daacd37113a6e9682c91643c4ef935d619b6671ec563fd2a267198b9",
+     "path": "f/360c0da0daacd371.svg"
+    }
+   ],
+   "art": "f/360c0da0daacd371.svg",
+   "ver": "702ae7791c",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-x-tech",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B1–B2",
+   "title": {
+    "vi": "Máy tính, điện thoại, truyền hình",
+    "en": "Computers, phones and TV"
+   },
+   "desc": {
+    "vi": "Thiết bị, mạng xã hội, phần mềm, máy ảnh và chương trình tivi",
+    "en": "Devices, social media, software, cameras and TV shows"
+   },
+   "tc": "#4f46e5",
+   "count": 133,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Thiết bị",
+      "en": "Hardware"
+     },
+     "n": 30
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Nhắn tin và mạng xã hội",
+      "en": "Messages and social media"
+     },
+     "n": 19
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Trên màn hình",
+      "en": "On the screen"
+     },
+     "n": 37
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Máy ảnh và truyền hình",
+      "en": "Cameras and TV"
+     },
+     "n": 16
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Phím, nút và giao diện",
+      "en": "Keys, buttons and layout"
+     },
+     "n": 15
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Bảo mật và sự cố",
+      "en": "Security and trouble"
+     },
+     "n": 7
+    },
+    {
+     "id": "6",
+     "t": {
+      "vi": "Người làm nội dung và tivi",
+      "en": "Creators and TV"
+     },
+     "n": 9
+    }
+   ],
+   "size": 1091605,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 51741,
+     "sha256": "40abc014e7e4075051451785e52d9ce0b4f4a07fa564d238109f04f555f42212",
+     "path": "f/40abc014e7e40750.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 1024838,
+     "sha256": "f9840c38d89152a959d3dec72d8fc306fef8900c9efcecdf036aa56de91ca749",
+     "path": "f/f9840c38d89152a9.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 15026,
+     "sha256": "549fae792c1ed6198f60d8cf40f3e7bb125b92a4fdd7a41d90f5c958d43c9ea5",
+     "path": "f/549fae792c1ed619.svg"
+    }
+   ],
+   "art": "f/549fae792c1ed619.svg",
+   "ver": "17ae451962",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-x-things",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B2–C1",
+   "title": {
+    "vi": "Tính từ tả đồ vật",
+    "en": "Adjectives for things"
+   },
+   "desc": {
+    "vi": "Hình dáng, bề mặt, tình trạng, đồ ăn và nơi chốn",
+    "en": "Shapes, surfaces, condition, food and places"
+   },
+   "tc": "#0d9488",
+   "count": 173,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Hình dáng",
+      "en": "Shapes"
+     },
+     "n": 23
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Kích cỡ",
+      "en": "Sizes"
+     },
+     "n": 12
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Bề mặt",
+      "en": "Surfaces"
+     },
+     "n": 31
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Tình trạng",
+      "en": "Condition"
+     },
+     "n": 49
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Chất liệu và công dụng",
+      "en": "Materials and features"
+     },
+     "n": 25
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Đồ ăn",
+      "en": "Food"
+     },
+     "n": 17
+    },
+    {
+     "id": "6",
+     "t": {
+      "vi": "Nơi chốn và thời tiết",
+      "en": "Places and weather"
+     },
+     "n": 16
+    }
+   ],
+   "size": 1328316,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 57346,
+     "sha256": "77b1f10b1a20312c2212f64a2d8c1a21191e965fdd09d92d41bc3f7f7ba0e2bf",
+     "path": "f/77b1f10b1a20312c.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 1254961,
+     "sha256": "64dee76532a7546ddaf913de94d546532566ce880c5e528a5937e793fcd05f84",
+     "path": "f/64dee76532a7546d.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 16009,
+     "sha256": "3833dc9f529d91b36875ade7b0ac7043394464eb9f868b305c4d231adb59f07d",
+     "path": "f/3833dc9f529d91b3.svg"
+    }
+   ],
+   "art": "f/3833dc9f529d91b3.svg",
+   "ver": "71f7fdba79",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-x-travel",
+   "kind": "deck",
+   "lang": "en",
+   "level": "A2–B1",
+   "title": {
+    "vi": "Đi lại và phố xá",
+    "en": "Travel and the city"
+   },
+   "desc": {
+    "vi": "Xe cộ, đường phố, sân bay, cửa hàng",
+    "en": "Vehicles, streets, airports and shops"
+   },
+   "tc": "#2563eb",
+   "count": 101,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Xe cộ",
+      "en": "Vehicles"
+     },
+     "n": 24
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Phụ tùng xe",
+      "en": "Parts of a car"
+     },
+     "n": 11
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Trên đường",
+      "en": "On the road"
+     },
+     "n": 15
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Sân bay và nghỉ ngơi",
+      "en": "Airport and vacation"
+     },
+     "n": 14
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Cửa hàng",
+      "en": "Shops and money"
+     },
+     "n": 14
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Toà nhà và nơi chốn",
+      "en": "Buildings and places"
+     },
+     "n": 23
+    }
+   ],
+   "size": 898417,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 37549,
+     "sha256": "60c661b184bf65a9c5d535f1579cc776bba0d0049b046a22a11300cc4ae98335",
+     "path": "f/60c661b184bf65a9.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 843738,
+     "sha256": "fe158276b0ec9b7059b562ca6b6b0ef685de789d18c9601c1323838939c416cf",
+     "path": "f/fe158276b0ec9b70.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 17130,
+     "sha256": "e8cc08a53b4f450bd1e7260100170162ca9bbd7b7052e9f707bfdd8846be1dfe",
+     "path": "f/e8cc08a53b4f450b.svg"
+    }
+   ],
+   "art": "f/e8cc08a53b4f450b.svg",
+   "ver": "6ea07bb693",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-x-vehicles",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B1–B2",
+   "title": {
+    "vi": "Xe cộ, tàu thuyền, máy bay",
+    "en": "Vehicles and driving"
+   },
+   "desc": {
+    "vi": "Các loại xe, bộ phận xe, đường sá và lái xe",
+    "en": "Kinds of vehicle, car parts, roads and driving"
+   },
+   "tc": "#2563eb",
+   "count": 103,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Xe hơi và xe tải",
+      "en": "Cars and trucks"
+     },
+     "n": 17
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Tàu hỏa và xe kéo",
+      "en": "Trains and pulled vehicles"
+     },
+     "n": 11
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Tàu thuyền",
+      "en": "On the water"
+     },
+     "n": 13
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Trên trời",
+      "en": "In the sky"
+     },
+     "n": 8
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Trong xe",
+      "en": "Inside the car"
+     },
+     "n": 14
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Ngoài xe",
+      "en": "Outside the car"
+     },
+     "n": 12
+    },
+    {
+     "id": "6",
+     "t": {
+      "vi": "Xe đạp",
+      "en": "Bicycles"
+     },
+     "n": 7
+    },
+    {
+     "id": "7",
+     "t": {
+      "vi": "Học lái và đỗ xe",
+      "en": "Learning and parking"
+     },
+     "n": 21
+    }
+   ],
+   "size": 1042939,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 39734,
+     "sha256": "87e01e2a1d55adb4967ec6bb8bad6739a91c7d360ea29dab9404d700bc19029b",
+     "path": "f/87e01e2a1d55adb4.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 985000,
+     "sha256": "78a73156678a960b0b0434592727100c66cecb988f91c8986615b662f41b6a69",
+     "path": "f/78a73156678a960b.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 18205,
+     "sha256": "2800e3f64acd27ba61e150772fcff25c16e3612ec10408f3c193ac501e2738fd",
+     "path": "f/2800e3f64acd27ba.svg"
+    }
+   ],
+   "art": "f/2800e3f64acd27ba.svg",
+   "ver": "475e9e3cf1",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-x-verbs",
+   "kind": "deck",
+   "lang": "en",
+   "level": "B2–C1",
+   "title": {
+    "vi": "Động từ dễ hình dung",
+    "en": "Vivid verbs"
+   },
+   "desc": {
+    "vi": "Cách đi, cách nhìn, cách ăn, việc của đôi tay, tiếng kêu và chuyển động",
+    "en": "Ways of moving, eating, using your hands, making sounds and more"
+   },
+   "tc": "#0891b2",
+   "count": 124,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Cách đi và chạy",
+      "en": "Ways of moving"
+     },
+     "n": 17
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Tư thế và nét mặt",
+      "en": "Bodies and faces"
+     },
+     "n": 16
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "Ăn, uống và nói",
+      "en": "Mouths at work"
+     },
+     "n": 16
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Tiếng kêu con vật",
+      "en": "Animal sounds"
+     },
+     "n": 8
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Đôi tay",
+      "en": "Busy hands"
+     },
+     "n": 24
+    },
+    {
+     "id": "5",
+     "t": {
+      "vi": "Dụng cụ và việc làm",
+      "en": "Tools and tasks"
+     },
+     "n": 25
+    },
+    {
+     "id": "6",
+     "t": {
+      "vi": "Sự vật chuyển động",
+      "en": "How things move"
+     },
+     "n": 18
+    }
+   ],
+   "size": 1511738,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 41829,
+     "sha256": "2fa9037e396966c8ababb004943e426a3aad5aadf50b246073380d3e6bfb1738",
+     "path": "f/2fa9037e396966c8.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 1430042,
+     "sha256": "0763b53ef5e6267d98a1555706069201319b8f50a3a3763edfebd44698a5f03d",
+     "path": "f/0763b53ef5e6267d.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 39867,
+     "sha256": "bbe115cd6f5ea589ef3621f217aa4083f5ccd7dca680545ea92560e87b6032bd",
+     "path": "f/bbe115cd6f5ea589.svg"
+    }
+   ],
+   "art": "f/bbe115cd6f5ea589.svg",
+   "ver": "8792f661b3",
+   "up": "2026-12-23"
+  },
+  {
+   "id": "deck.en-x-work",
+   "kind": "deck",
+   "lang": "en",
+   "level": "A2–B1",
+   "title": {
+    "vi": "Dụng cụ, văn phòng, nghề nghiệp",
+    "en": "Tools, office and jobs"
+   },
+   "desc": {
+    "vi": "Từ hộp đồ nghề tới bàn giấy",
+    "en": "From the toolbox to the desk"
+   },
+   "tc": "#7c3aed",
+   "count": 102,
+   "items": [
+    {
+     "id": "0",
+     "t": {
+      "vi": "Đồ nghề",
+      "en": "Hand tools"
+     },
+     "n": 25
+    },
+    {
+     "id": "1",
+     "t": {
+      "vi": "Công trường",
+      "en": "On the building site"
+     },
+     "n": 12
+    },
+    {
+     "id": "2",
+     "t": {
+      "vi": "May vá, vẽ vời",
+      "en": "Craft"
+     },
+     "n": 12
+    },
+    {
+     "id": "3",
+     "t": {
+      "vi": "Văn phòng phẩm",
+      "en": "At the desk"
+     },
+     "n": 23
+    },
+    {
+     "id": "4",
+     "t": {
+      "vi": "Nghề nghiệp",
+      "en": "Jobs"
+     },
+     "n": 30
+    }
+   ],
+   "size": 964214,
+   "files": [
+    {
+     "name": "deck.json",
+     "size": 37362,
+     "sha256": "a5291b45c4f9ffbe2894dc32ef4730d3d4527020634c7665a8e253f788f081e1",
+     "path": "f/a5291b45c4f9ffbe.json"
+    },
+    {
+     "name": "pics.json",
+     "size": 901721,
+     "sha256": "5e8f75f2d52fb6094600208f753cccbea99a41ca9c0a5c1fe9bc640b48e8c19c",
+     "path": "f/5e8f75f2d52fb609.json"
+    },
+    {
+     "name": "cover.svg",
+     "size": 25131,
+     "sha256": "01515a4b48a0582cd6a943c5cc505ce623febb89b7b0ccbc76fd329d73eca9a3",
+     "path": "f/01515a4b48a0582c.svg"
+    }
+   ],
+   "art": "f/01515a4b48a0582c.svg",
+   "ver": "c6ff171331",
+   "up": "2026-12-23"
   }
  ]
 }
